@@ -1,0 +1,32 @@
+{
+  "status": "planned before inspecting new confirmation outcomes",
+  "original_manifest_sha256": "643be1e1e241e388a4b244ab79cfae941c986a0d236e6ea9b6c93a22afa2fbfb",
+  "development": "original 1000 development queries",
+  "profiling": "first 128 original development queries",
+  "confirmation": "original calibration query IDs 128:1000 (872 previously unused queries per dataset)",
+  "energy": "first 128 confirmation IDs; >=30-second windows; five randomized rounds; matched queries",
+  "targets": {
+    "recall": 0.95,
+    "energy_reduction_vs_quality_qualified_static": 0.1,
+    "p95_ratio_max": 1.1
+  },
+  "shortlist_grid": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "quality_selection": "choose lowest measured development energy meeting recall >=0.96 when possible; otherwise >=0.95; record target failure if none",
+  "changes": "profile first; candidate-only refinement; batched reuse; cluster routing only if remaining scan cost warrants it",
+  "original_results": "../JouleSearch/results; preserved without edits",
+  "amendments": [
+    {
+      "recorded_unix": 1793893684.7073038,
+      "stage": "development only; no confirmation results exist",
+      "selection": "Prefer highest recall within 5% of the minimum development energy among quality-qualified settings; smallest shortlist breaks equal-recall ties.",
+      "reason": "SIFT passing candidates have near-threshold recall and small energy differences; avoid choosing fragile recall based on small measurement fluctuations."
+    }
+  ]
+}

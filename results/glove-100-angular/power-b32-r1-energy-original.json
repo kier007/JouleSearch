@@ -1,0 +1,2578 @@
+{
+  "joules": 2497.7466025726626,
+  "seconds": 31.611803599982522,
+  "average_watts": 79.01310011220124,
+  "max_sample_gap_seconds": 0.12483080010861158,
+  "device_peak_used_bytes": 2322841600,
+  "samples": [
+    {
+      "seconds": 1.8998980522155762e-06,
+      "watts": 46.535,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 84
+    },
+    {
+      "seconds": 0.1248327000066638,
+      "watts": 83.665,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 0.2337297999765724,
+      "watts": 84.538,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 0.3407469999510795,
+      "watts": 85.378,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 0.44970479991752654,
+      "watts": 77.239,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 0.557649299968034,
+      "watts": 85.186,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 0.666782799991779,
+      "watts": 82.958,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 0.7757075999397784,
+      "watts": 85.705,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 0.8837533999467269,
+      "watts": 81.496,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 0.9926873999647796,
+      "watts": 83.604,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 1.1049389999825507,
+      "watts": 83.875,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 1.2257839000085369,
+      "watts": 57.719,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 1.3339435999514535,
+      "watts": 78.655,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 1.4396929999347776,
+      "watts": 85.349,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 1.5466916000004858,
+      "watts": 87.319,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 1.6556536999996752,
+      "watts": 63.172,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 1.762770399916917,
+      "watts": 82.197,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 1.8696424999507144,
+      "watts": 84.589,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 1.9778040999080986,
+      "watts": 88.405,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 2.0858153000008315,
+      "watts": 75.674,
+      "used_bytes": 2303791104,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 2.1946901999181136,
+      "watts": 85.776,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 2.3026971999788657,
+      "watts": 80.934,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 2.4086886999430135,
+      "watts": 87.084,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 2.5187518999446183,
+      "watts": 80.509,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 2.626624299911782,
+      "watts": 84.17,
+      "used_bytes": 2303791104,
+      "temperature_c": 75,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 2.736873699934222,
+      "watts": 79.851,
+      "used_bytes": 2318798848,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 2.8458022999111563,
+      "watts": 85.289,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 2.9526897999458015,
+      "watts": 84.933,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 3.060750399949029,
+      "watts": 82.759,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 3.1676896999124438,
+      "watts": 82.149,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 3.274750299984589,
+      "watts": 83.308,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 3.3817013999214396,
+      "watts": 81.455,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 3.4892213999992236,
+      "watts": 66.344,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 3.5970694998977706,
+      "watts": 81.028,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 3.7047019999008626,
+      "watts": 82.19,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 3.810684399912134,
+      "watts": 81.229,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 3.9210034999996424,
+      "watts": 49.699,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.027730599977076,
+      "watts": 84.336,
+      "used_bytes": 2322206720,
+      "temperature_c": 76,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 4.134757199906744,
+      "watts": 83.678,
+      "used_bytes": 2322206720,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.243856099899858,
+      "watts": 88.051,
+      "used_bytes": 2322206720,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.352225999929942,
+      "watts": 80.565,
+      "used_bytes": 2322206720,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.4587396999122575,
+      "watts": 84.61,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 4.566743599949405,
+      "watts": 80.514,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 4.673782999976538,
+      "watts": 84.186,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.781809999956749,
+      "watts": 81.977,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.8879470999818295,
+      "watts": 75.699,
+      "used_bytes": 2318864384,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 4.995813799905591,
+      "watts": 85.196,
+      "used_bytes": 2318864384,
+      "temperature_c": 75,
+      "gpu_utilization": 81
+    },
+    {
+      "seconds": 5.104650900000706,
+      "watts": 77.585,
+      "used_bytes": 2318864384,
+      "temperature_c": 75,
+      "gpu_utilization": 81
+    },
+    {
+      "seconds": 5.215029099956155,
+      "watts": 83.43,
+      "used_bytes": 2318864384,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 5.322700299904682,
+      "watts": 73.708,
+      "used_bytes": 2318864384,
+      "temperature_c": 75,
+      "gpu_utilization": 84
+    },
+    {
+      "seconds": 5.430669799912721,
+      "watts": 85.175,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 84
+    },
+    {
+      "seconds": 5.539636299945414,
+      "watts": 83.842,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 5.646799399983138,
+      "watts": 84.418,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 5.755280099925585,
+      "watts": 70.682,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 5.862831100006588,
+      "watts": 83.863,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 5.971665699966252,
+      "watts": 80.335,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 6.079901299905032,
+      "watts": 81.579,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 6.188663399894722,
+      "watts": 72.198,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 6.296757699921727,
+      "watts": 84.535,
+      "used_bytes": 2318864384,
+      "temperature_c": 76,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 6.401664699893445,
+      "watts": 85.509,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 6.511791399912909,
+      "watts": 85.292,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 6.619650399894454,
+      "watts": 72.746,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 6.727741199894808,
+      "watts": 84.898,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 6.835377199924551,
+      "watts": 79.175,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 6.9416802999330685,
+      "watts": 85.125,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 7.049775999970734,
+      "watts": 73.389,
+      "used_bytes": 2312245248,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 7.1566440999740735,
+      "watts": 87.076,
+      "used_bytes": 2312245248,
+      "temperature_c": 75,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 7.263901499914937,
+      "watts": 79.175,
+      "used_bytes": 2312245248,
+      "temperature_c": 75,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 7.371672499924898,
+      "watts": 83.746,
+      "used_bytes": 2312245248,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 7.478892999934033,
+      "watts": 75.5,
+      "used_bytes": 2312245248,
+      "temperature_c": 75,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 7.587637399905361,
+      "watts": 86.506,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 7.6947218999266624,
+      "watts": 81.325,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 7.802685600006953,
+      "watts": 83.514,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 7.909823499969207,
+      "watts": 73.659,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 8.017653799965046,
+      "watts": 82.265,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 8.126788199995644,
+      "watts": 81.819,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 8.249696799903177,
+      "watts": 83.336,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 8.359774999902584,
+      "watts": 82.457,
+      "used_bytes": 2312245248,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 8.467713299905881,
+      "watts": 81.771,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 8.57472539995797,
+      "watts": 84.13,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 8.680675799958408,
+      "watts": 82.54,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 8.788684399914928,
+      "watts": 82.341,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 8.896652999916114,
+      "watts": 84.514,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 9.00412860000506,
+      "watts": 82.094,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 9.111629199935123,
+      "watts": 84.776,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 9.219325399957597,
+      "watts": 77.444,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 9.326705399900675,
+      "watts": 87.372,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 9.434696299955249,
+      "watts": 81.592,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 9.544705799897201,
+      "watts": 84.069,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 9.649690099991858,
+      "watts": 76.572,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 9.757689899997786,
+      "watts": 88.987,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 9.865662399912253,
+      "watts": 82.368,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 9.974078299943358,
+      "watts": 85.644,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 10.079745700000785,
+      "watts": 75.316,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 10.18871409993153,
+      "watts": 85.651,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 10.297745199990459,
+      "watts": 82.588,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 10.403199799940921,
+      "watts": 81.723,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 10.510782799916342,
+      "watts": 68.56,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 10.619757999898866,
+      "watts": 83.383,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 10.727697899914347,
+      "watts": 82.094,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 10.836284899967723,
+      "watts": 83.13,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 10.944663399946876,
+      "watts": 68.628,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 11.053721299977042,
+      "watts": 86.398,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 11.15964470000472,
+      "watts": 84.453,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 11.268740299972706,
+      "watts": 81.141,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 11.377258899970911,
+      "watts": 67.472,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 11.483780699898489,
+      "watts": 84.132,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 11.592712299898267,
+      "watts": 83.287,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 11.70268829993438,
+      "watts": 81.833,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 11.81169089989271,
+      "watts": 63.988,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 11.918676999979652,
+      "watts": 81.202,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 83
+    },
+    {
+      "seconds": 12.027724099927582,
+      "watts": 85.819,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 12.135973599972203,
+      "watts": 84.048,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 12.243777199997567,
+      "watts": 65.584,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 12.351717499899678,
+      "watts": 80.818,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 12.458724499912933,
+      "watts": 87.851,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 12.568083399906754,
+      "watts": 79.841,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 12.675697200000286,
+      "watts": 63.12,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 12.783794399932958,
+      "watts": 80.905,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 12.890722499927506,
+      "watts": 87.185,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 12.999697099905461,
+      "watts": 80.136,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 13.108710299944505,
+      "watts": 66.716,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 13.214792399900034,
+      "watts": 81.804,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 13.323833899921738,
+      "watts": 86.602,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 13.43179019994568,
+      "watts": 79.523,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 13.538847199990414,
+      "watts": 64.786,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 13.660746000008658,
+      "watts": 84.366,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 13.767804299946874,
+      "watts": 80.999,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 13.875752699910663,
+      "watts": 87.26,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 13.982081299996935,
+      "watts": 66.636,
+      "used_bytes": 2301693952,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 14.089697399991564,
+      "watts": 85.833,
+      "used_bytes": 2301693952,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 14.197872699936852,
+      "watts": 81.399,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 14.306667299941182,
+      "watts": 81.626,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 14.41403309989255,
+      "watts": 57.491,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 14.522697599953972,
+      "watts": 84.42,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 14.631816999986768,
+      "watts": 82.588,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 14.739708899985999,
+      "watts": 81.626,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 14.848358399933204,
+      "watts": 47.729,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 14.95466489996761,
+      "watts": 82.265,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 15.063355799997225,
+      "watts": 81.825,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 15.171809699968435,
+      "watts": 80.246,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 15.281066800002009,
+      "watts": 55.174,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 15.38777469994966,
+      "watts": 82.169,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 15.497582399984822,
+      "watts": 83.783,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 15.60281459998805,
+      "watts": 78.221,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 15.712819599895738,
+      "watts": 46.652,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 15.81978529994376,
+      "watts": 79.26,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 15.928835799917579,
+      "watts": 85.121,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 16.036946199950762,
+      "watts": 80.429,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 16.14475069998298,
+      "watts": 56.104,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 16.25283979997039,
+      "watts": 80.952,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 16.360782300005667,
+      "watts": 87.607,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 16.46885750000365,
+      "watts": 80.299,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 16.576853599981405,
+      "watts": 54.423,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 16.682876299950294,
+      "watts": 81.337,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 16.79073059989605,
+      "watts": 83.089,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 16.90026239992585,
+      "watts": 82.423,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 17.00787789991591,
+      "watts": 85.641,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 17.11594399996102,
+      "watts": 79.509,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 17.223824299988337,
+      "watts": 84.324,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 17.333001899998635,
+      "watts": 86.734,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 17.439741499954835,
+      "watts": 82.78,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 17.54811139998492,
+      "watts": 78.856,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 17.65577749989461,
+      "watts": 81.935,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 17.76498239999637,
+      "watts": 83.007,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 17.872792499954812,
+      "watts": 85.321,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 17.98192749998998,
+      "watts": 79.894,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 18.088839199976064,
+      "watts": 83.233,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 18.19676989992149,
+      "watts": 84.812,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 18.3048077999847,
+      "watts": 82.684,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 18.411055799922906,
+      "watts": 80.865,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 18.534905499895103,
+      "watts": 81.702,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 97
+    },
+    {
+      "seconds": 18.642785399919376,
+      "watts": 88.375,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 97
+    },
+    {
+      "seconds": 18.751477899961174,
+      "watts": 72.264,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 18.861054599983618,
+      "watts": 81.914,
+      "used_bytes": 2322731008,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 18.96895599993877,
+      "watts": 79.669,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 19.075775499921292,
+      "watts": 87.414,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 19.184960399987176,
+      "watts": 81.008,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 19.29282669990789,
+      "watts": 77.99,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 19.400900699896738,
+      "watts": 79.164,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 84
+    },
+    {
+      "seconds": 19.510860099922866,
+      "watts": 84.42,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 19.633843799936585,
+      "watts": 67.499,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 19.74078140000347,
+      "watts": 83.103,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 19.849844399956055,
+      "watts": 81.433,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 19.956328799948096,
+      "watts": 88.56,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 20.06495539995376,
+      "watts": 79.413,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 20.170756499981508,
+      "watts": 79.476,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 20.27907269995194,
+      "watts": 83.652,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 20.38678139995318,
+      "watts": 85.552,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 20.495860699913464,
+      "watts": 78.759,
+      "used_bytes": 2316111872,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 20.618028600001708,
+      "watts": 82.883,
+      "used_bytes": 2316111872,
+      "temperature_c": 75,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 20.725952000007965,
+      "watts": 85.737,
+      "used_bytes": 2316111872,
+      "temperature_c": 75,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 20.83492309995927,
+      "watts": 82.794,
+      "used_bytes": 2316111872,
+      "temperature_c": 75,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 20.941853299969807,
+      "watts": 57.505,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 21.050036999979056,
+      "watts": 82.815,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 21.15774809999857,
+      "watts": 84.263,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 21.27972819993738,
+      "watts": 82.553,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 21.388789299991913,
+      "watts": 49.841,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 21.497821699944325,
+      "watts": 79.254,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 21.61974170000758,
+      "watts": 86.129,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 21.72727739997208,
+      "watts": 81.015,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 21.834887399920262,
+      "watts": 48.408,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 21.941735800006427,
+      "watts": 84.613,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 22.04972219991032,
+      "watts": 82.546,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 22.157802999950945,
+      "watts": 84.359,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 22.280740599962883,
+      "watts": 62.481,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 22.38784039998427,
+      "watts": 82.052,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 22.49474609992467,
+      "watts": 85.445,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 22.603841400006786,
+      "watts": 81.028,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 22.71174479997717,
+      "watts": 55.75,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 22.818822699948214,
+      "watts": 80.939,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 22.929011499974877,
+      "watts": 84.359,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 23.035936699947342,
+      "watts": 79.238,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 23.144895699922927,
+      "watts": 53.768,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 23.25175599998329,
+      "watts": 79.798,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 23.35979449993465,
+      "watts": 87.769,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 23.46781760000158,
+      "watts": 78.567,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 23.574855299899355,
+      "watts": 45.791,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 23.682845199946314,
+      "watts": 79.125,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 23.78986289992463,
+      "watts": 86.573,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 23.897982699912973,
+      "watts": 81.68,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 24.005785699933767,
+      "watts": 46.597,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 24.115419799927622,
+      "watts": 80.116,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 24.221870299894363,
+      "watts": 86.638,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 24.331863299943507,
+      "watts": 86.417,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 24.438813199987635,
+      "watts": 55.026,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 24.54790379991755,
+      "watts": 79.612,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 24.657813599915244,
+      "watts": 87.917,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 24.76690739998594,
+      "watts": 84.441,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 24.875782599905506,
+      "watts": 55.681,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 24.983908899943344,
+      "watts": 80.952,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 25.09082749998197,
+      "watts": 87.999,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 25.200875999988057,
+      "watts": 82.128,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 25.308814299991354,
+      "watts": 54.252,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 25.430922999978065,
+      "watts": 77.893,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 25.545120199909434,
+      "watts": 86.121,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 25.660792299895547,
+      "watts": 80.568,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 25.76793969993014,
+      "watts": 47.783,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 25.87776830000803,
+      "watts": 81.46,
+      "used_bytes": 2305560576,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 25.986898799892515,
+      "watts": 83.433,
+      "used_bytes": 2305560576,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 26.095179299940355,
+      "watts": 83.103,
+      "used_bytes": 2294657024,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 26.204315899987705,
+      "watts": 44.385,
+      "used_bytes": 2293280768,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 26.3128551999107,
+      "watts": 82.073,
+      "used_bytes": 2293895168,
+      "temperature_c": 76,
+      "gpu_utilization": 82
+    },
+    {
+      "seconds": 26.418999599991366,
+      "watts": 82.615,
+      "used_bytes": 2302296064,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 26.526720799971372,
+      "watts": 83.494,
+      "used_bytes": 2293280768,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 26.634834999917075,
+      "watts": 46.857,
+      "used_bytes": 2293280768,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 26.74187589995563,
+      "watts": 85.591,
+      "used_bytes": 2302296064,
+      "temperature_c": 76,
+      "gpu_utilization": 77
+    },
+    {
+      "seconds": 26.849983799969777,
+      "watts": 81.241,
+      "used_bytes": 2293280768,
+      "temperature_c": 76,
+      "gpu_utilization": 77
+    },
+    {
+      "seconds": 26.958826199988835,
+      "watts": 87.733,
+      "used_bytes": 2293895168,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 27.067101299995556,
+      "watts": 71.601,
+      "used_bytes": 2302377984,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 27.17386749992147,
+      "watts": 86.868,
+      "used_bytes": 2293280768,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 27.282219699933194,
+      "watts": 80.981,
+      "used_bytes": 2295013376,
+      "temperature_c": 76,
+      "gpu_utilization": 82
+    },
+    {
+      "seconds": 27.38985169993248,
+      "watts": 86.623,
+      "used_bytes": 2303361024,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 27.496856899932027,
+      "watts": 82.011,
+      "used_bytes": 2305720320,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 27.60388489998877,
+      "watts": 78.849,
+      "used_bytes": 2322841600,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 27.71080269990489,
+      "watts": 85.025,
+      "used_bytes": 2322710528,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 27.820043699932285,
+      "watts": 81.764,
+      "used_bytes": 2322710528,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 27.929806199972518,
+      "watts": 83.94,
+      "used_bytes": 2322710528,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 28.036849799915217,
+      "watts": 71.03,
+      "used_bytes": 2322743296,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 28.14479459996801,
+      "watts": 83.391,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 28.253941499977373,
+      "watts": 82.752,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 28.36185599991586,
+      "watts": 84.261,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 28.46783089998644,
+      "watts": 55.741,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 28.576894899946637,
+      "watts": 81.111,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 28.685938799986616,
+      "watts": 83.81,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 28.794812599895522,
+      "watts": 83.158,
+      "used_bytes": 2322219008,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 28.9017739999108,
+      "watts": 55.496,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 29.01075579994358,
+      "watts": 82.1,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 98
+    },
+    {
+      "seconds": 29.117866699933074,
+      "watts": 85.353,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 29.226862699957564,
+      "watts": 87.903,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 29.334859799942933,
+      "watts": 54.322,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 29.442943000001833,
+      "watts": 81.681,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 29.55177989997901,
+      "watts": 80.563,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 29.662058499990962,
+      "watts": 85.046,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 29.76880209997762,
+      "watts": 58.148,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 29.87581669993233,
+      "watts": 84.256,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 29.98501999990549,
+      "watts": 82.306,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 30.092895899899304,
+      "watts": 87.894,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 30.202780699939467,
+      "watts": 53.887,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 30.311796900001355,
+      "watts": 84.317,
+      "used_bytes": 2322743296,
+      "temperature_c": 75,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 30.41882739996072,
+      "watts": 79.078,
+      "used_bytes": 2322743296,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 30.525848799967207,
+      "watts": 84.125,
+      "used_bytes": 2322743296,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 30.63296580000315,
+      "watts": 73.504,
+      "used_bytes": 2322743296,
+      "temperature_c": 75,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 30.74093129998073,
+      "watts": 85.566,
+      "used_bytes": 2322743296,
+      "temperature_c": 75,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 30.848494299920276,
+      "watts": 81.832,
+      "used_bytes": 2316124160,
+      "temperature_c": 76,
+      "gpu_utilization": 87
+    },
+    {
+      "seconds": 30.95482240000274,
+      "watts": 85.367,
+      "used_bytes": 2316124160,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 31.061917199986055,
+      "watts": 81.337,
+      "used_bytes": 2316124160,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 31.168962099938653,
+      "watts": 80.239,
+      "used_bytes": 2316124160,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 31.27821259992197,
+      "watts": 87.312,
+      "used_bytes": 2316124160,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 31.38685019989498,
+      "watts": 86.011,
+      "used_bytes": 2316124160,
+      "temperature_c": 76,
+      "gpu_utilization": 88
+    },
+    {
+      "seconds": 31.4957847999176,
+      "watts": 81.77,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 99
+    },
+    {
+      "seconds": 31.60327659989707,
+      "watts": 76.597,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 31.605067299911752,
+      "watts": 60.26,
+      "used_bytes": 2322743296,
+      "temperature_c": 76,
+      "gpu_utilization": 86
+    }
+  ],
+  "telemetry_errors": [],
+  "scope": "gross GPU board energy estimated from NVML power samples",
+  "queries": 2304,
+  "calls": [
+    [
+      0,
+      32,
+      0.4322241999907419
+    ],
+    [
+      32,
+      32,
+      0.43197749997489154
+    ],
+    [
+      64,
+      32,
+      0.4306648999918252
+    ],
+    [
+      96,
+      32,
+      0.4380918999668211
+    ],
+    [
+      0,
+      32,
+      0.43589520000386983
+    ],
+    [
+      32,
+      32,
+      0.4310862000565976
+    ],
+    [
+      64,
+      32,
+      0.457899900036864
+    ],
+    [
+      96,
+      32,
+      0.46482079999987036
+    ],
+    [
+      0,
+      32,
+      0.46894890000112355
+    ],
+    [
+      32,
+      32,
+      0.45671699999365956
+    ],
+    [
+      64,
+      32,
+      0.4477971000596881
+    ],
+    [
+      96,
+      32,
+      0.43977639998774976
+    ],
+    [
+      0,
+      32,
+      0.4348061000928283
+    ],
+    [
+      32,
+      32,
+      0.4323445000918582
+    ],
+    [
+      64,
+      32,
+      0.425840099924244
+    ],
+    [
+      96,
+      32,
+      0.4304881999269128
+    ],
+    [
+      0,
+      32,
+      0.42971019994001836
+    ],
+    [
+      32,
+      32,
+      0.4336985000409186
+    ],
+    [
+      64,
+      32,
+      0.435573999886401
+    ],
+    [
+      96,
+      32,
+      0.43115139997098595
+    ],
+    [
+      0,
+      32,
+      0.4310074000386521
+    ],
+    [
+      32,
+      32,
+      0.43327579996548593
+    ],
+    [
+      64,
+      32,
+      0.43408409995026886
+    ],
+    [
+      96,
+      32,
+      0.4417343999957666
+    ],
+    [
+      0,
+      32,
+      0.4321049000136554
+    ],
+    [
+      32,
+      32,
+      0.44244130002334714
+    ],
+    [
+      64,
+      32,
+      0.44039030000567436
+    ],
+    [
+      96,
+      32,
+      0.432138399919495
+    ],
+    [
+      0,
+      32,
+      0.4311029000673443
+    ],
+    [
+      32,
+      32,
+      0.43258529994636774
+    ],
+    [
+      64,
+      32,
+      0.4356563000474125
+    ],
+    [
+      96,
+      32,
+      0.43412739993073046
+    ],
+    [
+      0,
+      32,
+      0.45077560003846884
+    ],
+    [
+      32,
+      32,
+      0.4373196999076754
+    ],
+    [
+      64,
+      32,
+      0.4264700999483466
+    ],
+    [
+      96,
+      32,
+      0.43634589994326234
+    ],
+    [
+      0,
+      32,
+      0.4309835999738425
+    ],
+    [
+      32,
+      32,
+      0.4568116000154987
+    ],
+    [
+      64,
+      32,
+      0.4498291000491008
+    ],
+    [
+      96,
+      32,
+      0.43945619999431074
+    ],
+    [
+      0,
+      32,
+      0.43122439994476736
+    ],
+    [
+      32,
+      32,
+      0.42871410003863275
+    ],
+    [
+      64,
+      32,
+      0.4419505000114441
+    ],
+    [
+      96,
+      32,
+      0.43870129995048046
+    ],
+    [
+      0,
+      32,
+      0.43926209991332144
+    ],
+    [
+      32,
+      32,
+      0.4277409999631345
+    ],
+    [
+      64,
+      32,
+      0.4314119000919163
+    ],
+    [
+      96,
+      32,
+      0.43718969996552914
+    ],
+    [
+      0,
+      32,
+      0.4393146000802517
+    ],
+    [
+      32,
+      32,
+      0.4328992000082508
+    ],
+    [
+      64,
+      32,
+      0.43255360005423427
+    ],
+    [
+      96,
+      32,
+      0.4363776999525726
+    ],
+    [
+      0,
+      32,
+      0.43477519997395575
+    ],
+    [
+      32,
+      32,
+      0.436568999895826
+    ],
+    [
+      64,
+      32,
+      0.4436237000627443
+    ],
+    [
+      96,
+      32,
+      0.43713460001163185
+    ],
+    [
+      0,
+      32,
+      0.4360451999818906
+    ],
+    [
+      32,
+      32,
+      0.4385537999914959
+    ],
+    [
+      64,
+      32,
+      0.4374803000828251
+    ],
+    [
+      96,
+      32,
+      0.43831540003884584
+    ],
+    [
+      0,
+      32,
+      0.45291289989836514
+    ],
+    [
+      32,
+      32,
+      0.44396309996955097
+    ],
+    [
+      64,
+      32,
+      0.43443779996596277
+    ],
+    [
+      96,
+      32,
+      0.46682970004621893
+    ],
+    [
+      0,
+      32,
+      0.45695560006424785
+    ],
+    [
+      32,
+      32,
+      0.45679279998876154
+    ],
+    [
+      64,
+      32,
+      0.434066400048323
+    ],
+    [
+      96,
+      32,
+      0.43341850000433624
+    ],
+    [
+      0,
+      32,
+      0.43581920000724494
+    ],
+    [
+      32,
+      32,
+      0.4338241000659764
+    ],
+    [
+      64,
+      32,
+      0.43365130003076047
+    ],
+    [
+      96,
+      32,
+      0.44579330005217344
+    ]
+  ],
+  "joules_per_query": 1.084091407366607,
+  "queries_per_second": 72.88416786194615,
+  "median_latency_ms": 435.8572000055574,
+  "p95_latency_ms": 457.3805350519251,
+  "refined_vectors_per_query": 121.3125,
+  "selected_tiles_per_query": 114.2890625,
+  "residual_payload_bytes_per_query": 6550.875,
+  "refinement_fraction": 0.00010250195603938779,
+  "method": "energy-original",
+  "batch": 32,
+  "round": 1,
+  "settings": {
+    "mode": "energy",
+    "budget": 0.025,
+    "cost_intercept": 1e-06,
+    "cost_slope": 1.0,
+    "scorer": "legacy"
+  },
+  "query_ids": [
+    4202,
+    7325,
+    2482,
+    6483,
+    6169,
+    3695,
+    290,
+    16,
+    9929,
+    8223,
+    3402,
+    1136,
+    1401,
+    6296,
+    348,
+    896,
+    8108,
+    2481,
+    6891,
+    7842,
+    4497,
+    4191,
+    7670,
+    7394,
+    1218,
+    9529,
+    7155,
+    6270,
+    8710,
+    6991,
+    5480,
+    2905,
+    8231,
+    7889,
+    9365,
+    9116,
+    3160,
+    3846,
+    7355,
+    5856,
+    6335,
+    2324,
+    8342,
+    6515,
+    585,
+    2954,
+    4453,
+    2547,
+    3667,
+    9649,
+    8046,
+    6660,
+    3646,
+    7397,
+    2633,
+    5121,
+    4828,
+    4567,
+    6041,
+    5766,
+    8825,
+    6208,
+    5755,
+    143,
+    146,
+    108,
+    7576,
+    2857,
+    7012,
+    2654,
+    1441,
+    9593,
+    2167,
+    3358,
+    424,
+    2218,
+    8719,
+    3586,
+    5746,
+    5924,
+    5011,
+    3471,
+    9519,
+    9508,
+    3579,
+    7767,
+    9896,
+    6359,
+    5405,
+    8065,
+    2409,
+    2319,
+    7469,
+    8105,
+    3297,
+    9078,
+    9139,
+    6873,
+    1083,
+    9657,
+    7738,
+    286,
+    2425,
+    7219,
+    2008,
+    5961,
+    6450,
+    715,
+    3004,
+    8992,
+    6204,
+    3548,
+    1662,
+    832,
+    9292,
+    3877,
+    591,
+    2974,
+    5197,
+    6175,
+    2837,
+    9746,
+    5824,
+    4170,
+    4858,
+    6601,
+    4692,
+    3982
+  ],
+  "frozen_sha256": "e61ec79613bf6824e1274f9c2b497c12e3b69607dcd1ddd60f8943b66d1d6b5e",
+  "fingerprint": {
+    "computation": "d4b35fa07e5c0a0ec54b2616190ec676ab7d4c93de78a1ed65155a35b2a2a8f6",
+    "runner": "a4c122afc6f54dd82870aa7bf73086d23672e7aae98e74f5ce6528b40daaddd9"
+  }
+}

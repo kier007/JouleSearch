@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "joulesearch"
+version = "0.2.0"
+description = "An experimental progressive vector quantizer with measured GPU energy benchmarks"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "h5py>=3.10", "nvidia-ml-py>=12", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pybind11>=2.13"]
+demo = ["Pillow>=10", "imageio>=2.34", "imageio-ffmpeg>=0.5"]
+
+[project.scripts]
+joulesearch = "joulesearch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["joulesearch*"]
+
+[tool.setuptools.package-data]
+joulesearch = ["*.pyd", "*.so"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["gpu: requires the compiled CUDA extension and an NVIDIA GPU"]

@@ -1,0 +1,19 @@
+{
+  "vectors": 4096,
+  "dimensions": 100,
+  "mode": "shortlist",
+  "shortlist": 256,
+  "saved_index_verified": true,
+  "first_query_ids": [
+    3511,
+    2148,
+    3386,
+    1662,
+    2645,
+    1520,
+    2902,
+    1488,
+    2448,
+    1600
+  ]
+}

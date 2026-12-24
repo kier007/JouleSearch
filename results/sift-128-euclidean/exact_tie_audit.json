@@ -1,0 +1,18 @@
+{
+  "method": "FP32 with improved L2 norm reuse",
+  "arithmetic": "float64 squared distances on original SIFT coordinates",
+  "records": [
+    {
+      "batch": 1,
+      "differing_neighbor_ids": 5,
+      "affected_queries": 5,
+      "all_exact_equal_distance_boundary_ties": true
+    },
+    {
+      "batch": 32,
+      "differing_neighbor_ids": 5,
+      "affected_queries": 5,
+      "all_exact_equal_distance_boundary_ties": true
+    }
+  ]
+}

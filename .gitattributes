@@ -1,0 +1,5 @@
+# Keep source and measurement bytes stable for the frozen run checks.
+* -text
+*.png binary
+*.npz binary
+*.mp4 binary

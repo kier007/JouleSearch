@@ -1,0 +1,92 @@
+"""Build an offline report directly from the frozen follow-up's measurements."""
+import argparse,csv,json,statistics
+from pathlib import Path
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from joulesearch.experiment import write_json
+
+LABELS={'fp32':'FP32 / cuBLAS','int8':'INT8, improved scorer','int4':'INT4, improved scorer','full':'Full residual, improved scorer','energy-original':'Original energy policy','energy-tiled':'Energy policy, improved scorer','shortlist':'Candidate-only refinement'}
+ORDER=['fp32','int8','int4','full','energy-original','energy-tiled','shortlist']
+
+def generate(results):
+    assert (results/'completion.json').exists(),'Run the frozen confirmation first'
+    validation=json.loads((results/'validation.json').read_text());assert validation['passed']
+    frozen=json.loads((results/'frozen.json').read_text())
+    groups=[];allrows=[]
+    figures=results/'figures';figures.mkdir(exist_ok=True)
+    for name in frozen['configurations']:
+        for batch in [1,32]:
+            rows=[]
+            for method in ORDER:
+                qa=json.loads((results/name/f'quality-b{batch}-{method}.json').read_text())
+                powers=[json.loads(p.read_text()) for p in sorted((results/name).glob(f'power-b{batch}-r*-{method}.json'))]
+                row={'dataset':name,'batch':batch,'method':method,'label':LABELS[method],'recall':qa['recall_at_10'],'gpu_index_bytes':qa['gpu_index_bytes'],'peak_owned_bytes':max([qa['tracked_peak_gpu_bytes']]),'settings':qa['settings'],'rounds':len(powers),'energy':None,'energy_sd':None,'p95_ms':None,'median_ms':None,'qps':None,'refined_fraction':qa['refinement_fraction']}
+                if powers:
+                    assert len(powers)==5
+                    energy=[p['joules_per_query'] for p in powers]
+                    row.update(energy=float(np.mean(energy)),energy_sd=float(np.std(energy,ddof=1)),p95_ms=float(np.mean([p['p95_latency_ms'] for p in powers])),median_ms=float(np.mean([p['median_latency_ms'] for p in powers])),qps=float(np.mean([p['queries_per_second'] for p in powers])),energy_rounds=energy,p95_rounds=[p['p95_latency_ms'] for p in powers],max_sample_gap=max(p['max_sample_gap_seconds'] for p in powers),device_peak_bytes=max(p['device_peak_used_bytes'] for p in powers),residual_bytes=float(np.mean([p['residual_payload_bytes_per_query'] for p in powers])))
+                rows.append(row);allrows.append(row)
+            selected=next(r for r in rows if r['method']=='shortlist')
+            old=next(r for r in rows if r['method']=='energy-original')
+            fp32=next(r for r in rows if r['method']=='fp32')
+            eligible=[r for r in rows if r['method'] in ['int8','int4','full'] and r['recall']>=.95 and r['energy'] is not None]
+            baseline=min(eligible,key=lambda r:r['energy']) if eligible else None
+            comparison={'baseline':baseline['label'] if baseline else None,'compression':fp32['gpu_index_bytes']/selected['gpu_index_bytes'],'energy_saving_vs_original':1-selected['energy']/old['energy'],'latency_ratio_vs_original':selected['p95_ms']/old['p95_ms']}
+            if baseline:
+                comparison.update(energy_saving=1-selected['energy']/baseline['energy'],latency_ratio=selected['p95_ms']/baseline['p95_ms'])
+                comparison['paired_energy_savings']=[1-c/b for c,b in zip(selected['energy_rounds'],baseline['energy_rounds'])]
+            comparison['targets']={'memory':comparison['compression']>=2,'quality':selected['recall']>=.95,'energy':bool(baseline and comparison['energy_saving']>=.10),'latency':bool(baseline and comparison['latency_ratio']<=1.10)}
+            group={'dataset':name,'batch':batch,'rows':rows,'comparison':comparison,'frozen':frozen['configurations'][name][str(batch)]}
+            groups.append(group)
+            measured=[r for r in rows if r['energy'] is not None]
+            shortlabels=[{'fp32':'FP32','int8':'INT8','int4':'INT4','full':'Full','energy-original':'Original','energy-tiled':'Policy +\nscorer','shortlist':'Shortlist'}[r['method']] for r in measured]
+            colors=['#81919c']*len(measured);colors[-1]='#087d75'
+            fig,axs=plt.subplots(1,3,figsize=(13,4.3),layout='constrained')
+            axs[0].bar(shortlabels,[r['energy'] for r in measured],yerr=[r['energy_sd'] for r in measured],capsize=3,color=colors)
+            axs[0].set_ylabel('GPU-board joules / query');axs[0].set_title('Mean ± sample SD, five rounds')
+            axs[1].bar(shortlabels,[r['p95_ms'] for r in measured],color=colors);axs[1].set_ylabel('p95 milliseconds / batch');axs[1].set_title('Mean of five round p95s')
+            axs[2].bar(shortlabels,[r['recall'] for r in measured],color=colors);axs[2].axhline(.95,color='#b2502b',ls='--');axs[2].set_ylim(.85,1.005);axs[2].set_ylabel('Recall@10');axs[2].set_title('872 fresh confirmation queries')
+            for ax in axs:ax.spines[['top','right']].set_visible(False);ax.tick_params(axis='x',labelsize=8);ax.grid(axis='y',alpha=.15);ax.set_axisbelow(True)
+            fig.suptitle(f'{name} • batch {batch} • GTX 1060 6 GB',fontweight='bold')
+            for extension in ['png','svg']:fig.savefig(figures/f'{name}-b{batch}.{extension}',dpi=170)
+            plt.close(fig)
+    write_json(results/'summary.json',{'groups':groups,'validation':validation,'note':'GPU board energy only; 128 fresh repeated energy queries, 872 fresh quality queries per dataset.'})
+    with (results/'summary.csv').open('w',newline='',encoding='utf-8') as f:
+        fields=['dataset','batch','method','recall','gpu_index_bytes','peak_owned_bytes','energy','energy_sd','p95_ms','median_ms','qps','refined_fraction','rounds']
+        writer=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');writer.writeheader();writer.writerows(allrows)
+    payload=json.dumps({'groups':groups,'validation':validation},allow_nan=False).replace('</','<\\/')
+    html=TEMPLATE.replace('__DATA__',payload)
+    (results/'report.html').write_text(html,encoding='utf-8')
+    print(json.dumps([{'dataset':g['dataset'],'batch':g['batch'],**g['comparison']} for g in groups],indent=2))
+
+TEMPLATE='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JouleSearch v2 — candidate-only refinement</title>
+<style>
+:root{font-family:system-ui,Segoe UI,sans-serif;color:#1a2b37;background:#f2f5f6;line-height:1.6}body{max-width:1150px;margin:auto;padding:40px 28px}h1{font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.1;letter-spacing:-.04em;margin:12px 0 22px}h2{margin-top:38px;line-height:1.3}p{max-width:900px}.eyebrow{font-size:.8rem;font-weight:750;letter-spacing:.13em;color:#087d75}a{color:#006b80}header{border-bottom:1px solid #c9d4d9;padding-bottom:25px}.subtitle,.muted{color:#536b7a}.controls{display:flex;flex-wrap:wrap;gap:18px;margin:28px 0}label{display:grid;font-size:.85rem;gap:5px}select{padding:10px;border:1px solid #aabcc7;border-radius:4px;background:white;color:inherit;font:inherit}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.metric{padding:20px;background:white;border-top:3px solid #087d75}.value{font-size:1.9rem;font-weight:750}.metric small{display:block;color:#536b7a}.pass{color:#087d75}.fail{color:#ac4828}.panel{background:white;padding:22px;margin:22px 0;border-radius:4px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:.88rem;white-space:nowrap}td,th{text-align:left;padding:12px;border-bottom:1px solid #d5dfe4}th{background:#e8eef1}.chosen{background:#e5f4f1}img{width:100%;height:auto}li{margin:10px 0}code{background:#e5ebee;padding:2px 4px;border-radius:3px}pre{overflow:auto;padding:18px;background:#192b37;color:#ecf5f4;font-size:.85rem}details{border-top:1px solid #c9d4d9;padding:15px 0}summary{cursor:pointer;font-weight:650}footer{border-top:1px solid #c9d4d9;margin-top:40px;padding-top:20px}button{padding:10px 18px;background:#087d75;color:white;border:0;border-radius:4px;cursor:pointer}@media(max-width:650px){body{padding:26px 16px}.metrics{grid-template-columns:repeat(2,1fr)}.panel{padding:14px}.metric{padding:14px}.value{font-size:1.55rem}}@media print{.controls,button{display:none}body{padding:0;background:white}details{break-inside:avoid}}
+</style>
+<header><div class="eyebrow">LOCAL RESEARCH · MEASURED FOLLOW-UP</div><h1>JouleSearch, refined.</h1><p class="subtitle">A compact candidate list replaces database-wide refinement. Packed scoring now reuses vectors across queries. The original negative study remains preserved.</p><p>GTX 1060 6 GB · Complete GloVe and SIFT databases · 872 previously unused confirmation queries per dataset</p></header>
+<div class="controls"><label>Dataset<select id="dataset"><option value="glove-100-angular">GloVe · cosine similarity</option><option value="sift-128-euclidean">SIFT · squared Euclidean distance</option></select></label><label>Queries per batch<select id="batch"><option>1</option><option>32</option></select></label><button onclick="window.print()">Print this view</button></div>
+<h2 id="verdict"></h2><p id="explanation"></p><p id="fp32-note" class="muted"></p><div class="metrics" id="metrics"></div>
+<div class="panel"><img id="chart" alt="Measured energy, latency and retrieval quality for all measured methods"><p class="muted">Energy error bars show sample standard deviations across five randomized rounds. The p95 is computed per complete batch and summarized as the mean of the five round p95s.</p></div>
+<h2>Matched comparison</h2><div class="tablewrap"><table><thead><tr><th>Method</th><th>Recall@10</th><th>Index MiB</th><th>J/query ± SD</th><th>p95 ms/batch</th><th>Queries/s</th></tr></thead><tbody id="rows"></tbody></table></div><p class="muted">INT4 is checked for quality. Energy windows are omitted when it fails the 0.95 recall requirement. The qualifying static comparison includes INT8, INT4 when eligible, and full residual decoding.</p>
+<h2>What changed</h2><ol><li><strong>Measure each stage.</strong> CUDA events expose scoring, selection, uncertainty, refinement and result transfer time. These diagnostics are separate from uninstrumented energy measurements.</li><li><strong>Keep a compact shortlist.</strong> Four radix-histogram passes find the coarse-score cutoff. Boundary ties use original row IDs. Only the requested candidate IDs are gathered.</li><li><strong>Refine candidates only.</strong> Residual work launches for the shortlist. Final top-10 selection processes that shortlist, with no second database-wide ranking pass.</li><li><strong>Reuse decoded data.</strong> For batches of at least eight, a shared-memory tile scores 32 vectors against eight queries. Smaller batches use eight lanes per vector. Neither approach expands the complete index to floating point.</li><li><strong>Improve the baselines too.</strong> INT8 and full residual decoding receive the same improved scorer. FP32 reuses each query’s squared norm instead of recomputing it for every database vector.</li></ol>
+<h2>How to interpret this result</h2><p id="interpretation"></p><p>The new method uses a fixed shortlist selected on development data. It does not establish the original energy-priority rule as successful, and it does not establish a new quantization algorithm. The contribution is an implemented and measured GPU search improvement.</p>
+<details><summary>Frozen configuration</summary><pre id="frozen"></pre></details>
+<details><summary>Variation across paired rounds</summary><pre id="rounds"></pre></details>
+<details><summary>Remaining scan cost and cluster routing</summary><p>The revised method still scans every packed base vector. The development profile identifies that scan as the principal remaining stage for large batches. An inverted-file/cluster-routing layer is a separate next hypothesis: it would change candidate coverage and require a new holdout and matched routed baselines. It is not part of the measured v2 claim.</p></details>
+<h2>Reproducible protocol</h2><p>The original study used the first 128 of its 1,000 reserved calibration queries. This follow-up reserves the remaining 872 for fresh confirmation; they are disjoint from all original development and final-test queries. The original 1,000 development queries select a shortlist from 32, 64, 128, 256, 512 and 1,024. A 0.96 development recall margin is used when attainable, otherwise the 0.95 target. A documented pre-confirmation amendment prefers higher recall among settings within 5% of the lowest qualifying development energy, with smaller shortlists breaking equal-recall ties. This band is an engineering tolerance, not a confidence interval. The initial selection is retained. All four configurations are frozen before confirmation.</p><p>Recall uses every one of the 872 confirmation queries. GPU energy repeats the first 128 of those queries in matched, warmed workloads lasting at least 30 seconds, finishing whole query cycles. Five randomized rounds compare methods at each dataset/batch size. A fresh query holdout does not make these public datasets statistically independent of their previous research history.</p>
+<h2>Measurement limits</h2><ul><li>NVML estimates gross GPU-board energy. CPU electricity, display power and wall-plug losses are excluded.</li><li>Search latency includes host preprocessing and transfers. Stage timings are diagnostics and include stream launch gaps; they are not per-kernel energy measurements.</li><li>Resident GPU index bytes include both packed streams, scales, norms and error bounds. Owned temporary allocations are tracked separately, including radix-selection scratch. CUDA context, cuBLAS workspace and internal Thrust allocations are excluded from the owned counter; device-wide NVML peaks are retained in raw records.</li><li>Residual payload counts are logical requested bytes, not physical DRAM traffic counters.</li><li>The study uses one GPU under Windows WDDM. Outcomes do not imply superiority over production ANN indexes, other GPUs, TurboQuant or RaBitQ.</li><li>The follow-up reuses the original encoding and index build; it makes no new index-build energy claim. Any next algorithm change requires a new experiment and fresh confirmation evidence.</li></ul>
+<h2>Run the new path</h2><pre>from joulesearch import load
+index = load("index.npz", backend="cuda")
+result = index.search(queries, k=10, mode="shortlist",
+                      shortlist=256, scorer="tiled")
+profile = index.search(queries, mode="shortlist",
+                       shortlist=256, profile=True)</pre><p>The example size is illustrative. Use the dataset/batch-specific frozen setting in this report to reproduce a measured result.</p>
+<footer><p id="validation"></p><p><a href="summary.csv">Comparison CSV</a> · <a href="summary.json">Full summary</a> · <a href="frozen.json">Frozen settings and query IDs</a> · <a href="validation.json">Independent audit</a> · <a href="tests.xml">Tests</a> · <a href="profile-original.json">Original stage timings</a> · <a href="probe-radix-development.json">Revised development timings</a></p><p><a href="https://docs.nvidia.com/cuda/archive/12.8.0/cuda-runtime-api/group__CUDART__EVENT.html">CUDA event timing</a> · <a href="https://github.com/erikbern/ann-benchmarks">ANN-Benchmarks datasets</a> · <a href="https://github.com/facebookresearch/faiss/wiki/Faiss-indexes">IVF background for a future routing experiment</a></p></footer>
+<script>const data=__DATA__;const byId=id=>document.getElementById(id);const pct=x=>(100*x).toFixed(1)+'%';const fmt=(x,n=3)=>x===null?'—':x.toFixed(n);function render(){const g=data.groups.find(x=>x.dataset===byId('dataset').value&&x.batch===Number(byId('batch').value));const c=g.comparison;const s=g.rows.find(x=>x.method==='shortlist');const fp=g.rows.find(x=>x.method==='fp32');byId('fp32-note').textContent=`FP32 used ${fp.energy.toFixed(3)} J/query versus ${s.energy.toFixed(3)} for this compressed path, with ${c.compression.toFixed(2)}× the resident index size. ${fp.energy<s.energy?'FP32 is therefore more energy efficient for this workload when its larger index fits.':''}`;const passed=Object.values(c.targets).every(Boolean);byId('verdict').textContent=passed?'This workload met all four study targets.':'This workload did not meet all four study targets.';byId('explanation').textContent=`Compared with ${c.baseline}, candidate-only refinement used ${pct(Math.abs(c.energy_saving))} ${c.energy_saving>=0?'less':'more'} GPU energy per query and ${c.latency_ratio.toFixed(2)}× its p95 batch latency.`;const cards=[[c.compression.toFixed(2)+'×','Index compression',c.targets.memory],[pct(s.recall),'Recall@10',c.targets.quality],[s.energy.toFixed(3)+' J','GPU energy / query',c.targets.energy],[s.p95_ms.toFixed(2)+' ms','p95 batch latency',c.targets.latency]];byId('metrics').innerHTML=cards.map(([v,l,p])=>`<div class="metric"><div class="value ${p?'pass':'fail'}">${v}</div><small>${l}<br>Target ${p?'met':'missed'}</small></div>`).join('');byId('chart').src=`figures/${g.dataset}-b${g.batch}.png`;byId('rows').innerHTML=g.rows.map(r=>`<tr class="${r.method==='shortlist'?'chosen':''}"><td>${r.label}</td><td>${r.recall.toFixed(4)}</td><td>${(r.gpu_index_bytes/1048576).toFixed(2)}</td><td>${r.energy===null?'Not measured':fmt(r.energy)+' ± '+fmt(r.energy_sd)}</td><td>${fmt(r.p95_ms,2)}</td><td>${fmt(r.qps,1)}</td></tr>`).join('');byId('interpretation').textContent=`Relative to the original policy rerun on the same fresh queries, the new path used ${pct(Math.abs(c.energy_saving_vs_original))} ${c.energy_saving_vs_original>=0?'less':'more'} energy. It refined ${pct(s.refined_fraction)} of the database per query. That comparison includes scorer improvements; the “Energy policy, improved scorer” row helps separate those improvements from the new candidate-selection path.`;byId('frozen').textContent=JSON.stringify(g.frozen,null,2);byId('rounds').textContent=JSON.stringify({paired_energy_savings:c.paired_energy_savings,shortlist_energy:s.energy_rounds,shortlist_p95_ms:s.p95_rounds},null,2);byId('validation').textContent=`Audit passed: ${data.validation.quality_files} quality files and ${data.validation.energy_windows} energy windows. Original study preserved.`;}byId('dataset').onchange=render;byId('batch').onchange=render;render();</script></html>'''
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--results',type=Path,required=True)
+    generate(p.parse_args().results)

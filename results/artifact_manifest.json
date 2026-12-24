@@ -1,0 +1,46 @@
+{
+  "recorded_unix": 1793893782.4141078,
+  "indexes": [
+    {
+      "file": "glove-100-angular-fp32.npz",
+      "bytes": 478181412,
+      "sha256": "dc12d6e17712da2e00a16a34b4314a0d5ffd52d166287cfb38e0be05608213af"
+    },
+    {
+      "file": "glove-100-angular-int8.npz",
+      "bytes": 127861502,
+      "sha256": "3f0d0142fe9559f5945377530cd3052e39136ef9139aea10416aea93b0f72792"
+    },
+    {
+      "file": "glove-100-angular-int4.npz",
+      "bytes": 68685806,
+      "sha256": "59b2e409b18adce63cb41b4ca69177f4f2df161951a3115b5245bfb6e1f86938"
+    },
+    {
+      "file": "glove-100-angular-progressive.npz",
+      "bytes": 137330386,
+      "sha256": "6987db5f0ce76be2869cb85a8d4669cfae1f4f76c17b1bddb09075c1974e4435"
+    },
+    {
+      "file": "sift-128-euclidean-fp32.npz",
+      "bytes": 516067276,
+      "sha256": "aba45496a41ac76f1a13ade77f25015770c8f3263a203b2aa7283653c8c4b84d"
+    },
+    {
+      "file": "sift-128-euclidean-int8.npz",
+      "bytes": 136067510,
+      "sha256": "0fb30e1cce467d069360e21683d5370ec3b59cc6e7c4494a859997dc7b2cff50"
+    },
+    {
+      "file": "sift-128-euclidean-int4.npz",
+      "bytes": 72067514,
+      "sha256": "a8dbb0e92c407097eb5a06daa8f460ba3da1c943839abf91e0448fc4658341ac"
+    },
+    {
+      "file": "sift-128-euclidean-progressive.npz",
+      "bytes": 144068286,
+      "sha256": "781fc425c4c17f318ab0bfe883d9f218d85cfc95b57c6d6ab407107816343fa9"
+    }
+  ],
+  "note": "Index-build performance is inherited from the original study; this follow-up measures search only."
+}

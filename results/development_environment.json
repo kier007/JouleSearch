@@ -1,0 +1,15 @@
+{
+  "fingerprint": {
+    "computation": "d4b35fa07e5c0a0ec54b2616190ec676ab7d4c93de78a1ed65155a35b2a2a8f6",
+    "runner": "a4c122afc6f54dd82870aa7bf73086d23672e7aae98e74f5ce6528b40daaddd9"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "gpu": "NVIDIA GeForce GTX 1060 6GB",
+    "driver": "582.66",
+    "memory_bytes": 6442450944,
+    "power_limit_watts": 120.0
+  },
+  "started_unix": 1793892864.1586502,
+  "seconds": 30
+}

@@ -1,0 +1,11713 @@
+{
+  "joules": 2393.519030219495,
+  "seconds": 30.30478329991456,
+  "average_watts": 78.98155900115752,
+  "max_sample_gap_seconds": 0.12520390003919601,
+  "device_peak_used_bytes": 2110300160,
+  "samples": [
+    {
+      "seconds": 2.8999056667089462e-06,
+      "watts": 55.487,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 0.108498299960047,
+      "watts": 75.8,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 89
+    },
+    {
+      "seconds": 0.21638439991511405,
+      "watts": 77.13,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 0.32554250000976026,
+      "watts": 78.523,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 0.43432169989682734,
+      "watts": 81.86,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 0.54045239998959,
+      "watts": 78.856,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 0.6479060999117792,
+      "watts": 82.086,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 0.755559999961406,
+      "watts": 78.998,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 0.8620212000096217,
+      "watts": 74.702,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 0.9711986999027431,
+      "watts": 74.945,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 1.0773776998976246,
+      "watts": 78.709,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 1.200678599998355,
+      "watts": 78.6,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 1.3073759999824688,
+      "watts": 77.977,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 1.416585800005123,
+      "watts": 82.395,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 1.5234661999857053,
+      "watts": 78.234,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 1.631683599902317,
+      "watts": 82.876,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 1.7384117000037804,
+      "watts": 80.16,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 1.8456200999207795,
+      "watts": 76.258,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 1.9537486999761313,
+      "watts": 77.4,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 2.061090899980627,
+      "watts": 81.433,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 2.1815573999192566,
+      "watts": 76.244,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 2.3054737999336794,
+      "watts": 77.188,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 2.413444499950856,
+      "watts": 79.914,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 2.521576799917966,
+      "watts": 75.666,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 2.6436031999764964,
+      "watts": 78.971,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 2.764719699975103,
+      "watts": 77.753,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 2.8877841999055818,
+      "watts": 75.974,
+      "used_bytes": 2110300160,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 2.996430299943313,
+      "watts": 75.299,
+      "used_bytes": 2099421184,
+      "temperature_c": 72,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 3.102589799906127,
+      "watts": 82.045,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 3.227793699945323,
+      "watts": 79.157,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 3.3379715000046417,
+      "watts": 80.495,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 3.4434402999468148,
+      "watts": 78.586,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 3.5537198999663815,
+      "watts": 79.841,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 3.6598544999724254,
+      "watts": 78.009,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 3.768247399944812,
+      "watts": 78.298,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 3.874545499915257,
+      "watts": 76.501,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 3.983319799997844,
+      "watts": 80.693,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 4.0894145999336615,
+      "watts": 77.111,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 4.196408199961297,
+      "watts": 81.509,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 4.304138699895702,
+      "watts": 76.36,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 4.410505499923602,
+      "watts": 78.554,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 4.518905899953097,
+      "watts": 78.451,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 4.625479399925098,
+      "watts": 78.869,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 4.747406699927524,
+      "watts": 74.786,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 4.856127999955788,
+      "watts": 81.062,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 4.966380600002594,
+      "watts": 79.144,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 5.073213399969973,
+      "watts": 77.496,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 5.179089799989015,
+      "watts": 74.833,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 5.287609999999404,
+      "watts": 78.971,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 86
+    },
+    {
+      "seconds": 5.397237899946049,
+      "watts": 80.292,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 5.505287599982694,
+      "watts": 77.701,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 5.6140954999718815,
+      "watts": 80.263,
+      "used_bytes": 2091032576,
+      "temperature_c": 72,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 5.7244301999453455,
+      "watts": 76.802,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 5.8317283999640495,
+      "watts": 80.471,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 5.95366329990793,
+      "watts": 76.328,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 6.062040299992077,
+      "watts": 78.105,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 6.173329099896364,
+      "watts": 77.451,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 6.296587899909355,
+      "watts": 76.713,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 6.403379199909978,
+      "watts": 78.311,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 6.509295099996962,
+      "watts": 76.038,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 90
+    },
+    {
+      "seconds": 6.617879299912602,
+      "watts": 80.063,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 84
+    },
+    {
+      "seconds": 6.725248800008558,
+      "watts": 78.228,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 84
+    },
+    {
+      "seconds": 6.832680499996059,
+      "watts": 77.13,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 6.9394234999781474,
+      "watts": 80.648,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 7.046162699931301,
+      "watts": 79.785,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 7.154838599963114,
+      "watts": 78.451,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 7.262853999971412,
+      "watts": 75.974,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 7.372088699950837,
+      "watts": 78.63,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 7.480130399926566,
+      "watts": 79.914,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 7.588249399908818,
+      "watts": 78.81,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 7.6970935999415815,
+      "watts": 83.652,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 7.806081699905917,
+      "watts": 75.255,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 7.914251099922694,
+      "watts": 78.663,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 8.022208499955013,
+      "watts": 77.842,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 8.129111199988984,
+      "watts": 80.342,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 8.237949199974537,
+      "watts": 79.848,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 8.359233199968003,
+      "watts": 82.094,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 8.481302900006995,
+      "watts": 77.015,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 8.58853629999794,
+      "watts": 78.213,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 8.69712809997145,
+      "watts": 81.956,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 8.805209199897945,
+      "watts": 80.415,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 8.91245559998788,
+      "watts": 80.849,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 9.018446099944413,
+      "watts": 77.848,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 9.126127799972892,
+      "watts": 77.874,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 9.237075999961235,
+      "watts": 79.798,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 9.342037399997935,
+      "watts": 80.972,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 9.450286499923095,
+      "watts": 80.597,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 9.558378599933349,
+      "watts": 77.496,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 9.667211399995722,
+      "watts": 79.984,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 9.774061599979177,
+      "watts": 76.713,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 9.88217779994011,
+      "watts": 79.271,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 10.005799299920909,
+      "watts": 74.929,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 10.11127829994075,
+      "watts": 81.062,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 10.219309699954465,
+      "watts": 81.097,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 10.326171699911356,
+      "watts": 78.945,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 10.433283899910748,
+      "watts": 79.572,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 10.542155399918556,
+      "watts": 77.425,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 10.666224699933082,
+      "watts": 81.254,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 10.774298199918121,
+      "watts": 79.549,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 10.882704899995588,
+      "watts": 79.722,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 10.989177099894732,
+      "watts": 78.63,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.096282299957238,
+      "watts": 79.811,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.206088699982502,
+      "watts": 80.362,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.314263299922459,
+      "watts": 81.462,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 11.42118299996946,
+      "watts": 78.309,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.528057299903594,
+      "watts": 78.81,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.636993299936876,
+      "watts": 79.144,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.743279699934646,
+      "watts": 77.001,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.852698299917392,
+      "watts": 81.688,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 11.958356599905528,
+      "watts": 79.675,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 12.066509299911559,
+      "watts": 78.74,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 12.174115799949504,
+      "watts": 78.298,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 12.281211399938911,
+      "watts": 82.299,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 12.388268399983644,
+      "watts": 79.542,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 12.49712349998299,
+      "watts": 80.65,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 12.606178799993359,
+      "watts": 79.456,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 12.713208299945109,
+      "watts": 83.968,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 12.83715779997874,
+      "watts": 78.438,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 12.944678399944678,
+      "watts": 79.874,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.053168499958701,
+      "watts": 78.971,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.17628929996863,
+      "watts": 80.368,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 13.28312559996266,
+      "watts": 81.425,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.389312399900518,
+      "watts": 79.197,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.497053999919444,
+      "watts": 83.783,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 13.605477400007658,
+      "watts": 77.656,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.71114069991745,
+      "watts": 79.914,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.819567499915138,
+      "watts": 78.479,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 13.928071899921633,
+      "watts": 81.178,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 14.035634399973787,
+      "watts": 81.357,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 14.142116699949838,
+      "watts": 79.004,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 14.25006529991515,
+      "watts": 80.697,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 14.372164199943654,
+      "watts": 79.337,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 14.480095899896696,
+      "watts": 82.876,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 14.588166499976069,
+      "watts": 77.881,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 14.695753899984993,
+      "watts": 77.496,
+      "used_bytes": 2091032576,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 14.804450599942356,
+      "watts": 76.616,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 14.913475299952552,
+      "watts": 80.78,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 15.021251500002109,
+      "watts": 79.32,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 15.129283899907023,
+      "watts": 83.013,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 15.238623799989,
+      "watts": 79.037,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 15.34617769997567,
+      "watts": 79.21,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 15.455241499934345,
+      "watts": 80.518,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 15.564147599972785,
+      "watts": 77.65,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 15.688712799921632,
+      "watts": 78.554,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 15.795286699896678,
+      "watts": 78.842,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 15.902856700005941,
+      "watts": 82.203,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 16.012217599898577,
+      "watts": 78.099,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 16.120199299999513,
+      "watts": 75.697,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 16.227290299953893,
+      "watts": 80.14,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 16.335940299904905,
+      "watts": 79.153,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 16.44215889996849,
+      "watts": 79.164,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 16.548299299902283,
+      "watts": 81.605,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 16.655523299938068,
+      "watts": 79.35,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 16.761320399935357,
+      "watts": 79.625,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 16.87381529994309,
+      "watts": 77.387,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 16.994145400007255,
+      "watts": 77.4,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 17.11570809991099,
+      "watts": 81.351,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 85
+    },
+    {
+      "seconds": 17.2240217999788,
+      "watts": 79.383,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 17.331397800007835,
+      "watts": 80.843,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 17.44360339990817,
+      "watts": 65.114,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 17.546930099953897,
+      "watts": 77.656,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 17.654630700009875,
+      "watts": 78.58,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 17.763122499920428,
+      "watts": 78.33,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 17.869874899974093,
+      "watts": 76.308,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 17.97813760000281,
+      "watts": 81.467,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 18.08991519990377,
+      "watts": 77.708,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 18.195208599907346,
+      "watts": 78.875,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 18.30223119992297,
+      "watts": 80.388,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 18.410418099956587,
+      "watts": 79.811,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 18.51743359991815,
+      "watts": 80.395,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 18.62412339996081,
+      "watts": 75.749,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 18.73318539990578,
+      "watts": 77.72,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 18.84016179991886,
+      "watts": 72.511,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 18.94920859998092,
+      "watts": 80.518,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.055167299928144,
+      "watts": 75.075,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.163237300002947,
+      "watts": 86.385,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.285266499966383,
+      "watts": 75.429,
+      "used_bytes": 2108727296,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.393178099999204,
+      "watts": 77.74,
+      "used_bytes": 2098765824,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 19.501128899981268,
+      "watts": 80.538,
+      "used_bytes": 2096930816,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.6102424999699,
+      "watts": 81.295,
+      "used_bytes": 2096930816,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.716238699969836,
+      "watts": 81.605,
+      "used_bytes": 2096930816,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 19.824395999894477,
+      "watts": 76.263,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 19.93210309999995,
+      "watts": 79.562,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 20.040334099903703,
+      "watts": 78.374,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 20.1461316999048,
+      "watts": 85.264,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 20.26887649996206,
+      "watts": 78.976,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 20.377095000003465,
+      "watts": 76.296,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 20.48602759989444,
+      "watts": 77.335,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 20.593243299983442,
+      "watts": 77.175,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 20.70174509997014,
+      "watts": 77.573,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 20.807209399994463,
+      "watts": 78.838,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 20.93012719997205,
+      "watts": 78.1,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 21.053390099899843,
+      "watts": 78.311,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 21.161284099915065,
+      "watts": 81.53,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 21.26904599997215,
+      "watts": 80.083,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 21.391203099978156,
+      "watts": 77.785,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 21.498152099899016,
+      "watts": 79.881,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 21.607179099926725,
+      "watts": 76.763,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 21.714253399986774,
+      "watts": 80.229,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 21.822367499931715,
+      "watts": 77.079,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 21.930103999911807,
+      "watts": 79.606,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 22.0379166000057,
+      "watts": 77.239,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 22.14426239999011,
+      "watts": 78.985,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 22.25463499990292,
+      "watts": 80.01,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 22.363398099900223,
+      "watts": 80.395,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 22.471933299908414,
+      "watts": 77.945,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 22.579102399991825,
+      "watts": 83.261,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 22.68696659989655,
+      "watts": 81.241,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 22.793140699970536,
+      "watts": 78.67,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 22.90033079998102,
+      "watts": 76.583,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.022161799948663,
+      "watts": 78.707,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.129078899975866,
+      "watts": 79.941,
+      "used_bytes": 2077794304,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.237742999917828,
+      "watts": 75.839,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.345173299894668,
+      "watts": 79.967,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.453713499940932,
+      "watts": 77.983,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.56286619999446,
+      "watts": 78.228,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.672380600008182,
+      "watts": 79.263,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 23.779146099928766,
+      "watts": 82.279,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 23.88934699993115,
+      "watts": 76.161,
+      "used_bytes": 2095489024,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 23.998113799956627,
+      "watts": 80.328,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 24.106683999998495,
+      "watts": 79.188,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 24.229091799934395,
+      "watts": 81.075,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 24.339116199989803,
+      "watts": 78.624,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 24.446501999977045,
+      "watts": 83.55,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 24.555545599898323,
+      "watts": 79.26,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 24.66251719999127,
+      "watts": 80.746,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 24.772344299941324,
+      "watts": 76.79,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 24.881165199913085,
+      "watts": 79.838,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 24.988599499920383,
+      "watts": 76.725,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 25.096148199983872,
+      "watts": 78.215,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 25.204571199952625,
+      "watts": 77.316,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 25.31112729990855,
+      "watts": 78.035,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 25.418195099919103,
+      "watts": 80.773,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 25.525107799912803,
+      "watts": 77.592,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 25.634335699956864,
+      "watts": 80.037,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 25.757236299919896,
+      "watts": 78.617,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 25.866139599937014,
+      "watts": 79.509,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 25.973458099993877,
+      "watts": 79.35,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 26.08112979994621,
+      "watts": 79.466,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 26.18921089998912,
+      "watts": 78.926,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.296149599947967,
+      "watts": 82.842,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.4036996999057,
+      "watts": 80.203,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.511163199902512,
+      "watts": 81.592,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.618252599961124,
+      "watts": 80.409,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.727342400001362,
+      "watts": 81.55,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.833257299964316,
+      "watts": 79.612,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 26.942205199971795,
+      "watts": 80.789,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 27.05142989999149,
+      "watts": 82.21,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 27.157513799960725,
+      "watts": 77.798,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 27.266614599968307,
+      "watts": 79.748,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 27.374135799938813,
+      "watts": 77.207,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 27.482322299969383,
+      "watts": 82.169,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 27.588600799907,
+      "watts": 78.228,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 27.69731039996259,
+      "watts": 78.714,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 27.80454409995582,
+      "watts": 78.009,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 27.910157999955118,
+      "watts": 77.316,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 28.01972619991284,
+      "watts": 78.738,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 93
+    },
+    {
+      "seconds": 28.127156700007617,
+      "watts": 80.342,
+      "used_bytes": 2094964736,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 28.235469899955206,
+      "watts": 76.642,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 28.34414529998321,
+      "watts": 79.977,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 28.451231799903326,
+      "watts": 81.427,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 28.558102699927986,
+      "watts": 79.655,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 28.665229599922895,
+      "watts": 82.711,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 96
+    },
+    {
+      "seconds": 28.772229700000025,
+      "watts": 74.45,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 28.880394599982537,
+      "watts": 79.861,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 29.00372369994875,
+      "watts": 78.498,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 92
+    },
+    {
+      "seconds": 29.1122347000055,
+      "watts": 78.471,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 29.21927020000294,
+      "watts": 80.583,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 29.325125799980015,
+      "watts": 82.91,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    },
+    {
+      "seconds": 29.432269799988717,
+      "watts": 81.261,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 29.54115159995854,
+      "watts": 76.713,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 91
+    },
+    {
+      "seconds": 29.64830339991022,
+      "watts": 79.009,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 29.75613309990149,
+      "watts": 77.483,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 29.864210499916226,
+      "watts": 75.218,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 29.972212699940428,
+      "watts": 76.802,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 30.096275899908505,
+      "watts": 79.592,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 30.20329259999562,
+      "watts": 82.107,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 94
+    },
+    {
+      "seconds": 30.302813199930824,
+      "watts": 74.851,
+      "used_bytes": 2077270016,
+      "temperature_c": 73,
+      "gpu_utilization": 95
+    }
+  ],
+  "telemetry_errors": [],
+  "scope": "gross GPU board energy estimated from NVML power samples",
+  "queries": 1920,
+  "calls": [
+    [
+      0,
+      1,
+      0.015567600028589368
+    ],
+    [
+      1,
+      1,
+      0.014119399944320321
+    ],
+    [
+      2,
+      1,
+      0.013720900053158402
+    ],
+    [
+      3,
+      1,
+      0.01971569994930178
+    ],
+    [
+      4,
+      1,
+      0.015081000048667192
+    ],
+    [
+      5,
+      1,
+      0.0168121000751853
+    ],
+    [
+      6,
+      1,
+      0.0159331999020651
+    ],
+    [
+      7,
+      1,
+      0.017848400049842894
+    ],
+    [
+      8,
+      1,
+      0.016081899986602366
+    ],
+    [
+      9,
+      1,
+      0.017179399961605668
+    ],
+    [
+      10,
+      1,
+      0.01326919998973608
+    ],
+    [
+      11,
+      1,
+      0.018028600024990737
+    ],
+    [
+      12,
+      1,
+      0.016563800047151744
+    ],
+    [
+      13,
+      1,
+      0.016082000103779137
+    ],
+    [
+      14,
+      1,
+      0.015154600027017295
+    ],
+    [
+      15,
+      1,
+      0.016079199966043234
+    ],
+    [
+      16,
+      1,
+      0.01534789998549968
+    ],
+    [
+      17,
+      1,
+      0.016534899943508208
+    ],
+    [
+      18,
+      1,
+      0.01593760005198419
+    ],
+    [
+      19,
+      1,
+      0.016215200070291758
+    ],
+    [
+      20,
+      1,
+      0.015870000002905726
+    ],
+    [
+      21,
+      1,
+      0.015714999986812472
+    ],
+    [
+      22,
+      1,
+      0.015063200029544532
+    ],
+    [
+      23,
+      1,
+      0.016273300047032535
+    ],
+    [
+      24,
+      1,
+      0.01635980000719428
+    ],
+    [
+      25,
+      1,
+      0.013067500083707273
+    ],
+    [
+      26,
+      1,
+      0.012292700004763901
+    ],
+    [
+      27,
+      1,
+      0.016826200066134334
+    ],
+    [
+      28,
+      1,
+      0.01596580003388226
+    ],
+    [
+      29,
+      1,
+      0.015338000026531518
+    ],
+    [
+      30,
+      1,
+      0.015169700025580823
+    ],
+    [
+      31,
+      1,
+      0.01524280000012368
+    ],
+    [
+      32,
+      1,
+      0.015644599916413426
+    ],
+    [
+      33,
+      1,
+      0.016653000027872622
+    ],
+    [
+      34,
+      1,
+      0.0154146000277251
+    ],
+    [
+      35,
+      1,
+      0.01479110005311668
+    ],
+    [
+      36,
+      1,
+      0.014270700048655272
+    ],
+    [
+      37,
+      1,
+      0.01842079998459667
+    ],
+    [
+      38,
+      1,
+      0.014397699967958033
+    ],
+    [
+      39,
+      1,
+      0.011367400060407817
+    ],
+    [
+      40,
+      1,
+      0.01641779998317361
+    ],
+    [
+      41,
+      1,
+      0.016160900006070733
+    ],
+    [
+      42,
+      1,
+      0.01624279993120581
+    ],
+    [
+      43,
+      1,
+      0.015435700071975589
+    ],
+    [
+      44,
+      1,
+      0.01684259995818138
+    ],
+    [
+      45,
+      1,
+      0.01502349996007979
+    ],
+    [
+      46,
+      1,
+      0.016821399913169444
+    ],
+    [
+      47,
+      1,
+      0.01614339998923242
+    ],
+    [
+      48,
+      1,
+      0.014800400007516146
+    ],
+    [
+      49,
+      1,
+      0.016242999932728708
+    ],
+    [
+      50,
+      1,
+      0.01486039999872446
+    ],
+    [
+      51,
+      1,
+      0.013049800065346062
+    ],
+    [
+      52,
+      1,
+      0.01768460008315742
+    ],
+    [
+      53,
+      1,
+      0.021084400010295212
+    ],
+    [
+      54,
+      1,
+      0.01637910003773868
+    ],
+    [
+      55,
+      1,
+      0.017087599961087108
+    ],
+    [
+      56,
+      1,
+      0.014622399932704866
+    ],
+    [
+      57,
+      1,
+      0.014188300003297627
+    ],
+    [
+      58,
+      1,
+      0.016190599999390543
+    ],
+    [
+      59,
+      1,
+      0.014573700027540326
+    ],
+    [
+      60,
+      1,
+      0.018735800054855645
+    ],
+    [
+      61,
+      1,
+      0.010308100027032197
+    ],
+    [
+      62,
+      1,
+      0.016968399984762073
+    ],
+    [
+      63,
+      1,
+      0.01638029993046075
+    ],
+    [
+      64,
+      1,
+      0.015799500048160553
+    ],
+    [
+      65,
+      1,
+      0.01763669995125383
+    ],
+    [
+      66,
+      1,
+      0.01725030003581196
+    ],
+    [
+      67,
+      1,
+      0.01794260006863624
+    ],
+    [
+      68,
+      1,
+      0.014627399970777333
+    ],
+    [
+      69,
+      1,
+      0.018381299916654825
+    ],
+    [
+      70,
+      1,
+      0.01626390009187162
+    ],
+    [
+      71,
+      1,
+      0.015433499938808382
+    ],
+    [
+      72,
+      1,
+      0.01645589992403984
+    ],
+    [
+      73,
+      1,
+      0.017860899912193418
+    ],
+    [
+      74,
+      1,
+      0.014910700032487512
+    ],
+    [
+      75,
+      1,
+      0.015835300087928772
+    ],
+    [
+      76,
+      1,
+      0.013831899967044592
+    ],
+    [
+      77,
+      1,
+      0.016329600010067225
+    ],
+    [
+      78,
+      1,
+      0.016856499947607517
+    ],
+    [
+      79,
+      1,
+      0.015661400044336915
+    ],
+    [
+      80,
+      1,
+      0.016009199898689985
+    ],
+    [
+      81,
+      1,
+      0.015432100044563413
+    ],
+    [
+      82,
+      1,
+      0.015998999937437475
+    ],
+    [
+      83,
+      1,
+      0.014873499982059002
+    ],
+    [
+      84,
+      1,
+      0.016410900047048926
+    ],
+    [
+      85,
+      1,
+      0.01652740000281483
+    ],
+    [
+      86,
+      1,
+      0.016060300054959953
+    ],
+    [
+      87,
+      1,
+      0.013970900094136596
+    ],
+    [
+      88,
+      1,
+      0.015304500004276633
+    ],
+    [
+      89,
+      1,
+      0.013249900075607002
+    ],
+    [
+      90,
+      1,
+      0.01677790004760027
+    ],
+    [
+      91,
+      1,
+      0.014201599988155067
+    ],
+    [
+      92,
+      1,
+      0.015621299971826375
+    ],
+    [
+      93,
+      1,
+      0.01614510000217706
+    ],
+    [
+      94,
+      1,
+      0.015429300023242831
+    ],
+    [
+      95,
+      1,
+      0.017021400039084256
+    ],
+    [
+      96,
+      1,
+      0.01477589993737638
+    ],
+    [
+      97,
+      1,
+      0.016653700033202767
+    ],
+    [
+      98,
+      1,
+      0.015831199940294027
+    ],
+    [
+      99,
+      1,
+      0.015958699979819357
+    ],
+    [
+      100,
+      1,
+      0.016144099994562566
+    ],
+    [
+      101,
+      1,
+      0.014045699965208769
+    ],
+    [
+      102,
+      1,
+      0.014340800000354648
+    ],
+    [
+      103,
+      1,
+      0.014870599959976971
+    ],
+    [
+      104,
+      1,
+      0.014649800024926662
+    ],
+    [
+      105,
+      1,
+      0.015568100032396615
+    ],
+    [
+      106,
+      1,
+      0.015926700085401535
+    ],
+    [
+      107,
+      1,
+      0.016541299992240965
+    ],
+    [
+      108,
+      1,
+      0.015375600080005825
+    ],
+    [
+      109,
+      1,
+      0.016274500056169927
+    ],
+    [
+      110,
+      1,
+      0.01705599995329976
+    ],
+    [
+      111,
+      1,
+      0.01606550009455532
+    ],
+    [
+      112,
+      1,
+      0.015229300013743341
+    ],
+    [
+      113,
+      1,
+      0.01645480003207922
+    ],
+    [
+      114,
+      1,
+      0.016184599953703582
+    ],
+    [
+      115,
+      1,
+      0.015628600027412176
+    ],
+    [
+      116,
+      1,
+      0.015822799992747605
+    ],
+    [
+      117,
+      1,
+      0.014889799989759922
+    ],
+    [
+      118,
+      1,
+      0.013765100040473044
+    ],
+    [
+      119,
+      1,
+      0.016588400001637638
+    ],
+    [
+      120,
+      1,
+      0.010625399998389184
+    ],
+    [
+      121,
+      1,
+      0.019077899982221425
+    ],
+    [
+      122,
+      1,
+      0.015821700100786984
+    ],
+    [
+      123,
+      1,
+      0.01595819997601211
+    ],
+    [
+      124,
+      1,
+      0.01483659993391484
+    ],
+    [
+      125,
+      1,
+      0.015886500012129545
+    ],
+    [
+      126,
+      1,
+      0.016317400033585727
+    ],
+    [
+      127,
+      1,
+      0.017160199931822717
+    ],
+    [
+      0,
+      1,
+      0.01590660004876554
+    ],
+    [
+      1,
+      1,
+      0.015822399989701807
+    ],
+    [
+      2,
+      1,
+      0.01513760001398623
+    ],
+    [
+      3,
+      1,
+      0.015806299983523786
+    ],
+    [
+      4,
+      1,
+      0.015818700077943504
+    ],
+    [
+      5,
+      1,
+      0.012776999967172742
+    ],
+    [
+      6,
+      1,
+      0.01544720004312694
+    ],
+    [
+      7,
+      1,
+      0.014919399982318282
+    ],
+    [
+      8,
+      1,
+      0.01363230007700622
+    ],
+    [
+      9,
+      1,
+      0.01731250004377216
+    ],
+    [
+      10,
+      1,
+      0.015204800060018897
+    ],
+    [
+      11,
+      1,
+      0.015929199988022447
+    ],
+    [
+      12,
+      1,
+      0.014840499963611364
+    ],
+    [
+      13,
+      1,
+      0.01617469999473542
+    ],
+    [
+      14,
+      1,
+      0.016385699971579015
+    ],
+    [
+      15,
+      1,
+      0.015466799959540367
+    ],
+    [
+      16,
+      1,
+      0.015625500003807247
+    ],
+    [
+      17,
+      1,
+      0.016326099983416498
+    ],
+    [
+      18,
+      1,
+      0.015022800071164966
+    ],
+    [
+      19,
+      1,
+      0.01599839993286878
+    ],
+    [
+      20,
+      1,
+      0.0154264000011608
+    ],
+    [
+      21,
+      1,
+      0.016640499932691455
+    ],
+    [
+      22,
+      1,
+      0.01598390005528927
+    ],
+    [
+      23,
+      1,
+      0.01684119994752109
+    ],
+    [
+      24,
+      1,
+      0.014877500012516975
+    ],
+    [
+      25,
+      1,
+      0.01354469999205321
+    ],
+    [
+      26,
+      1,
+      0.014714299933984876
+    ],
+    [
+      27,
+      1,
+      0.017378099961206317
+    ],
+    [
+      28,
+      1,
+      0.01520269992761314
+    ],
+    [
+      29,
+      1,
+      0.01723690005019307
+    ],
+    [
+      30,
+      1,
+      0.01745660009328276
+    ],
+    [
+      31,
+      1,
+      0.016246800078079104
+    ],
+    [
+      32,
+      1,
+      0.018671499914489686
+    ],
+    [
+      33,
+      1,
+      0.01477739994879812
+    ],
+    [
+      34,
+      1,
+      0.014401499996893108
+    ],
+    [
+      35,
+      1,
+      0.017861500033177435
+    ],
+    [
+      36,
+      1,
+      0.01734649995341897
+    ],
+    [
+      37,
+      1,
+      0.01580139994621277
+    ],
+    [
+      38,
+      1,
+      0.01749770005699247
+    ],
+    [
+      39,
+      1,
+      0.016517400043085217
+    ],
+    [
+      40,
+      1,
+      0.014408400049433112
+    ],
+    [
+      41,
+      1,
+      0.015917900018393993
+    ],
+    [
+      42,
+      1,
+      0.015264200046658516
+    ],
+    [
+      43,
+      1,
+      0.016790700028650463
+    ],
+    [
+      44,
+      1,
+      0.01631870004348457
+    ],
+    [
+      45,
+      1,
+      0.016520400065928698
+    ],
+    [
+      46,
+      1,
+      0.016305499942973256
+    ],
+    [
+      47,
+      1,
+      0.01576560002285987
+    ],
+    [
+      48,
+      1,
+      0.016030300059355795
+    ],
+    [
+      49,
+      1,
+      0.011767799966037273
+    ],
+    [
+      50,
+      1,
+      0.01682339992839843
+    ],
+    [
+      51,
+      1,
+      0.014870000071823597
+    ],
+    [
+      52,
+      1,
+      0.01543529995251447
+    ],
+    [
+      53,
+      1,
+      0.01514789997600019
+    ],
+    [
+      54,
+      1,
+      0.014773900038562715
+    ],
+    [
+      55,
+      1,
+      0.017181500094011426
+    ],
+    [
+      56,
+      1,
+      0.013674899935722351
+    ],
+    [
+      57,
+      1,
+      0.016293899971060455
+    ],
+    [
+      58,
+      1,
+      0.015591899980790913
+    ],
+    [
+      59,
+      1,
+      0.01605020009446889
+    ],
+    [
+      60,
+      1,
+      0.015255299978889525
+    ],
+    [
+      61,
+      1,
+      0.016378900036215782
+    ],
+    [
+      62,
+      1,
+      0.015598000027239323
+    ],
+    [
+      63,
+      1,
+      0.015204599942080677
+    ],
+    [
+      64,
+      1,
+      0.016647200100123882
+    ],
+    [
+      65,
+      1,
+      0.013770700083114207
+    ],
+    [
+      66,
+      1,
+      0.01421330007724464
+    ],
+    [
+      67,
+      1,
+      0.014222900033928454
+    ],
+    [
+      68,
+      1,
+      0.017083899932913482
+    ],
+    [
+      69,
+      1,
+      0.015032700030133128
+    ],
+    [
+      70,
+      1,
+      0.016882600029930472
+    ],
+    [
+      71,
+      1,
+      0.016097299987450242
+    ],
+    [
+      72,
+      1,
+      0.015505300019867718
+    ],
+    [
+      73,
+      1,
+      0.016367899952456355
+    ],
+    [
+      74,
+      1,
+      0.015506900032050908
+    ],
+    [
+      75,
+      1,
+      0.01679710007738322
+    ],
+    [
+      76,
+      1,
+      0.015022600069642067
+    ],
+    [
+      77,
+      1,
+      0.017270500073209405
+    ],
+    [
+      78,
+      1,
+      0.01566169993020594
+    ],
+    [
+      79,
+      1,
+      0.015916500007733703
+    ],
+    [
+      80,
+      1,
+      0.015562899992801249
+    ],
+    [
+      81,
+      1,
+      0.016111499979160726
+    ],
+    [
+      82,
+      1,
+      0.015086799976415932
+    ],
+    [
+      83,
+      1,
+      0.016445700079202652
+    ],
+    [
+      84,
+      1,
+      0.016112300101667643
+    ],
+    [
+      85,
+      1,
+      0.01570810005068779
+    ],
+    [
+      86,
+      1,
+      0.012678800034336746
+    ],
+    [
+      87,
+      1,
+      0.01487830001860857
+    ],
+    [
+      88,
+      1,
+      0.014485199935734272
+    ],
+    [
+      89,
+      1,
+      0.016013900050893426
+    ],
+    [
+      90,
+      1,
+      0.016468800022266805
+    ],
+    [
+      91,
+      1,
+      0.015567000024020672
+    ],
+    [
+      92,
+      1,
+      0.01769340003374964
+    ],
+    [
+      93,
+      1,
+      0.017742800060659647
+    ],
+    [
+      94,
+      1,
+      0.015934400027617812
+    ],
+    [
+      95,
+      1,
+      0.015523400041274726
+    ],
+    [
+      96,
+      1,
+      0.014801700017414987
+    ],
+    [
+      97,
+      1,
+      0.015729399980045855
+    ],
+    [
+      98,
+      1,
+      0.015613399911671877
+    ],
+    [
+      99,
+      1,
+      0.013841700041666627
+    ],
+    [
+      100,
+      1,
+      0.01364849996753037
+    ],
+    [
+      101,
+      1,
+      0.017504699993878603
+    ],
+    [
+      102,
+      1,
+      0.0158662999747321
+    ],
+    [
+      103,
+      1,
+      0.01188400003593415
+    ],
+    [
+      104,
+      1,
+      0.017462500021792948
+    ],
+    [
+      105,
+      1,
+      0.014333599945530295
+    ],
+    [
+      106,
+      1,
+      0.015458000008948147
+    ],
+    [
+      107,
+      1,
+      0.016446500085294247
+    ],
+    [
+      108,
+      1,
+      0.015213300008326769
+    ],
+    [
+      109,
+      1,
+      0.016279199975542724
+    ],
+    [
+      110,
+      1,
+      0.015390800079330802
+    ],
+    [
+      111,
+      1,
+      0.016821900033392012
+    ],
+    [
+      112,
+      1,
+      0.01649340009316802
+    ],
+    [
+      113,
+      1,
+      0.016382699948735535
+    ],
+    [
+      114,
+      1,
+      0.012808699975721538
+    ],
+    [
+      115,
+      1,
+      0.015895300079137087
+    ],
+    [
+      116,
+      1,
+      0.015964000020176172
+    ],
+    [
+      117,
+      1,
+      0.01607389992568642
+    ],
+    [
+      118,
+      1,
+      0.016471700044348836
+    ],
+    [
+      119,
+      1,
+      0.017438200069591403
+    ],
+    [
+      120,
+      1,
+      0.01657009997870773
+    ],
+    [
+      121,
+      1,
+      0.014453499927185476
+    ],
+    [
+      122,
+      1,
+      0.012728599947877228
+    ],
+    [
+      123,
+      1,
+      0.016032900079153478
+    ],
+    [
+      124,
+      1,
+      0.017583100008778274
+    ],
+    [
+      125,
+      1,
+      0.018261499935761094
+    ],
+    [
+      126,
+      1,
+      0.01313859992660582
+    ],
+    [
+      127,
+      1,
+      0.017638999968767166
+    ],
+    [
+      0,
+      1,
+      0.01604600006248802
+    ],
+    [
+      1,
+      1,
+      0.016428399947471917
+    ],
+    [
+      2,
+      1,
+      0.01618819998111576
+    ],
+    [
+      3,
+      1,
+      0.016602199990302324
+    ],
+    [
+      4,
+      1,
+      0.017396699986420572
+    ],
+    [
+      5,
+      1,
+      0.01680430001579225
+    ],
+    [
+      6,
+      1,
+      0.01567380002234131
+    ],
+    [
+      7,
+      1,
+      0.017336899996735156
+    ],
+    [
+      8,
+      1,
+      0.015473000006750226
+    ],
+    [
+      9,
+      1,
+      0.018596700043417513
+    ],
+    [
+      10,
+      1,
+      0.015271999989636242
+    ],
+    [
+      11,
+      1,
+      0.016269200015813112
+    ],
+    [
+      12,
+      1,
+      0.017277700011618435
+    ],
+    [
+      13,
+      1,
+      0.016702700057066977
+    ],
+    [
+      14,
+      1,
+      0.016530000022612512
+    ],
+    [
+      15,
+      1,
+      0.016944800037890673
+    ],
+    [
+      16,
+      1,
+      0.01667240005917847
+    ],
+    [
+      17,
+      1,
+      0.015597600024193525
+    ],
+    [
+      18,
+      1,
+      0.01727430010214448
+    ],
+    [
+      19,
+      1,
+      0.01595659996382892
+    ],
+    [
+      20,
+      1,
+      0.016316000022925436
+    ],
+    [
+      21,
+      1,
+      0.016354399966076016
+    ],
+    [
+      22,
+      1,
+      0.016441200044937432
+    ],
+    [
+      23,
+      1,
+      0.01553009997587651
+    ],
+    [
+      24,
+      1,
+      0.016850000014528632
+    ],
+    [
+      25,
+      1,
+      0.016586999990977347
+    ],
+    [
+      26,
+      1,
+      0.01739539997652173
+    ],
+    [
+      27,
+      1,
+      0.016825500060804188
+    ],
+    [
+      28,
+      1,
+      0.0163492999272421
+    ],
+    [
+      29,
+      1,
+      0.015951899928040802
+    ],
+    [
+      30,
+      1,
+      0.01625640003476292
+    ],
+    [
+      31,
+      1,
+      0.01635229995008558
+    ],
+    [
+      32,
+      1,
+      0.014959799940697849
+    ],
+    [
+      33,
+      1,
+      0.017039199941791594
+    ],
+    [
+      34,
+      1,
+      0.015891199931502342
+    ],
+    [
+      35,
+      1,
+      0.017889900016598403
+    ],
+    [
+      36,
+      1,
+      0.016325000091455877
+    ],
+    [
+      37,
+      1,
+      0.01673629996366799
+    ],
+    [
+      38,
+      1,
+      0.015334299998357892
+    ],
+    [
+      39,
+      1,
+      0.017240799963474274
+    ],
+    [
+      40,
+      1,
+      0.015777199994772673
+    ],
+    [
+      41,
+      1,
+      0.01731249992735684
+    ],
+    [
+      42,
+      1,
+      0.016129700001329184
+    ],
+    [
+      43,
+      1,
+      0.018218500073999166
+    ],
+    [
+      44,
+      1,
+      0.01640449999831617
+    ],
+    [
+      45,
+      1,
+      0.01826220005750656
+    ],
+    [
+      46,
+      1,
+      0.015689600026234984
+    ],
+    [
+      47,
+      1,
+      0.013919200049713254
+    ],
+    [
+      48,
+      1,
+      0.01570340001489967
+    ],
+    [
+      49,
+      1,
+      0.015452199964784086
+    ],
+    [
+      50,
+      1,
+      0.013369900058023632
+    ],
+    [
+      51,
+      1,
+      0.013799799955449998
+    ],
+    [
+      52,
+      1,
+      0.014515200047753751
+    ],
+    [
+      53,
+      1,
+      0.01863420009613037
+    ],
+    [
+      54,
+      1,
+      0.01635990000795573
+    ],
+    [
+      55,
+      1,
+      0.013927399995736778
+    ],
+    [
+      56,
+      1,
+      0.018967799958772957
+    ],
+    [
+      57,
+      1,
+      0.014589999918825924
+    ],
+    [
+      58,
+      1,
+      0.01651969994418323
+    ],
+    [
+      59,
+      1,
+      0.0164580000564456
+    ],
+    [
+      60,
+      1,
+      0.013716000015847385
+    ],
+    [
+      61,
+      1,
+      0.01670819998253137
+    ],
+    [
+      62,
+      1,
+      0.013980499934405088
+    ],
+    [
+      63,
+      1,
+      0.02027149999048561
+    ],
+    [
+      64,
+      1,
+      0.01809639995917678
+    ],
+    [
+      65,
+      1,
+      0.02296360000036657
+    ],
+    [
+      66,
+      1,
+      0.019045300083234906
+    ],
+    [
+      67,
+      1,
+      0.013153199921362102
+    ],
+    [
+      68,
+      1,
+      0.01730940002016723
+    ],
+    [
+      69,
+      1,
+      0.020315500092692673
+    ],
+    [
+      70,
+      1,
+      0.016862100106664002
+    ],
+    [
+      71,
+      1,
+      0.014957100036554039
+    ],
+    [
+      72,
+      1,
+      0.015595000004395843
+    ],
+    [
+      73,
+      1,
+      0.016052299994044006
+    ],
+    [
+      74,
+      1,
+      0.014002799987792969
+    ],
+    [
+      75,
+      1,
+      0.014352800091728568
+    ],
+    [
+      76,
+      1,
+      0.013647600077092648
+    ],
+    [
+      77,
+      1,
+      0.018315099994651973
+    ],
+    [
+      78,
+      1,
+      0.015207699965685606
+    ],
+    [
+      79,
+      1,
+      0.016859599971212447
+    ],
+    [
+      80,
+      1,
+      0.016267400002107024
+    ],
+    [
+      81,
+      1,
+      0.017240799963474274
+    ],
+    [
+      82,
+      1,
+      0.01634650002233684
+    ],
+    [
+      83,
+      1,
+      0.01618469995446503
+    ],
+    [
+      84,
+      1,
+      0.016508699976839125
+    ],
+    [
+      85,
+      1,
+      0.014405000023543835
+    ],
+    [
+      86,
+      1,
+      0.018247900065034628
+    ],
+    [
+      87,
+      1,
+      0.014745500055141747
+    ],
+    [
+      88,
+      1,
+      0.017886499990709126
+    ],
+    [
+      89,
+      1,
+      0.016326999990269542
+    ],
+    [
+      90,
+      1,
+      0.016378299915231764
+    ],
+    [
+      91,
+      1,
+      0.016648299992084503
+    ],
+    [
+      92,
+      1,
+      0.016986300004646182
+    ],
+    [
+      93,
+      1,
+      0.01761629991233349
+    ],
+    [
+      94,
+      1,
+      0.01609589997678995
+    ],
+    [
+      95,
+      1,
+      0.016776600037701428
+    ],
+    [
+      96,
+      1,
+      0.01597790000960231
+    ],
+    [
+      97,
+      1,
+      0.015972299966961145
+    ],
+    [
+      98,
+      1,
+      0.016851000022143126
+    ],
+    [
+      99,
+      1,
+      0.016104500042274594
+    ],
+    [
+      100,
+      1,
+      0.015955200069583952
+    ],
+    [
+      101,
+      1,
+      0.016947100055404007
+    ],
+    [
+      102,
+      1,
+      0.01619110000319779
+    ],
+    [
+      103,
+      1,
+      0.015328399953432381
+    ],
+    [
+      104,
+      1,
+      0.01667519996408373
+    ],
+    [
+      105,
+      1,
+      0.017089699977077544
+    ],
+    [
+      106,
+      1,
+      0.01831259997561574
+    ],
+    [
+      107,
+      1,
+      0.01657300000078976
+    ],
+    [
+      108,
+      1,
+      0.015770499943755567
+    ],
+    [
+      109,
+      1,
+      0.017188599915243685
+    ],
+    [
+      110,
+      1,
+      0.016413699951954186
+    ],
+    [
+      111,
+      1,
+      0.017070199945010245
+    ],
+    [
+      112,
+      1,
+      0.01648590003605932
+    ],
+    [
+      113,
+      1,
+      0.016494500101543963
+    ],
+    [
+      114,
+      1,
+      0.015467299963347614
+    ],
+    [
+      115,
+      1,
+      0.0169910000404343
+    ],
+    [
+      116,
+      1,
+      0.015301199979148805
+    ],
+    [
+      117,
+      1,
+      0.01637319999281317
+    ],
+    [
+      118,
+      1,
+      0.016446699970401824
+    ],
+    [
+      119,
+      1,
+      0.015793099999427795
+    ],
+    [
+      120,
+      1,
+      0.01599540002644062
+    ],
+    [
+      121,
+      1,
+      0.015784299932420254
+    ],
+    [
+      122,
+      1,
+      0.016539799980819225
+    ],
+    [
+      123,
+      1,
+      0.01579509989824146
+    ],
+    [
+      124,
+      1,
+      0.01566029991954565
+    ],
+    [
+      125,
+      1,
+      0.015137100010178983
+    ],
+    [
+      126,
+      1,
+      0.015041699982248247
+    ],
+    [
+      127,
+      1,
+      0.015415499918162823
+    ],
+    [
+      0,
+      1,
+      0.011996400076895952
+    ],
+    [
+      1,
+      1,
+      0.017513099941425025
+    ],
+    [
+      2,
+      1,
+      0.015435499954037368
+    ],
+    [
+      3,
+      1,
+      0.01633920008316636
+    ],
+    [
+      4,
+      1,
+      0.013262700056657195
+    ],
+    [
+      5,
+      1,
+      0.022334499983116984
+    ],
+    [
+      6,
+      1,
+      0.016792300040833652
+    ],
+    [
+      7,
+      1,
+      0.011914699920453131
+    ],
+    [
+      8,
+      1,
+      0.016956400009803474
+    ],
+    [
+      9,
+      1,
+      0.013686400023289025
+    ],
+    [
+      10,
+      1,
+      0.01435970002785325
+    ],
+    [
+      11,
+      1,
+      0.014759400044567883
+    ],
+    [
+      12,
+      1,
+      0.01592719997279346
+    ],
+    [
+      13,
+      1,
+      0.015643300022929907
+    ],
+    [
+      14,
+      1,
+      0.011220699991099536
+    ],
+    [
+      15,
+      1,
+      0.01667389995418489
+    ],
+    [
+      16,
+      1,
+      0.01624719996470958
+    ],
+    [
+      17,
+      1,
+      0.020248000044375658
+    ],
+    [
+      18,
+      1,
+      0.014665200025774539
+    ],
+    [
+      19,
+      1,
+      0.018416699953377247
+    ],
+    [
+      20,
+      1,
+      0.011496499995701015
+    ],
+    [
+      21,
+      1,
+      0.01676590007264167
+    ],
+    [
+      22,
+      1,
+      0.01635849999729544
+    ],
+    [
+      23,
+      1,
+      0.02978009998332709
+    ],
+    [
+      24,
+      1,
+      0.011365599930286407
+    ],
+    [
+      25,
+      1,
+      0.015074900002218783
+    ],
+    [
+      26,
+      1,
+      0.01824160001706332
+    ],
+    [
+      27,
+      1,
+      0.014834199915640056
+    ],
+    [
+      28,
+      1,
+      0.015047900029458106
+    ],
+    [
+      29,
+      1,
+      0.01596140000037849
+    ],
+    [
+      30,
+      1,
+      0.01755399990361184
+    ],
+    [
+      31,
+      1,
+      0.013966799946501851
+    ],
+    [
+      32,
+      1,
+      0.01680159999523312
+    ],
+    [
+      33,
+      1,
+      0.017298699938692153
+    ],
+    [
+      34,
+      1,
+      0.012077099992893636
+    ],
+    [
+      35,
+      1,
+      0.017985699931159616
+    ],
+    [
+      36,
+      1,
+      0.015923200058750808
+    ],
+    [
+      37,
+      1,
+      0.01661449996754527
+    ],
+    [
+      38,
+      1,
+      0.016296799993142486
+    ],
+    [
+      39,
+      1,
+      0.01638489996548742
+    ],
+    [
+      40,
+      1,
+      0.01633330003824085
+    ],
+    [
+      41,
+      1,
+      0.015203499933704734
+    ],
+    [
+      42,
+      1,
+      0.016691099968738854
+    ],
+    [
+      43,
+      1,
+      0.01643550000153482
+    ],
+    [
+      44,
+      1,
+      0.015976800001226366
+    ],
+    [
+      45,
+      1,
+      0.016152799944393337
+    ],
+    [
+      46,
+      1,
+      0.015969799947924912
+    ],
+    [
+      47,
+      1,
+      0.018295599962584674
+    ],
+    [
+      48,
+      1,
+      0.015068700071424246
+    ],
+    [
+      49,
+      1,
+      0.015664700069464743
+    ],
+    [
+      50,
+      1,
+      0.016514400020241737
+    ],
+    [
+      51,
+      1,
+      0.015656800009310246
+    ],
+    [
+      52,
+      1,
+      0.01733520010020584
+    ],
+    [
+      53,
+      1,
+      0.015761399990879
+    ],
+    [
+      54,
+      1,
+      0.014972900040447712
+    ],
+    [
+      55,
+      1,
+      0.015015000011771917
+    ],
+    [
+      56,
+      1,
+      0.015443300013430417
+    ],
+    [
+      57,
+      1,
+      0.01461299997754395
+    ],
+    [
+      58,
+      1,
+      0.014974699937738478
+    ],
+    [
+      59,
+      1,
+      0.01575090002734214
+    ],
+    [
+      60,
+      1,
+      0.016318100038915873
+    ],
+    [
+      61,
+      1,
+      0.01539969991426915
+    ],
+    [
+      62,
+      1,
+      0.016271700034849346
+    ],
+    [
+      63,
+      1,
+      0.015959000098519027
+    ],
+    [
+      64,
+      1,
+      0.016233600093983114
+    ],
+    [
+      65,
+      1,
+      0.015816800063475966
+    ],
+    [
+      66,
+      1,
+      0.016577899921685457
+    ],
+    [
+      67,
+      1,
+      0.01594899990595877
+    ],
+    [
+      68,
+      1,
+      0.016920799971558154
+    ],
+    [
+      69,
+      1,
+      0.015569500043056905
+    ],
+    [
+      70,
+      1,
+      0.013841699925251305
+    ],
+    [
+      71,
+      1,
+      0.016981200082227588
+    ],
+    [
+      72,
+      1,
+      0.017685299972072244
+    ],
+    [
+      73,
+      1,
+      0.015888200025074184
+    ],
+    [
+      74,
+      1,
+      0.013400500058196485
+    ],
+    [
+      75,
+      1,
+      0.014544800040312111
+    ],
+    [
+      76,
+      1,
+      0.014420399907976389
+    ],
+    [
+      77,
+      1,
+      0.018143399967812
+    ],
+    [
+      78,
+      1,
+      0.015277800033800304
+    ],
+    [
+      79,
+      1,
+      0.015304500004276633
+    ],
+    [
+      80,
+      1,
+      0.015571400057524443
+    ],
+    [
+      81,
+      1,
+      0.016250799992121756
+    ],
+    [
+      82,
+      1,
+      0.015707000042311847
+    ],
+    [
+      83,
+      1,
+      0.016464499989524484
+    ],
+    [
+      84,
+      1,
+      0.01525040005799383
+    ],
+    [
+      85,
+      1,
+      0.01591990003362298
+    ],
+    [
+      86,
+      1,
+      0.015941900084726512
+    ],
+    [
+      87,
+      1,
+      0.01695830002427101
+    ],
+    [
+      88,
+      1,
+      0.016691299970261753
+    ],
+    [
+      89,
+      1,
+      0.014989300048910081
+    ],
+    [
+      90,
+      1,
+      0.016080699977464974
+    ],
+    [
+      91,
+      1,
+      0.017886999994516373
+    ],
+    [
+      92,
+      1,
+      0.016038100002333522
+    ],
+    [
+      93,
+      1,
+      0.01532849995419383
+    ],
+    [
+      94,
+      1,
+      0.014637400046922266
+    ],
+    [
+      95,
+      1,
+      0.016537299961782992
+    ],
+    [
+      96,
+      1,
+      0.011535400059074163
+    ],
+    [
+      97,
+      1,
+      0.015089799999259412
+    ],
+    [
+      98,
+      1,
+      0.01775280002038926
+    ],
+    [
+      99,
+      1,
+      0.014607899938710034
+    ],
+    [
+      100,
+      1,
+      0.016041900031268597
+    ],
+    [
+      101,
+      1,
+      0.01631550001911819
+    ],
+    [
+      102,
+      1,
+      0.01774390006903559
+    ],
+    [
+      103,
+      1,
+      0.015868799993768334
+    ],
+    [
+      104,
+      1,
+      0.016555099980905652
+    ],
+    [
+      105,
+      1,
+      0.01665460004005581
+    ],
+    [
+      106,
+      1,
+      0.016295300098136067
+    ],
+    [
+      107,
+      1,
+      0.015691100037656724
+    ],
+    [
+      108,
+      1,
+      0.017083399929106236
+    ],
+    [
+      109,
+      1,
+      0.01606230007018894
+    ],
+    [
+      110,
+      1,
+      0.016828699968755245
+    ],
+    [
+      111,
+      1,
+      0.015707800048403442
+    ],
+    [
+      112,
+      1,
+      0.015634899958968163
+    ],
+    [
+      113,
+      1,
+      0.016343900002539158
+    ],
+    [
+      114,
+      1,
+      0.01721159997396171
+    ],
+    [
+      115,
+      1,
+      0.017551800003275275
+    ],
+    [
+      116,
+      1,
+      0.015054999967105687
+    ],
+    [
+      117,
+      1,
+      0.015134299988858402
+    ],
+    [
+      118,
+      1,
+      0.015999099938198924
+    ],
+    [
+      119,
+      1,
+      0.016377300024032593
+    ],
+    [
+      120,
+      1,
+      0.014869900071062148
+    ],
+    [
+      121,
+      1,
+      0.015621800092048943
+    ],
+    [
+      122,
+      1,
+      0.014132300042547286
+    ],
+    [
+      123,
+      1,
+      0.015095099923200905
+    ],
+    [
+      124,
+      1,
+      0.015310700051486492
+    ],
+    [
+      125,
+      1,
+      0.015719100018031895
+    ],
+    [
+      126,
+      1,
+      0.014025700045749545
+    ],
+    [
+      127,
+      1,
+      0.015610000002197921
+    ],
+    [
+      0,
+      1,
+      0.015185900032520294
+    ],
+    [
+      1,
+      1,
+      0.018193600000813603
+    ],
+    [
+      2,
+      1,
+      0.014100899919867516
+    ],
+    [
+      3,
+      1,
+      0.014391900040209293
+    ],
+    [
+      4,
+      1,
+      0.015911499969661236
+    ],
+    [
+      5,
+      1,
+      0.016633299994282424
+    ],
+    [
+      6,
+      1,
+      0.015785599942319095
+    ],
+    [
+      7,
+      1,
+      0.015981700038537383
+    ],
+    [
+      8,
+      1,
+      0.01394940004684031
+    ],
+    [
+      9,
+      1,
+      0.0138028000947088
+    ],
+    [
+      10,
+      1,
+      0.016126699978485703
+    ],
+    [
+      11,
+      1,
+      0.015095400041900575
+    ],
+    [
+      12,
+      1,
+      0.014228499960154295
+    ],
+    [
+      13,
+      1,
+      0.017621799954213202
+    ],
+    [
+      14,
+      1,
+      0.016348500037565827
+    ],
+    [
+      15,
+      1,
+      0.016454000025987625
+    ],
+    [
+      16,
+      1,
+      0.016415300080552697
+    ],
+    [
+      17,
+      1,
+      0.01568750001024455
+    ],
+    [
+      18,
+      1,
+      0.01559089997317642
+    ],
+    [
+      19,
+      1,
+      0.014741300023160875
+    ],
+    [
+      20,
+      1,
+      0.015994600020349026
+    ],
+    [
+      21,
+      1,
+      0.015483800088986754
+    ],
+    [
+      22,
+      1,
+      0.017456699977628887
+    ],
+    [
+      23,
+      1,
+      0.014916500076651573
+    ],
+    [
+      24,
+      1,
+      0.01633020001463592
+    ],
+    [
+      25,
+      1,
+      0.01590640004724264
+    ],
+    [
+      26,
+      1,
+      0.015861600055359304
+    ],
+    [
+      27,
+      1,
+      0.015305600012652576
+    ],
+    [
+      28,
+      1,
+      0.015334900002926588
+    ],
+    [
+      29,
+      1,
+      0.01591259997803718
+    ],
+    [
+      30,
+      1,
+      0.013545399997383356
+    ],
+    [
+      31,
+      1,
+      0.01683359988965094
+    ],
+    [
+      32,
+      1,
+      0.015287999995052814
+    ],
+    [
+      33,
+      1,
+      0.015208000084385276
+    ],
+    [
+      34,
+      1,
+      0.015668799984268844
+    ],
+    [
+      35,
+      1,
+      0.015042499988339841
+    ],
+    [
+      36,
+      1,
+      0.0158506000880152
+    ],
+    [
+      37,
+      1,
+      0.015060100005939603
+    ],
+    [
+      38,
+      1,
+      0.016359000001102686
+    ],
+    [
+      39,
+      1,
+      0.015100000076927245
+    ],
+    [
+      40,
+      1,
+      0.014942299923859537
+    ],
+    [
+      41,
+      1,
+      0.02054699999280274
+    ],
+    [
+      42,
+      1,
+      0.015183999901637435
+    ],
+    [
+      43,
+      1,
+      0.015115499962121248
+    ],
+    [
+      44,
+      1,
+      0.012990099960006773
+    ],
+    [
+      45,
+      1,
+      0.014935299986973405
+    ],
+    [
+      46,
+      1,
+      0.015615599928423762
+    ],
+    [
+      47,
+      1,
+      0.012923500034958124
+    ],
+    [
+      48,
+      1,
+      0.018297399976290762
+    ],
+    [
+      49,
+      1,
+      0.016407600021921098
+    ],
+    [
+      50,
+      1,
+      0.014706799993291497
+    ],
+    [
+      51,
+      1,
+      0.017439199960790575
+    ],
+    [
+      52,
+      1,
+      0.01440280000679195
+    ],
+    [
+      53,
+      1,
+      0.016003499971702695
+    ],
+    [
+      54,
+      1,
+      0.016234399983659387
+    ],
+    [
+      55,
+      1,
+      0.016565200057812035
+    ],
+    [
+      56,
+      1,
+      0.016654300037771463
+    ],
+    [
+      57,
+      1,
+      0.015603099949657917
+    ],
+    [
+      58,
+      1,
+      0.015466799959540367
+    ],
+    [
+      59,
+      1,
+      0.016615799977444112
+    ],
+    [
+      60,
+      1,
+      0.016270499909296632
+    ],
+    [
+      61,
+      1,
+      0.01695720001589507
+    ],
+    [
+      62,
+      1,
+      0.016886700061149895
+    ],
+    [
+      63,
+      1,
+      0.0156365999719128
+    ],
+    [
+      64,
+      1,
+      0.016718800063245
+    ],
+    [
+      65,
+      1,
+      0.015779699897393584
+    ],
+    [
+      66,
+      1,
+      0.015664100064896047
+    ],
+    [
+      67,
+      1,
+      0.01302920002490282
+    ],
+    [
+      68,
+      1,
+      0.012066900031641126
+    ],
+    [
+      69,
+      1,
+      0.016586999990977347
+    ],
+    [
+      70,
+      1,
+      0.014976400067098439
+    ],
+    [
+      71,
+      1,
+      0.016499500023201108
+    ],
+    [
+      72,
+      1,
+      0.014817400020547211
+    ],
+    [
+      73,
+      1,
+      0.016044800053350627
+    ],
+    [
+      74,
+      1,
+      0.014950299984775484
+    ],
+    [
+      75,
+      1,
+      0.016651500016450882
+    ],
+    [
+      76,
+      1,
+      0.016066999989561737
+    ],
+    [
+      77,
+      1,
+      0.014908500015735626
+    ],
+    [
+      78,
+      1,
+      0.014520499971695244
+    ],
+    [
+      79,
+      1,
+      0.01660610001999885
+    ],
+    [
+      80,
+      1,
+      0.012881500064395368
+    ],
+    [
+      81,
+      1,
+      0.012723000021651387
+    ],
+    [
+      82,
+      1,
+      0.017178499954752624
+    ],
+    [
+      83,
+      1,
+      0.014994600089266896
+    ],
+    [
+      84,
+      1,
+      0.016249399981461465
+    ],
+    [
+      85,
+      1,
+      0.0158742000348866
+    ],
+    [
+      86,
+      1,
+      0.0172520000487566
+    ],
+    [
+      87,
+      1,
+      0.01573330000974238
+    ],
+    [
+      88,
+      1,
+      0.016150600044056773
+    ],
+    [
+      89,
+      1,
+      0.01566919998731464
+    ],
+    [
+      90,
+      1,
+      0.01569480006583035
+    ],
+    [
+      91,
+      1,
+      0.0155863999389112
+    ],
+    [
+      92,
+      1,
+      0.015129199950024486
+    ],
+    [
+      93,
+      1,
+      0.017239099950529635
+    ],
+    [
+      94,
+      1,
+      0.01623989990912378
+    ],
+    [
+      95,
+      1,
+      0.012576800072565675
+    ],
+    [
+      96,
+      1,
+      0.016422600019723177
+    ],
+    [
+      97,
+      1,
+      0.013560100109316409
+    ],
+    [
+      98,
+      1,
+      0.01670810009818524
+    ],
+    [
+      99,
+      1,
+      0.016403699992224574
+    ],
+    [
+      100,
+      1,
+      0.016184099949896336
+    ],
+    [
+      101,
+      1,
+      0.015500099980272353
+    ],
+    [
+      102,
+      1,
+      0.01671420002821833
+    ],
+    [
+      103,
+      1,
+      0.016148600028827786
+    ],
+    [
+      104,
+      1,
+      0.015330699970945716
+    ],
+    [
+      105,
+      1,
+      0.016158999991603196
+    ],
+    [
+      106,
+      1,
+      0.015291699906811118
+    ],
+    [
+      107,
+      1,
+      0.016390000004321337
+    ],
+    [
+      108,
+      1,
+      0.014806099934503436
+    ],
+    [
+      109,
+      1,
+      0.015420299954712391
+    ],
+    [
+      110,
+      1,
+      0.015925999963656068
+    ],
+    [
+      111,
+      1,
+      0.015443800017237663
+    ],
+    [
+      112,
+      1,
+      0.0156518000876531
+    ],
+    [
+      113,
+      1,
+      0.014286600053310394
+    ],
+    [
+      114,
+      1,
+      0.013047300046309829
+    ],
+    [
+      115,
+      1,
+      0.016536899958737195
+    ],
+    [
+      116,
+      1,
+      0.017796500003896654
+    ],
+    [
+      117,
+      1,
+      0.015652299975045025
+    ],
+    [
+      118,
+      1,
+      0.01648859994020313
+    ],
+    [
+      119,
+      1,
+      0.014044799958355725
+    ],
+    [
+      120,
+      1,
+      0.018145899986848235
+    ],
+    [
+      121,
+      1,
+      0.014347000047564507
+    ],
+    [
+      122,
+      1,
+      0.01615679997485131
+    ],
+    [
+      123,
+      1,
+      0.015161299961619079
+    ],
+    [
+      124,
+      1,
+      0.016168000060133636
+    ],
+    [
+      125,
+      1,
+      0.015605199965648353
+    ],
+    [
+      126,
+      1,
+      0.016151900053955615
+    ],
+    [
+      127,
+      1,
+      0.015239000087603927
+    ],
+    [
+      0,
+      1,
+      0.01526360004208982
+    ],
+    [
+      1,
+      1,
+      0.01616399991326034
+    ],
+    [
+      2,
+      1,
+      0.011956800008192658
+    ],
+    [
+      3,
+      1,
+      0.013890000060200691
+    ],
+    [
+      4,
+      1,
+      0.016159299993887544
+    ],
+    [
+      5,
+      1,
+      0.016570799984037876
+    ],
+    [
+      6,
+      1,
+      0.015865199966356158
+    ],
+    [
+      7,
+      1,
+      0.017462600022554398
+    ],
+    [
+      8,
+      1,
+      0.014819099917076528
+    ],
+    [
+      9,
+      1,
+      0.015566600020974874
+    ],
+    [
+      10,
+      1,
+      0.015272899996489286
+    ],
+    [
+      11,
+      1,
+      0.016606299905106425
+    ],
+    [
+      12,
+      1,
+      0.015177899971604347
+    ],
+    [
+      13,
+      1,
+      0.01579959993250668
+    ],
+    [
+      14,
+      1,
+      0.01616740005556494
+    ],
+    [
+      15,
+      1,
+      0.015636399970389903
+    ],
+    [
+      16,
+      1,
+      0.014722700114361942
+    ],
+    [
+      17,
+      1,
+      0.014090199954807758
+    ],
+    [
+      18,
+      1,
+      0.014727099915035069
+    ],
+    [
+      19,
+      1,
+      0.012870099977590144
+    ],
+    [
+      20,
+      1,
+      0.017553499899804592
+    ],
+    [
+      21,
+      1,
+      0.014881499926559627
+    ],
+    [
+      22,
+      1,
+      0.015990499989129603
+    ],
+    [
+      23,
+      1,
+      0.01568859990220517
+    ],
+    [
+      24,
+      1,
+      0.016058099921792746
+    ],
+    [
+      25,
+      1,
+      0.015052500064484775
+    ],
+    [
+      26,
+      1,
+      0.01607410004362464
+    ],
+    [
+      27,
+      1,
+      0.01574489998165518
+    ],
+    [
+      28,
+      1,
+      0.01481879991479218
+    ],
+    [
+      29,
+      1,
+      0.012762999976985157
+    ],
+    [
+      30,
+      1,
+      0.012834700057283044
+    ],
+    [
+      31,
+      1,
+      0.015142800053581595
+    ],
+    [
+      32,
+      1,
+      0.01590469991788268
+    ],
+    [
+      33,
+      1,
+      0.015947600011713803
+    ],
+    [
+      34,
+      1,
+      0.015586400055326521
+    ],
+    [
+      35,
+      1,
+      0.015564000001177192
+    ],
+    [
+      36,
+      1,
+      0.01576719991862774
+    ],
+    [
+      37,
+      1,
+      0.013896799995563924
+    ],
+    [
+      38,
+      1,
+      0.016399199957959354
+    ],
+    [
+      39,
+      1,
+      0.016385499970056117
+    ],
+    [
+      40,
+      1,
+      0.01604879996739328
+    ],
+    [
+      41,
+      1,
+      0.01310940005350858
+    ],
+    [
+      42,
+      1,
+      0.015473999897949398
+    ],
+    [
+      43,
+      1,
+      0.015111800050362945
+    ],
+    [
+      44,
+      1,
+      0.017482800059951842
+    ],
+    [
+      45,
+      1,
+      0.013856200035661459
+    ],
+    [
+      46,
+      1,
+      0.016858400078490376
+    ],
+    [
+      47,
+      1,
+      0.018028799910098314
+    ],
+    [
+      48,
+      1,
+      0.01574950001668185
+    ],
+    [
+      49,
+      1,
+      0.015600600047037005
+    ],
+    [
+      50,
+      1,
+      0.01517170004080981
+    ],
+    [
+      51,
+      1,
+      0.015923300059512258
+    ],
+    [
+      52,
+      1,
+      0.01682700007222593
+    ],
+    [
+      53,
+      1,
+      0.01689159998204559
+    ],
+    [
+      54,
+      1,
+      0.013894699979573488
+    ],
+    [
+      55,
+      1,
+      0.016457799938507378
+    ],
+    [
+      56,
+      1,
+      0.01567390002310276
+    ],
+    [
+      57,
+      1,
+      0.015981900040060282
+    ],
+    [
+      58,
+      1,
+      0.014698399929329753
+    ],
+    [
+      59,
+      1,
+      0.015377899981103837
+    ],
+    [
+      60,
+      1,
+      0.014077799976803362
+    ],
+    [
+      61,
+      1,
+      0.013884700019843876
+    ],
+    [
+      62,
+      1,
+      0.01659390004351735
+    ],
+    [
+      63,
+      1,
+      0.014848400023765862
+    ],
+    [
+      64,
+      1,
+      0.01471990009304136
+    ],
+    [
+      65,
+      1,
+      0.01581919996533543
+    ],
+    [
+      66,
+      1,
+      0.01564130000770092
+    ],
+    [
+      67,
+      1,
+      0.017540000029839575
+    ],
+    [
+      68,
+      1,
+      0.014922000002115965
+    ],
+    [
+      69,
+      1,
+      0.016711900010704994
+    ],
+    [
+      70,
+      1,
+      0.01609299995470792
+    ],
+    [
+      71,
+      1,
+      0.015809300006367266
+    ],
+    [
+      72,
+      1,
+      0.016864300007000566
+    ],
+    [
+      73,
+      1,
+      0.016397199942730367
+    ],
+    [
+      74,
+      1,
+      0.01601749996189028
+    ],
+    [
+      75,
+      1,
+      0.016560800024308264
+    ],
+    [
+      76,
+      1,
+      0.015771999955177307
+    ],
+    [
+      77,
+      1,
+      0.016199000063352287
+    ],
+    [
+      78,
+      1,
+      0.015353800030425191
+    ],
+    [
+      79,
+      1,
+      0.015857300022616982
+    ],
+    [
+      80,
+      1,
+      0.014460599981248379
+    ],
+    [
+      81,
+      1,
+      0.012886399985291064
+    ],
+    [
+      82,
+      1,
+      0.016859699971973896
+    ],
+    [
+      83,
+      1,
+      0.014177799923345447
+    ],
+    [
+      84,
+      1,
+      0.015991799999028444
+    ],
+    [
+      85,
+      1,
+      0.017273500096052885
+    ],
+    [
+      86,
+      1,
+      0.0145390999969095
+    ],
+    [
+      87,
+      1,
+      0.01563229993917048
+    ],
+    [
+      88,
+      1,
+      0.016163500025868416
+    ],
+    [
+      89,
+      1,
+      0.015206399955786765
+    ],
+    [
+      90,
+      1,
+      0.014569399994798005
+    ],
+    [
+      91,
+      1,
+      0.013833300094120204
+    ],
+    [
+      92,
+      1,
+      0.016744300024583936
+    ],
+    [
+      93,
+      1,
+      0.014494100003503263
+    ],
+    [
+      94,
+      1,
+      0.015094300033524632
+    ],
+    [
+      95,
+      1,
+      0.0169406000059098
+    ],
+    [
+      96,
+      1,
+      0.014688399969600141
+    ],
+    [
+      97,
+      1,
+      0.01679840008728206
+    ],
+    [
+      98,
+      1,
+      0.015908900066278875
+    ],
+    [
+      99,
+      1,
+      0.015842300024814904
+    ],
+    [
+      100,
+      1,
+      0.015166400000452995
+    ],
+    [
+      101,
+      1,
+      0.016744300024583936
+    ],
+    [
+      102,
+      1,
+      0.015876100049354136
+    ],
+    [
+      103,
+      1,
+      0.016408500028774142
+    ],
+    [
+      104,
+      1,
+      0.01629330008290708
+    ],
+    [
+      105,
+      1,
+      0.014233199995942414
+    ],
+    [
+      106,
+      1,
+      0.01747530000284314
+    ],
+    [
+      107,
+      1,
+      0.01452409999910742
+    ],
+    [
+      108,
+      1,
+      0.014205699902959168
+    ],
+    [
+      109,
+      1,
+      0.015211099991574883
+    ],
+    [
+      110,
+      1,
+      0.0155432999599725
+    ],
+    [
+      111,
+      1,
+      0.014097800012677908
+    ],
+    [
+      112,
+      1,
+      0.01560119993519038
+    ],
+    [
+      113,
+      1,
+      0.0169095000019297
+    ],
+    [
+      114,
+      1,
+      0.016350600053556263
+    ],
+    [
+      115,
+      1,
+      0.015232600038871169
+    ],
+    [
+      116,
+      1,
+      0.015816499944776297
+    ],
+    [
+      117,
+      1,
+      0.01576590002514422
+    ],
+    [
+      118,
+      1,
+      0.015464800060726702
+    ],
+    [
+      119,
+      1,
+      0.01599969994276762
+    ],
+    [
+      120,
+      1,
+      0.015561999985948205
+    ],
+    [
+      121,
+      1,
+      0.01759140007197857
+    ],
+    [
+      122,
+      1,
+      0.014292599982582033
+    ],
+    [
+      123,
+      1,
+      0.016516399919055402
+    ],
+    [
+      124,
+      1,
+      0.014802200021222234
+    ],
+    [
+      125,
+      1,
+      0.01643409999087453
+    ],
+    [
+      126,
+      1,
+      0.01565930002834648
+    ],
+    [
+      127,
+      1,
+      0.014420799911022186
+    ],
+    [
+      0,
+      1,
+      0.01483380002900958
+    ],
+    [
+      1,
+      1,
+      0.019783399999141693
+    ],
+    [
+      2,
+      1,
+      0.011962400050833821
+    ],
+    [
+      3,
+      1,
+      0.01670510007534176
+    ],
+    [
+      4,
+      1,
+      0.013043800019659102
+    ],
+    [
+      5,
+      1,
+      0.01798629993572831
+    ],
+    [
+      6,
+      1,
+      0.013845000066794455
+    ],
+    [
+      7,
+      1,
+      0.015248200041241944
+    ],
+    [
+      8,
+      1,
+      0.01631079998333007
+    ],
+    [
+      9,
+      1,
+      0.016723800101317465
+    ],
+    [
+      10,
+      1,
+      0.01503829995635897
+    ],
+    [
+      11,
+      1,
+      0.01685170002747327
+    ],
+    [
+      12,
+      1,
+      0.015051400056108832
+    ],
+    [
+      13,
+      1,
+      0.014331199927255511
+    ],
+    [
+      14,
+      1,
+      0.013608800014480948
+    ],
+    [
+      15,
+      1,
+      0.01567550003528595
+    ],
+    [
+      16,
+      1,
+      0.015037499950267375
+    ],
+    [
+      17,
+      1,
+      0.014477099990472198
+    ],
+    [
+      18,
+      1,
+      0.017171000014059246
+    ],
+    [
+      19,
+      1,
+      0.013963600038550794
+    ],
+    [
+      20,
+      1,
+      0.018679399974644184
+    ],
+    [
+      21,
+      1,
+      0.013565999921411276
+    ],
+    [
+      22,
+      1,
+      0.016076400061137974
+    ],
+    [
+      23,
+      1,
+      0.01670210005249828
+    ],
+    [
+      24,
+      1,
+      0.015800900058820844
+    ],
+    [
+      25,
+      1,
+      0.0156294999178499
+    ],
+    [
+      26,
+      1,
+      0.017045399989001453
+    ],
+    [
+      27,
+      1,
+      0.015478799934498966
+    ],
+    [
+      28,
+      1,
+      0.016477400087751448
+    ],
+    [
+      29,
+      1,
+      0.015902800019830465
+    ],
+    [
+      30,
+      1,
+      0.015852799988351762
+    ],
+    [
+      31,
+      1,
+      0.015170699916779995
+    ],
+    [
+      32,
+      1,
+      0.01361300004646182
+    ],
+    [
+      33,
+      1,
+      0.013682099990546703
+    ],
+    [
+      34,
+      1,
+      0.015873400028795004
+    ],
+    [
+      35,
+      1,
+      0.016159499995410442
+    ],
+    [
+      36,
+      1,
+      0.0169021999463439
+    ],
+    [
+      37,
+      1,
+      0.015658199903555214
+    ],
+    [
+      38,
+      1,
+      0.01662649994250387
+    ],
+    [
+      39,
+      1,
+      0.01582660002168268
+    ],
+    [
+      40,
+      1,
+      0.016555699985474348
+    ],
+    [
+      41,
+      1,
+      0.013798500061966479
+    ],
+    [
+      42,
+      1,
+      0.015621799975633621
+    ],
+    [
+      43,
+      1,
+      0.014204600010998547
+    ],
+    [
+      44,
+      1,
+      0.01517749996855855
+    ],
+    [
+      45,
+      1,
+      0.016191600007005036
+    ],
+    [
+      46,
+      1,
+      0.01688559993635863
+    ],
+    [
+      47,
+      1,
+      0.01264969992917031
+    ],
+    [
+      48,
+      1,
+      0.015289100003428757
+    ],
+    [
+      49,
+      1,
+      0.01621010003145784
+    ],
+    [
+      50,
+      1,
+      0.01721620000898838
+    ],
+    [
+      51,
+      1,
+      0.014373300014995039
+    ],
+    [
+      52,
+      1,
+      0.01578619994688779
+    ],
+    [
+      53,
+      1,
+      0.016681800014339387
+    ],
+    [
+      54,
+      1,
+      0.017290699994191527
+    ],
+    [
+      55,
+      1,
+      0.015659700031392276
+    ],
+    [
+      56,
+      1,
+      0.01744720002170652
+    ],
+    [
+      57,
+      1,
+      0.01661030005197972
+    ],
+    [
+      58,
+      1,
+      0.01709350000601262
+    ],
+    [
+      59,
+      1,
+      0.01722080004401505
+    ],
+    [
+      60,
+      1,
+      0.017507700016722083
+    ],
+    [
+      61,
+      1,
+      0.01368860004004091
+    ],
+    [
+      62,
+      1,
+      0.016427700058557093
+    ],
+    [
+      63,
+      1,
+      0.016073399921879172
+    ],
+    [
+      64,
+      1,
+      0.01529149990528822
+    ],
+    [
+      65,
+      1,
+      0.01568259997293353
+    ],
+    [
+      66,
+      1,
+      0.01578489993698895
+    ],
+    [
+      67,
+      1,
+      0.016393500030972064
+    ],
+    [
+      68,
+      1,
+      0.014987400034442544
+    ],
+    [
+      69,
+      1,
+      0.015959399985149503
+    ],
+    [
+      70,
+      1,
+      0.013556899968534708
+    ],
+    [
+      71,
+      1,
+      0.016931299935095012
+    ],
+    [
+      72,
+      1,
+      0.01551519997883588
+    ],
+    [
+      73,
+      1,
+      0.013349499902687967
+    ],
+    [
+      74,
+      1,
+      0.014557000016793609
+    ],
+    [
+      75,
+      1,
+      0.014240700053051114
+    ],
+    [
+      76,
+      1,
+      0.016770599992014468
+    ],
+    [
+      77,
+      1,
+      0.01598380005452782
+    ],
+    [
+      78,
+      1,
+      0.015006900066509843
+    ],
+    [
+      79,
+      1,
+      0.016231900081038475
+    ],
+    [
+      80,
+      1,
+      0.015845100046135485
+    ],
+    [
+      81,
+      1,
+      0.015206299955025315
+    ],
+    [
+      82,
+      1,
+      0.015165999997407198
+    ],
+    [
+      83,
+      1,
+      0.016996500082314014
+    ],
+    [
+      84,
+      1,
+      0.016439299914054573
+    ],
+    [
+      85,
+      1,
+      0.015767700038850307
+    ],
+    [
+      86,
+      1,
+      0.014152100076898932
+    ],
+    [
+      87,
+      1,
+      0.013954299967736006
+    ],
+    [
+      88,
+      1,
+      0.014528500032611191
+    ],
+    [
+      89,
+      1,
+      0.01779870002064854
+    ],
+    [
+      90,
+      1,
+      0.01548119995277375
+    ],
+    [
+      91,
+      1,
+      0.016606800025328994
+    ],
+    [
+      92,
+      1,
+      0.01594940002541989
+    ],
+    [
+      93,
+      1,
+      0.014296400011517107
+    ],
+    [
+      94,
+      1,
+      0.01624000002630055
+    ],
+    [
+      95,
+      1,
+      0.015987399965524673
+    ],
+    [
+      96,
+      1,
+      0.014579499955289066
+    ],
+    [
+      97,
+      1,
+      0.016118000028654933
+    ],
+    [
+      98,
+      1,
+      0.01620139996521175
+    ],
+    [
+      99,
+      1,
+      0.016265699989162385
+    ],
+    [
+      100,
+      1,
+      0.015102299978025258
+    ],
+    [
+      101,
+      1,
+      0.015734100015833974
+    ],
+    [
+      102,
+      1,
+      0.01608259999193251
+    ],
+    [
+      103,
+      1,
+      0.01118599995970726
+    ],
+    [
+      104,
+      1,
+      0.016225900035351515
+    ],
+    [
+      105,
+      1,
+      0.0159286999842152
+    ],
+    [
+      106,
+      1,
+      0.01600099995266646
+    ],
+    [
+      107,
+      1,
+      0.016208199900574982
+    ],
+    [
+      108,
+      1,
+      0.014567999984137714
+    ],
+    [
+      109,
+      1,
+      0.015254799975082278
+    ],
+    [
+      110,
+      1,
+      0.017431699903681874
+    ],
+    [
+      111,
+      1,
+      0.014385299989953637
+    ],
+    [
+      112,
+      1,
+      0.016447599977254868
+    ],
+    [
+      113,
+      1,
+      0.015199700021184981
+    ],
+    [
+      114,
+      1,
+      0.014671799959614873
+    ],
+    [
+      115,
+      1,
+      0.01569030003156513
+    ],
+    [
+      116,
+      1,
+      0.015167000005021691
+    ],
+    [
+      117,
+      1,
+      0.014883100055158138
+    ],
+    [
+      118,
+      1,
+      0.013019099947996438
+    ],
+    [
+      119,
+      1,
+      0.014648699900135398
+    ],
+    [
+      120,
+      1,
+      0.01539069996215403
+    ],
+    [
+      121,
+      1,
+      0.016287100035697222
+    ],
+    [
+      122,
+      1,
+      0.015075700008310378
+    ],
+    [
+      123,
+      1,
+      0.015999999945051968
+    ],
+    [
+      124,
+      1,
+      0.01610959996469319
+    ],
+    [
+      125,
+      1,
+      0.0160024999640882
+    ],
+    [
+      126,
+      1,
+      0.015818100073374808
+    ],
+    [
+      127,
+      1,
+      0.015000200015492737
+    ],
+    [
+      0,
+      1,
+      0.01568439998663962
+    ],
+    [
+      1,
+      1,
+      0.01548870000988245
+    ],
+    [
+      2,
+      1,
+      0.013093300047330558
+    ],
+    [
+      3,
+      1,
+      0.014710200019180775
+    ],
+    [
+      4,
+      1,
+      0.01608750002924353
+    ],
+    [
+      5,
+      1,
+      0.014488999964669347
+    ],
+    [
+      6,
+      1,
+      0.016612599953077734
+    ],
+    [
+      7,
+      1,
+      0.015265999943949282
+    ],
+    [
+      8,
+      1,
+      0.015946200001053512
+    ],
+    [
+      9,
+      1,
+      0.015513499965891242
+    ],
+    [
+      10,
+      1,
+      0.016451300005428493
+    ],
+    [
+      11,
+      1,
+      0.01563849998638034
+    ],
+    [
+      12,
+      1,
+      0.01690370007418096
+    ],
+    [
+      13,
+      1,
+      0.01496709999628365
+    ],
+    [
+      14,
+      1,
+      0.017304799985140562
+    ],
+    [
+      15,
+      1,
+      0.01469460001681
+    ],
+    [
+      16,
+      1,
+      0.015877499943599105
+    ],
+    [
+      17,
+      1,
+      0.011225800029933453
+    ],
+    [
+      18,
+      1,
+      0.01823539996985346
+    ],
+    [
+      19,
+      1,
+      0.013290799921378493
+    ],
+    [
+      20,
+      1,
+      0.015147000085562468
+    ],
+    [
+      21,
+      1,
+      0.017652700073085725
+    ],
+    [
+      22,
+      1,
+      0.014750100090168417
+    ],
+    [
+      23,
+      1,
+      0.015034899930469692
+    ],
+    [
+      24,
+      1,
+      0.01599540002644062
+    ],
+    [
+      25,
+      1,
+      0.017332599963992834
+    ],
+    [
+      26,
+      1,
+      0.015274900011718273
+    ],
+    [
+      27,
+      1,
+      0.016520899953320622
+    ],
+    [
+      28,
+      1,
+      0.016414299956522882
+    ],
+    [
+      29,
+      1,
+      0.01608880003914237
+    ],
+    [
+      30,
+      1,
+      0.014228799962438643
+    ],
+    [
+      31,
+      1,
+      0.016649099998176098
+    ],
+    [
+      32,
+      1,
+      0.01750650000758469
+    ],
+    [
+      33,
+      1,
+      0.016518000047653913
+    ],
+    [
+      34,
+      1,
+      0.016838900046423078
+    ],
+    [
+      35,
+      1,
+      0.015803899965249002
+    ],
+    [
+      36,
+      1,
+      0.015036100056022406
+    ],
+    [
+      37,
+      1,
+      0.01518049999140203
+    ],
+    [
+      38,
+      1,
+      0.012305299984291196
+    ],
+    [
+      39,
+      1,
+      0.016610000049695373
+    ],
+    [
+      40,
+      1,
+      0.014746999950148165
+    ],
+    [
+      41,
+      1,
+      0.016954699996858835
+    ],
+    [
+      42,
+      1,
+      0.0165318000363186
+    ],
+    [
+      43,
+      1,
+      0.015506499912589788
+    ],
+    [
+      44,
+      1,
+      0.015017200028523803
+    ],
+    [
+      45,
+      1,
+      0.016593800042755902
+    ],
+    [
+      46,
+      1,
+      0.016259800060652196
+    ],
+    [
+      47,
+      1,
+      0.01675670000258833
+    ],
+    [
+      48,
+      1,
+      0.015475200023502111
+    ],
+    [
+      49,
+      1,
+      0.01635859999805689
+    ],
+    [
+      50,
+      1,
+      0.01562189997639507
+    ],
+    [
+      51,
+      1,
+      0.016082500107586384
+    ],
+    [
+      52,
+      1,
+      0.015592699986882508
+    ],
+    [
+      53,
+      1,
+      0.015514799975790083
+    ],
+    [
+      54,
+      1,
+      0.012058500084094703
+    ],
+    [
+      55,
+      1,
+      0.017507399898022413
+    ],
+    [
+      56,
+      1,
+      0.014787800027988851
+    ],
+    [
+      57,
+      1,
+      0.014030600083060563
+    ],
+    [
+      58,
+      1,
+      0.01592579996213317
+    ],
+    [
+      59,
+      1,
+      0.015265499940142035
+    ],
+    [
+      60,
+      1,
+      0.014352200087159872
+    ],
+    [
+      61,
+      1,
+      0.015216500032693148
+    ],
+    [
+      62,
+      1,
+      0.01660890004131943
+    ],
+    [
+      63,
+      1,
+      0.01612460007891059
+    ],
+    [
+      64,
+      1,
+      0.015560499974526465
+    ],
+    [
+      65,
+      1,
+      0.015915099997073412
+    ],
+    [
+      66,
+      1,
+      0.01485299994237721
+    ],
+    [
+      67,
+      1,
+      0.013717900030314922
+    ],
+    [
+      68,
+      1,
+      0.014879400026984513
+    ],
+    [
+      69,
+      1,
+      0.015299100079573691
+    ],
+    [
+      70,
+      1,
+      0.017359099932946265
+    ],
+    [
+      71,
+      1,
+      0.015555800055153668
+    ],
+    [
+      72,
+      1,
+      0.018633799976669252
+    ],
+    [
+      73,
+      1,
+      0.01576979993842542
+    ],
+    [
+      74,
+      1,
+      0.013837600010447204
+    ],
+    [
+      75,
+      1,
+      0.01785649999510497
+    ],
+    [
+      76,
+      1,
+      0.01420420000795275
+    ],
+    [
+      77,
+      1,
+      0.015126199927181005
+    ],
+    [
+      78,
+      1,
+      0.016830199980176985
+    ],
+    [
+      79,
+      1,
+      0.01461459998972714
+    ],
+    [
+      80,
+      1,
+      0.016103200032375753
+    ],
+    [
+      81,
+      1,
+      0.015120600000955164
+    ],
+    [
+      82,
+      1,
+      0.01615999999921769
+    ],
+    [
+      83,
+      1,
+      0.01590380002744496
+    ],
+    [
+      84,
+      1,
+      0.0162710000295192
+    ],
+    [
+      85,
+      1,
+      0.01397750002797693
+    ],
+    [
+      86,
+      1,
+      0.011376500013284385
+    ],
+    [
+      87,
+      1,
+      0.020089600002393126
+    ],
+    [
+      88,
+      1,
+      0.01423369999974966
+    ],
+    [
+      89,
+      1,
+      0.01600109995342791
+    ],
+    [
+      90,
+      1,
+      0.015631500049494207
+    ],
+    [
+      91,
+      1,
+      0.014238800038583577
+    ],
+    [
+      92,
+      1,
+      0.015541499946266413
+    ],
+    [
+      93,
+      1,
+      0.015865699970163405
+    ],
+    [
+      94,
+      1,
+      0.01610980008263141
+    ],
+    [
+      95,
+      1,
+      0.015017400030046701
+    ],
+    [
+      96,
+      1,
+      0.015754299936816096
+    ],
+    [
+      97,
+      1,
+      0.016428900067694485
+    ],
+    [
+      98,
+      1,
+      0.016091099940240383
+    ],
+    [
+      99,
+      1,
+      0.01589899999089539
+    ],
+    [
+      100,
+      1,
+      0.016697100014425814
+    ],
+    [
+      101,
+      1,
+      0.013706399942748249
+    ],
+    [
+      102,
+      1,
+      0.013634499977342784
+    ],
+    [
+      103,
+      1,
+      0.014994699973613024
+    ],
+    [
+      104,
+      1,
+      0.015473700012080371
+    ],
+    [
+      105,
+      1,
+      0.01577320008073002
+    ],
+    [
+      106,
+      1,
+      0.01630779996048659
+    ],
+    [
+      107,
+      1,
+      0.01549449993763119
+    ],
+    [
+      108,
+      1,
+      0.01559540000744164
+    ],
+    [
+      109,
+      1,
+      0.016813900088891387
+    ],
+    [
+      110,
+      1,
+      0.014913000050000846
+    ],
+    [
+      111,
+      1,
+      0.017517799977213144
+    ],
+    [
+      112,
+      1,
+      0.015424099983647466
+    ],
+    [
+      113,
+      1,
+      0.01711250003427267
+    ],
+    [
+      114,
+      1,
+      0.015969700063578784
+    ],
+    [
+      115,
+      1,
+      0.01620720000937581
+    ],
+    [
+      116,
+      1,
+      0.016191900009289384
+    ],
+    [
+      117,
+      1,
+      0.01607700006570667
+    ],
+    [
+      118,
+      1,
+      0.014725799905136228
+    ],
+    [
+      119,
+      1,
+      0.016653000027872622
+    ],
+    [
+      120,
+      1,
+      0.012920400011353195
+    ],
+    [
+      121,
+      1,
+      0.015388999949209392
+    ],
+    [
+      122,
+      1,
+      0.015213800012134016
+    ],
+    [
+      123,
+      1,
+      0.016302500036545098
+    ],
+    [
+      124,
+      1,
+      0.018562400015071034
+    ],
+    [
+      125,
+      1,
+      0.011741199996322393
+    ],
+    [
+      126,
+      1,
+      0.015925600077025592
+    ],
+    [
+      127,
+      1,
+      0.0150916000129655
+    ],
+    [
+      0,
+      1,
+      0.015137900016270578
+    ],
+    [
+      1,
+      1,
+      0.014980099978856742
+    ],
+    [
+      2,
+      1,
+      0.01694530004169792
+    ],
+    [
+      3,
+      1,
+      0.01584000000730157
+    ],
+    [
+      4,
+      1,
+      0.01660410000476986
+    ],
+    [
+      5,
+      1,
+      0.014612900093197823
+    ],
+    [
+      6,
+      1,
+      0.015465299948118627
+    ],
+    [
+      7,
+      1,
+      0.014804100035689771
+    ],
+    [
+      8,
+      1,
+      0.014006000012159348
+    ],
+    [
+      9,
+      1,
+      0.013902699924074113
+    ],
+    [
+      10,
+      1,
+      0.01696859998628497
+    ],
+    [
+      11,
+      1,
+      0.015938199940137565
+    ],
+    [
+      12,
+      1,
+      0.014250600012019277
+    ],
+    [
+      13,
+      1,
+      0.01598090003244579
+    ],
+    [
+      14,
+      1,
+      0.014945699949748814
+    ],
+    [
+      15,
+      1,
+      0.01676020002923906
+    ],
+    [
+      16,
+      1,
+      0.015855500008910894
+    ],
+    [
+      17,
+      1,
+      0.016089699929580092
+    ],
+    [
+      18,
+      1,
+      0.016042000032030046
+    ],
+    [
+      19,
+      1,
+      0.01565320009831339
+    ],
+    [
+      20,
+      1,
+      0.01575990009587258
+    ],
+    [
+      21,
+      1,
+      0.013040599995292723
+    ],
+    [
+      22,
+      1,
+      0.013507600058801472
+    ],
+    [
+      23,
+      1,
+      0.015811899909749627
+    ],
+    [
+      24,
+      1,
+      0.01556570001412183
+    ],
+    [
+      25,
+      1,
+      0.01721479999832809
+    ],
+    [
+      26,
+      1,
+      0.014837499940767884
+    ],
+    [
+      27,
+      1,
+      0.01533299998845905
+    ],
+    [
+      28,
+      1,
+      0.016306000063195825
+    ],
+    [
+      29,
+      1,
+      0.014812399982474744
+    ],
+    [
+      30,
+      1,
+      0.016095799976028502
+    ],
+    [
+      31,
+      1,
+      0.01618019992019981
+    ],
+    [
+      32,
+      1,
+      0.015686700004152954
+    ],
+    [
+      33,
+      1,
+      0.015064700040966272
+    ],
+    [
+      34,
+      1,
+      0.01612869999371469
+    ],
+    [
+      35,
+      1,
+      0.015720500028692186
+    ],
+    [
+      36,
+      1,
+      0.015551299904473126
+    ],
+    [
+      37,
+      1,
+      0.015843400033190846
+    ],
+    [
+      38,
+      1,
+      0.012698700069449842
+    ],
+    [
+      39,
+      1,
+      0.013886100030504167
+    ],
+    [
+      40,
+      1,
+      0.016442700056359172
+    ],
+    [
+      41,
+      1,
+      0.013550000032410026
+    ],
+    [
+      42,
+      1,
+      0.016666000010445714
+    ],
+    [
+      43,
+      1,
+      0.02439050003886223
+    ],
+    [
+      44,
+      1,
+      0.01449299999512732
+    ],
+    [
+      45,
+      1,
+      0.016600999981164932
+    ],
+    [
+      46,
+      1,
+      0.014040500042028725
+    ],
+    [
+      47,
+      1,
+      0.016727499896660447
+    ],
+    [
+      48,
+      1,
+      0.016123700072057545
+    ],
+    [
+      49,
+      1,
+      0.015926799969747663
+    ],
+    [
+      50,
+      1,
+      0.016247599967755377
+    ],
+    [
+      51,
+      1,
+      0.014731899951584637
+    ],
+    [
+      52,
+      1,
+      0.017445000004954636
+    ],
+    [
+      53,
+      1,
+      0.013263000058941543
+    ],
+    [
+      54,
+      1,
+      0.016428599948994815
+    ],
+    [
+      55,
+      1,
+      0.016633399995043874
+    ],
+    [
+      56,
+      1,
+      0.013083400088362396
+    ],
+    [
+      57,
+      1,
+      0.01403100008610636
+    ],
+    [
+      58,
+      1,
+      0.01634100009687245
+    ],
+    [
+      59,
+      1,
+      0.019329600036144257
+    ],
+    [
+      60,
+      1,
+      0.013785600080154836
+    ],
+    [
+      61,
+      1,
+      0.01714680006261915
+    ],
+    [
+      62,
+      1,
+      0.014639700064435601
+    ],
+    [
+      63,
+      1,
+      0.015544199966825545
+    ],
+    [
+      64,
+      1,
+      0.015787100070156157
+    ],
+    [
+      65,
+      1,
+      0.01631969993468374
+    ],
+    [
+      66,
+      1,
+      0.014833899913355708
+    ],
+    [
+      67,
+      1,
+      0.015905800042673945
+    ],
+    [
+      68,
+      1,
+      0.016505999956279993
+    ],
+    [
+      69,
+      1,
+      0.015634699957445264
+    ],
+    [
+      70,
+      1,
+      0.014718799968250096
+    ],
+    [
+      71,
+      1,
+      0.01500440004747361
+    ],
+    [
+      72,
+      1,
+      0.016508599976077676
+    ],
+    [
+      73,
+      1,
+      0.01543260004837066
+    ],
+    [
+      74,
+      1,
+      0.017111500026658177
+    ],
+    [
+      75,
+      1,
+      0.012638100073672831
+    ],
+    [
+      76,
+      1,
+      0.015326699940487742
+    ],
+    [
+      77,
+      1,
+      0.02536359999794513
+    ],
+    [
+      78,
+      1,
+      0.015156500041484833
+    ],
+    [
+      79,
+      1,
+      0.016737199970521033
+    ],
+    [
+      80,
+      1,
+      0.015312400064431131
+    ],
+    [
+      81,
+      1,
+      0.015162999974563718
+    ],
+    [
+      82,
+      1,
+      0.015527399955317378
+    ],
+    [
+      83,
+      1,
+      0.01693190005607903
+    ],
+    [
+      84,
+      1,
+      0.015562399988994002
+    ],
+    [
+      85,
+      1,
+      0.016650700010359287
+    ],
+    [
+      86,
+      1,
+      0.014254400040954351
+    ],
+    [
+      87,
+      1,
+      0.016176999895833433
+    ],
+    [
+      88,
+      1,
+      0.015797699918039143
+    ],
+    [
+      89,
+      1,
+      0.017176899942569435
+    ],
+    [
+      90,
+      1,
+      0.015321100014261901
+    ],
+    [
+      91,
+      1,
+      0.015980200027115643
+    ],
+    [
+      92,
+      1,
+      0.01624470006208867
+    ],
+    [
+      93,
+      1,
+      0.016044000047259033
+    ],
+    [
+      94,
+      1,
+      0.01824030000716448
+    ],
+    [
+      95,
+      1,
+      0.016664099995978177
+    ],
+    [
+      96,
+      1,
+      0.01575679995585233
+    ],
+    [
+      97,
+      1,
+      0.017871000105515122
+    ],
+    [
+      98,
+      1,
+      0.015638999990187585
+    ],
+    [
+      99,
+      1,
+      0.016725299996323884
+    ],
+    [
+      100,
+      1,
+      0.017191399936564267
+    ],
+    [
+      101,
+      1,
+      0.016931299935095012
+    ],
+    [
+      102,
+      1,
+      0.01694220001809299
+    ],
+    [
+      103,
+      1,
+      0.017220200039446354
+    ],
+    [
+      104,
+      1,
+      0.0157107999548316
+    ],
+    [
+      105,
+      1,
+      0.017124900012277067
+    ],
+    [
+      106,
+      1,
+      0.01656140002887696
+    ],
+    [
+      107,
+      1,
+      0.0161035000346601
+    ],
+    [
+      108,
+      1,
+      0.016851400025188923
+    ],
+    [
+      109,
+      1,
+      0.015661399927921593
+    ],
+    [
+      110,
+      1,
+      0.014825599966570735
+    ],
+    [
+      111,
+      1,
+      0.016936899977736175
+    ],
+    [
+      112,
+      1,
+      0.016266799997538328
+    ],
+    [
+      113,
+      1,
+      0.016065899981185794
+    ],
+    [
+      114,
+      1,
+      0.014724699896760285
+    ],
+    [
+      115,
+      1,
+      0.015776999993249774
+    ],
+    [
+      116,
+      1,
+      0.016484100022353232
+    ],
+    [
+      117,
+      1,
+      0.015864199958741665
+    ],
+    [
+      118,
+      1,
+      0.01584010000806302
+    ],
+    [
+      119,
+      1,
+      0.014383200090378523
+    ],
+    [
+      120,
+      1,
+      0.01695830002427101
+    ],
+    [
+      121,
+      1,
+      0.015087999985553324
+    ],
+    [
+      122,
+      1,
+      0.017368600005283952
+    ],
+    [
+      123,
+      1,
+      0.011974700028076768
+    ],
+    [
+      124,
+      1,
+      0.014252100023441017
+    ],
+    [
+      125,
+      1,
+      0.016592300031334162
+    ],
+    [
+      126,
+      1,
+      0.016127799986861646
+    ],
+    [
+      127,
+      1,
+      0.0159908999921754
+    ],
+    [
+      0,
+      1,
+      0.014850000035949051
+    ],
+    [
+      1,
+      1,
+      0.016129099996760488
+    ],
+    [
+      2,
+      1,
+      0.01592140004504472
+    ],
+    [
+      3,
+      1,
+      0.016408899915404618
+    ],
+    [
+      4,
+      1,
+      0.015137800015509129
+    ],
+    [
+      5,
+      1,
+      0.015163099975325167
+    ],
+    [
+      6,
+      1,
+      0.014525000005960464
+    ],
+    [
+      7,
+      1,
+      0.016017099958844483
+    ],
+    [
+      8,
+      1,
+      0.01555209991056472
+    ],
+    [
+      9,
+      1,
+      0.01265610009431839
+    ],
+    [
+      10,
+      1,
+      0.01866509998217225
+    ],
+    [
+      11,
+      1,
+      0.010281400056555867
+    ],
+    [
+      12,
+      1,
+      0.018711899989284575
+    ],
+    [
+      13,
+      1,
+      0.013962999917566776
+    ],
+    [
+      14,
+      1,
+      0.016939699999056756
+    ],
+    [
+      15,
+      1,
+      0.015207599964924157
+    ],
+    [
+      16,
+      1,
+      0.015261700027622283
+    ],
+    [
+      17,
+      1,
+      0.016584199969656765
+    ],
+    [
+      18,
+      1,
+      0.014873199979774654
+    ],
+    [
+      19,
+      1,
+      0.016281599993817508
+    ],
+    [
+      20,
+      1,
+      0.01596699992660433
+    ],
+    [
+      21,
+      1,
+      0.01712849992327392
+    ],
+    [
+      22,
+      1,
+      0.015618399949744344
+    ],
+    [
+      23,
+      1,
+      0.016291100066155195
+    ],
+    [
+      24,
+      1,
+      0.011819799896329641
+    ],
+    [
+      25,
+      1,
+      0.018160499981604517
+    ],
+    [
+      26,
+      1,
+      0.012044799979776144
+    ],
+    [
+      27,
+      1,
+      0.01660259999334812
+    ],
+    [
+      28,
+      1,
+      0.015402300050482154
+    ],
+    [
+      29,
+      1,
+      0.015951800043694675
+    ],
+    [
+      30,
+      1,
+      0.017539000022225082
+    ],
+    [
+      31,
+      1,
+      0.01401879999320954
+    ],
+    [
+      32,
+      1,
+      0.016030600061640143
+    ],
+    [
+      33,
+      1,
+      0.014691299991682172
+    ],
+    [
+      34,
+      1,
+      0.017129599931649864
+    ],
+    [
+      35,
+      1,
+      0.015829200041480362
+    ],
+    [
+      36,
+      1,
+      0.015574099961668253
+    ],
+    [
+      37,
+      1,
+      0.016931099933572114
+    ],
+    [
+      38,
+      1,
+      0.01748470007441938
+    ],
+    [
+      39,
+      1,
+      0.014662500005215406
+    ],
+    [
+      40,
+      1,
+      0.016746300039812922
+    ],
+    [
+      41,
+      1,
+      0.01610189990606159
+    ],
+    [
+      42,
+      1,
+      0.01718369999434799
+    ],
+    [
+      43,
+      1,
+      0.016313300002366304
+    ],
+    [
+      44,
+      1,
+      0.015616299933753908
+    ],
+    [
+      45,
+      1,
+      0.01686229999177158
+    ],
+    [
+      46,
+      1,
+      0.015725000062957406
+    ],
+    [
+      47,
+      1,
+      0.01170899998396635
+    ],
+    [
+      48,
+      1,
+      0.0162903000600636
+    ],
+    [
+      49,
+      1,
+      0.01512549992185086
+    ],
+    [
+      50,
+      1,
+      0.017120599979534745
+    ],
+    [
+      51,
+      1,
+      0.013417699956335127
+    ],
+    [
+      52,
+      1,
+      0.01713309995830059
+    ],
+    [
+      53,
+      1,
+      0.014663200010545552
+    ],
+    [
+      54,
+      1,
+      0.016919099958613515
+    ],
+    [
+      55,
+      1,
+      0.014959899941459298
+    ],
+    [
+      56,
+      1,
+      0.014719000086188316
+    ],
+    [
+      57,
+      1,
+      0.015446200035512447
+    ],
+    [
+      58,
+      1,
+      0.013081700075417757
+    ],
+    [
+      59,
+      1,
+      0.014679100015200675
+    ],
+    [
+      60,
+      1,
+      0.015383999911136925
+    ],
+    [
+      61,
+      1,
+      0.01573930005542934
+    ],
+    [
+      62,
+      1,
+      0.015494699939154088
+    ],
+    [
+      63,
+      1,
+      0.017063400009647012
+    ],
+    [
+      64,
+      1,
+      0.01477320003323257
+    ],
+    [
+      65,
+      1,
+      0.018189200083725154
+    ],
+    [
+      66,
+      1,
+      0.016362099908292294
+    ],
+    [
+      67,
+      1,
+      0.014845300000160933
+    ],
+    [
+      68,
+      1,
+      0.016706899972632527
+    ],
+    [
+      69,
+      1,
+      0.01555809995625168
+    ],
+    [
+      70,
+      1,
+      0.01578190003056079
+    ],
+    [
+      71,
+      1,
+      0.015850899973884225
+    ],
+    [
+      72,
+      1,
+      0.015126400045119226
+    ],
+    [
+      73,
+      1,
+      0.016214200062677264
+    ],
+    [
+      74,
+      1,
+      0.016544600017368793
+    ],
+    [
+      75,
+      1,
+      0.015748600009828806
+    ],
+    [
+      76,
+      1,
+      0.016442099935375154
+    ],
+    [
+      77,
+      1,
+      0.01288399996701628
+    ],
+    [
+      78,
+      1,
+      0.013497599982656538
+    ],
+    [
+      79,
+      1,
+      0.015216099913232028
+    ],
+    [
+      80,
+      1,
+      0.016257200040854514
+    ],
+    [
+      81,
+      1,
+      0.016222800011746585
+    ],
+    [
+      82,
+      1,
+      0.013988599996082485
+    ],
+    [
+      83,
+      1,
+      0.017507500015199184
+    ],
+    [
+      84,
+      1,
+      0.017018700018525124
+    ],
+    [
+      85,
+      1,
+      0.014961899956688285
+    ],
+    [
+      86,
+      1,
+      0.015788899967446923
+    ],
+    [
+      87,
+      1,
+      0.014329000026918948
+    ],
+    [
+      88,
+      1,
+      0.017006199923343956
+    ],
+    [
+      89,
+      1,
+      0.015875800047069788
+    ],
+    [
+      90,
+      1,
+      0.01589329994749278
+    ],
+    [
+      91,
+      1,
+      0.017446600017137825
+    ],
+    [
+      92,
+      1,
+      0.013573099975474179
+    ],
+    [
+      93,
+      1,
+      0.01597619999665767
+    ],
+    [
+      94,
+      1,
+      0.016747600049711764
+    ],
+    [
+      95,
+      1,
+      0.016481900005601346
+    ],
+    [
+      96,
+      1,
+      0.01730359997600317
+    ],
+    [
+      97,
+      1,
+      0.010003000032156706
+    ],
+    [
+      98,
+      1,
+      0.017233500024303794
+    ],
+    [
+      99,
+      1,
+      0.017462500021792948
+    ],
+    [
+      100,
+      1,
+      0.012549399980343878
+    ],
+    [
+      101,
+      1,
+      0.017532599973492324
+    ],
+    [
+      102,
+      1,
+      0.014939899905584753
+    ],
+    [
+      103,
+      1,
+      0.01749200001358986
+    ],
+    [
+      104,
+      1,
+      0.015147599973715842
+    ],
+    [
+      105,
+      1,
+      0.014350600074976683
+    ],
+    [
+      106,
+      1,
+      0.016734100063331425
+    ],
+    [
+      107,
+      1,
+      0.015217799926176667
+    ],
+    [
+      108,
+      1,
+      0.016214400064200163
+    ],
+    [
+      109,
+      1,
+      0.014698499930091202
+    ],
+    [
+      110,
+      1,
+      0.01565439999103546
+    ],
+    [
+      111,
+      1,
+      0.014024999924004078
+    ],
+    [
+      112,
+      1,
+      0.016351299942471087
+    ],
+    [
+      113,
+      1,
+      0.010932100005447865
+    ],
+    [
+      114,
+      1,
+      0.01857199997175485
+    ],
+    [
+      115,
+      1,
+      0.013914499897509813
+    ],
+    [
+      116,
+      1,
+      0.015314999967813492
+    ],
+    [
+      117,
+      1,
+      0.01592160004656762
+    ],
+    [
+      118,
+      1,
+      0.016270399908535182
+    ],
+    [
+      119,
+      1,
+      0.015760099980980158
+    ],
+    [
+      120,
+      1,
+      0.016303200041875243
+    ],
+    [
+      121,
+      1,
+      0.013326500076800585
+    ],
+    [
+      122,
+      1,
+      0.016451300005428493
+    ],
+    [
+      123,
+      1,
+      0.013684600009582937
+    ],
+    [
+      124,
+      1,
+      0.013835100107826293
+    ],
+    [
+      125,
+      1,
+      0.014535000082105398
+    ],
+    [
+      126,
+      1,
+      0.01596109999809414
+    ],
+    [
+      127,
+      1,
+      0.015773599967360497
+    ],
+    [
+      0,
+      1,
+      0.015923499944619834
+    ],
+    [
+      1,
+      1,
+      0.015876300050877035
+    ],
+    [
+      2,
+      1,
+      0.015030300011858344
+    ],
+    [
+      3,
+      1,
+      0.016878900001756847
+    ],
+    [
+      4,
+      1,
+      0.015983200049959123
+    ],
+    [
+      5,
+      1,
+      0.017021700041368604
+    ],
+    [
+      6,
+      1,
+      0.015244700014591217
+    ],
+    [
+      7,
+      1,
+      0.016042300034314394
+    ],
+    [
+      8,
+      1,
+      0.01587270002346486
+    ],
+    [
+      9,
+      1,
+      0.01623860001564026
+    ],
+    [
+      10,
+      1,
+      0.01464249996934086
+    ],
+    [
+      11,
+      1,
+      0.013967499951831996
+    ],
+    [
+      12,
+      1,
+      0.016520900069735944
+    ],
+    [
+      13,
+      1,
+      0.014678800012916327
+    ],
+    [
+      14,
+      1,
+      0.016614299966022372
+    ],
+    [
+      15,
+      1,
+      0.013454700005240738
+    ],
+    [
+      16,
+      1,
+      0.015638799988664687
+    ],
+    [
+      17,
+      1,
+      0.014541000011377037
+    ],
+    [
+      18,
+      1,
+      0.016359200002625585
+    ],
+    [
+      19,
+      1,
+      0.01496109995059669
+    ],
+    [
+      20,
+      1,
+      0.016549699939787388
+    ],
+    [
+      21,
+      1,
+      0.01640600000973791
+    ],
+    [
+      22,
+      1,
+      0.01627280004322529
+    ],
+    [
+      23,
+      1,
+      0.015650000073947012
+    ],
+    [
+      24,
+      1,
+      0.014901599963195622
+    ],
+    [
+      25,
+      1,
+      0.016033299965783954
+    ],
+    [
+      26,
+      1,
+      0.01204990001861006
+    ],
+    [
+      27,
+      1,
+      0.01603089994750917
+    ],
+    [
+      28,
+      1,
+      0.017793699982576072
+    ],
+    [
+      29,
+      1,
+      0.013331099995411932
+    ],
+    [
+      30,
+      1,
+      0.01589589996729046
+    ],
+    [
+      31,
+      1,
+      0.015605099964886904
+    ],
+    [
+      32,
+      1,
+      0.01660440000705421
+    ],
+    [
+      33,
+      1,
+      0.015191299957223237
+    ],
+    [
+      34,
+      1,
+      0.015699599985964596
+    ],
+    [
+      35,
+      1,
+      0.015993400011211634
+    ],
+    [
+      36,
+      1,
+      0.016289300052449107
+    ],
+    [
+      37,
+      1,
+      0.015316600096412003
+    ],
+    [
+      38,
+      1,
+      0.015276300022378564
+    ],
+    [
+      39,
+      1,
+      0.01336850004736334
+    ],
+    [
+      40,
+      1,
+      0.014873399981297553
+    ],
+    [
+      41,
+      1,
+      0.01675830001477152
+    ],
+    [
+      42,
+      1,
+      0.014334599953144789
+    ],
+    [
+      43,
+      1,
+      0.017092900001443923
+    ],
+    [
+      44,
+      1,
+      0.015268499962985516
+    ],
+    [
+      45,
+      1,
+      0.017036199918948114
+    ],
+    [
+      46,
+      1,
+      0.016170799965038896
+    ],
+    [
+      47,
+      1,
+      0.015219500055536628
+    ],
+    [
+      48,
+      1,
+      0.015578300110064447
+    ],
+    [
+      49,
+      1,
+      0.0143598000286147
+    ],
+    [
+      50,
+      1,
+      0.016952999983914196
+    ],
+    [
+      51,
+      1,
+      0.015415599918924272
+    ],
+    [
+      52,
+      1,
+      0.01627390005160123
+    ],
+    [
+      53,
+      1,
+      0.016088400036096573
+    ],
+    [
+      54,
+      1,
+      0.015853799995966256
+    ],
+    [
+      55,
+      1,
+      0.016607700032182038
+    ],
+    [
+      56,
+      1,
+      0.01607839995995164
+    ],
+    [
+      57,
+      1,
+      0.01453599997330457
+    ],
+    [
+      58,
+      1,
+      0.016426400048658252
+    ],
+    [
+      59,
+      1,
+      0.01462360005825758
+    ],
+    [
+      60,
+      1,
+      0.01728889998048544
+    ],
+    [
+      61,
+      1,
+      0.01579259999562055
+    ],
+    [
+      62,
+      1,
+      0.012967200018465519
+    ],
+    [
+      63,
+      1,
+      0.014382499968633056
+    ],
+    [
+      64,
+      1,
+      0.014526100014336407
+    ],
+    [
+      65,
+      1,
+      0.016160400002263486
+    ],
+    [
+      66,
+      1,
+      0.01602350000757724
+    ],
+    [
+      67,
+      1,
+      0.01641350006684661
+    ],
+    [
+      68,
+      1,
+      0.01682789996266365
+    ],
+    [
+      69,
+      1,
+      0.016472900053486228
+    ],
+    [
+      70,
+      1,
+      0.01604430004954338
+    ],
+    [
+      71,
+      1,
+      0.015792099991813302
+    ],
+    [
+      72,
+      1,
+      0.016264400095678866
+    ],
+    [
+      73,
+      1,
+      0.016012600040994585
+    ],
+    [
+      74,
+      1,
+      0.014197099953889847
+    ],
+    [
+      75,
+      1,
+      0.015405200072564185
+    ],
+    [
+      76,
+      1,
+      0.015204399940557778
+    ],
+    [
+      77,
+      1,
+      0.013600100064650178
+    ],
+    [
+      78,
+      1,
+      0.0166915999725461
+    ],
+    [
+      79,
+      1,
+      0.015067400061525404
+    ],
+    [
+      80,
+      1,
+      0.017185600008815527
+    ],
+    [
+      81,
+      1,
+      0.015709100058302283
+    ],
+    [
+      82,
+      1,
+      0.016170899965800345
+    ],
+    [
+      83,
+      1,
+      0.017017300007864833
+    ],
+    [
+      84,
+      1,
+      0.016754299984313548
+    ],
+    [
+      85,
+      1,
+      0.01535840006545186
+    ],
+    [
+      86,
+      1,
+      0.014469000045210123
+    ],
+    [
+      87,
+      1,
+      0.01702969998586923
+    ],
+    [
+      88,
+      1,
+      0.014512600027956069
+    ],
+    [
+      89,
+      1,
+      0.015746199991554022
+    ],
+    [
+      90,
+      1,
+      0.015160100068897009
+    ],
+    [
+      91,
+      1,
+      0.014841499971225858
+    ],
+    [
+      92,
+      1,
+      0.014670099946670234
+    ],
+    [
+      93,
+      1,
+      0.013457100023515522
+    ],
+    [
+      94,
+      1,
+      0.01736180006992072
+    ],
+    [
+      95,
+      1,
+      0.016446700086817145
+    ],
+    [
+      96,
+      1,
+      0.014475700096227229
+    ],
+    [
+      97,
+      1,
+      0.018747300026006997
+    ],
+    [
+      98,
+      1,
+      0.014052200014702976
+    ],
+    [
+      99,
+      1,
+      0.016168299946002662
+    ],
+    [
+      100,
+      1,
+      0.014448900008574128
+    ],
+    [
+      101,
+      1,
+      0.016040300019085407
+    ],
+    [
+      102,
+      1,
+      0.01597309997305274
+    ],
+    [
+      103,
+      1,
+      0.014866999932564795
+    ],
+    [
+      104,
+      1,
+      0.016971300006844103
+    ],
+    [
+      105,
+      1,
+      0.014948499971069396
+    ],
+    [
+      106,
+      1,
+      0.016432799980975688
+    ],
+    [
+      107,
+      1,
+      0.014577500056475401
+    ],
+    [
+      108,
+      1,
+      0.015893900068476796
+    ],
+    [
+      109,
+      1,
+      0.016328500001691282
+    ],
+    [
+      110,
+      1,
+      0.014248099992983043
+    ],
+    [
+      111,
+      1,
+      0.01500549993943423
+    ],
+    [
+      112,
+      1,
+      0.015649399952962995
+    ],
+    [
+      113,
+      1,
+      0.014065800001844764
+    ],
+    [
+      114,
+      1,
+      0.016951800091192126
+    ],
+    [
+      115,
+      1,
+      0.014176400029100478
+    ],
+    [
+      116,
+      1,
+      0.017963899997994304
+    ],
+    [
+      117,
+      1,
+      0.0157260000705719
+    ],
+    [
+      118,
+      1,
+      0.014558699913322926
+    ],
+    [
+      119,
+      1,
+      0.017013900098390877
+    ],
+    [
+      120,
+      1,
+      0.016329700010828674
+    ],
+    [
+      121,
+      1,
+      0.015987099963240325
+    ],
+    [
+      122,
+      1,
+      0.016247900086455047
+    ],
+    [
+      123,
+      1,
+      0.015880899969488382
+    ],
+    [
+      124,
+      1,
+      0.016358900000341237
+    ],
+    [
+      125,
+      1,
+      0.015265899943187833
+    ],
+    [
+      126,
+      1,
+      0.0171154000563547
+    ],
+    [
+      127,
+      1,
+      0.014788399916142225
+    ],
+    [
+      0,
+      1,
+      0.015325600048527122
+    ],
+    [
+      1,
+      1,
+      0.016385599970817566
+    ],
+    [
+      2,
+      1,
+      0.012646400020457804
+    ],
+    [
+      3,
+      1,
+      0.015943199978210032
+    ],
+    [
+      4,
+      1,
+      0.013575399992987514
+    ],
+    [
+      5,
+      1,
+      0.016222500009462237
+    ],
+    [
+      6,
+      1,
+      0.014883899944834411
+    ],
+    [
+      7,
+      1,
+      0.016581499949097633
+    ],
+    [
+      8,
+      1,
+      0.016106799943372607
+    ],
+    [
+      9,
+      1,
+      0.016316600027494133
+    ],
+    [
+      10,
+      1,
+      0.015893699950538576
+    ],
+    [
+      11,
+      1,
+      0.017824699985794723
+    ],
+    [
+      12,
+      1,
+      0.016636300017125905
+    ],
+    [
+      13,
+      1,
+      0.017462700023315847
+    ],
+    [
+      14,
+      1,
+      0.016119399922899902
+    ],
+    [
+      15,
+      1,
+      0.01628839992918074
+    ],
+    [
+      16,
+      1,
+      0.014806900057010353
+    ],
+    [
+      17,
+      1,
+      0.015844999928958714
+    ],
+    [
+      18,
+      1,
+      0.016275599948130548
+    ],
+    [
+      19,
+      1,
+      0.014727099915035069
+    ],
+    [
+      20,
+      1,
+      0.014657000079751015
+    ],
+    [
+      21,
+      1,
+      0.011853100033476949
+    ],
+    [
+      22,
+      1,
+      0.018479599966667593
+    ],
+    [
+      23,
+      1,
+      0.013803399982862175
+    ],
+    [
+      24,
+      1,
+      0.016123199951834977
+    ],
+    [
+      25,
+      1,
+      0.016827500076033175
+    ],
+    [
+      26,
+      1,
+      0.015389599953778088
+    ],
+    [
+      27,
+      1,
+      0.016193600022234023
+    ],
+    [
+      28,
+      1,
+      0.016368500073440373
+    ],
+    [
+      29,
+      1,
+      0.016064800089225173
+    ],
+    [
+      30,
+      1,
+      0.016021599993109703
+    ],
+    [
+      31,
+      1,
+      0.01574090006761253
+    ],
+    [
+      32,
+      1,
+      0.017074599978514016
+    ],
+    [
+      33,
+      1,
+      0.014961999957449734
+    ],
+    [
+      34,
+      1,
+      0.016253900015726686
+    ],
+    [
+      35,
+      1,
+      0.015453799976967275
+    ],
+    [
+      36,
+      1,
+      0.014680799911729991
+    ],
+    [
+      37,
+      1,
+      0.016587399994023144
+    ],
+    [
+      38,
+      1,
+      0.0149200001033023
+    ],
+    [
+      39,
+      1,
+      0.017370800022035837
+    ],
+    [
+      40,
+      1,
+      0.01367969997227192
+    ],
+    [
+      41,
+      1,
+      0.013942199992015958
+    ],
+    [
+      42,
+      1,
+      0.01579380000475794
+    ],
+    [
+      43,
+      1,
+      0.01693930011242628
+    ],
+    [
+      44,
+      1,
+      0.01447509997524321
+    ],
+    [
+      45,
+      1,
+      0.01805200008675456
+    ],
+    [
+      46,
+      1,
+      0.014671899960376322
+    ],
+    [
+      47,
+      1,
+      0.016098799998871982
+    ],
+    [
+      48,
+      1,
+      0.01524280000012368
+    ],
+    [
+      49,
+      1,
+      0.015084899961948395
+    ],
+    [
+      50,
+      1,
+      0.01613310002721846
+    ],
+    [
+      51,
+      1,
+      0.01545459998305887
+    ],
+    [
+      52,
+      1,
+      0.015294400043785572
+    ],
+    [
+      53,
+      1,
+      0.015582900028675795
+    ],
+    [
+      54,
+      1,
+      0.01580139994621277
+    ],
+    [
+      55,
+      1,
+      0.015975099988281727
+    ],
+    [
+      56,
+      1,
+      0.014389999909326434
+    ],
+    [
+      57,
+      1,
+      0.0125494000967592
+    ],
+    [
+      58,
+      1,
+      0.019632400013506413
+    ],
+    [
+      59,
+      1,
+      0.014389200019650161
+    ],
+    [
+      60,
+      1,
+      0.016406400012783706
+    ],
+    [
+      61,
+      1,
+      0.016037199995480478
+    ],
+    [
+      62,
+      1,
+      0.014973000041209161
+    ],
+    [
+      63,
+      1,
+      0.015453100088052452
+    ],
+    [
+      64,
+      1,
+      0.015667599975131452
+    ],
+    [
+      65,
+      1,
+      0.015402099932543933
+    ],
+    [
+      66,
+      1,
+      0.014631500001996756
+    ],
+    [
+      67,
+      1,
+      0.016082299989648163
+    ],
+    [
+      68,
+      1,
+      0.01645039999857545
+    ],
+    [
+      69,
+      1,
+      0.015971199958585203
+    ],
+    [
+      70,
+      1,
+      0.015634700073860586
+    ],
+    [
+      71,
+      1,
+      0.015239300089888275
+    ],
+    [
+      72,
+      1,
+      0.014341300004161894
+    ],
+    [
+      73,
+      1,
+      0.014683100045658648
+    ],
+    [
+      74,
+      1,
+      0.013564500026404858
+    ],
+    [
+      75,
+      1,
+      0.015094300033524632
+    ],
+    [
+      76,
+      1,
+      0.01632249995600432
+    ],
+    [
+      77,
+      1,
+      0.015884000109508634
+    ],
+    [
+      78,
+      1,
+      0.01612470007967204
+    ],
+    [
+      79,
+      1,
+      0.014589000027626753
+    ],
+    [
+      80,
+      1,
+      0.016153299948200583
+    ],
+    [
+      81,
+      1,
+      0.016831699991598725
+    ],
+    [
+      82,
+      1,
+      0.01556570001412183
+    ],
+    [
+      83,
+      1,
+      0.013905999949201941
+    ],
+    [
+      84,
+      1,
+      0.013616400072351098
+    ],
+    [
+      85,
+      1,
+      0.01678970002103597
+    ],
+    [
+      86,
+      1,
+      0.01591120008379221
+    ],
+    [
+      87,
+      1,
+      0.015383899910375476
+    ],
+    [
+      88,
+      1,
+      0.014037200016900897
+    ],
+    [
+      89,
+      1,
+      0.01590040000155568
+    ],
+    [
+      90,
+      1,
+      0.016157299978658557
+    ],
+    [
+      91,
+      1,
+      0.015258100000210106
+    ],
+    [
+      92,
+      1,
+      0.01529310003388673
+    ],
+    [
+      93,
+      1,
+      0.015363899990916252
+    ],
+    [
+      94,
+      1,
+      0.015149799990467727
+    ],
+    [
+      95,
+      1,
+      0.015691300039179623
+    ],
+    [
+      96,
+      1,
+      0.014933599974028766
+    ],
+    [
+      97,
+      1,
+      0.015820799977518618
+    ],
+    [
+      98,
+      1,
+      0.01469300000462681
+    ],
+    [
+      99,
+      1,
+      0.015222099958918989
+    ],
+    [
+      100,
+      1,
+      0.014236200018785894
+    ],
+    [
+      101,
+      1,
+      0.015772300073876977
+    ],
+    [
+      102,
+      1,
+      0.014996499987319112
+    ],
+    [
+      103,
+      1,
+      0.017541200038976967
+    ],
+    [
+      104,
+      1,
+      0.014346499927341938
+    ],
+    [
+      105,
+      1,
+      0.016369899967685342
+    ],
+    [
+      106,
+      1,
+      0.016796200070530176
+    ],
+    [
+      107,
+      1,
+      0.016037800000049174
+    ],
+    [
+      108,
+      1,
+      0.015069000073708594
+    ],
+    [
+      109,
+      1,
+      0.015506000025197864
+    ],
+    [
+      110,
+      1,
+      0.016277399961836636
+    ],
+    [
+      111,
+      1,
+      0.015449399943463504
+    ],
+    [
+      112,
+      1,
+      0.01606070005800575
+    ],
+    [
+      113,
+      1,
+      0.011932099936529994
+    ],
+    [
+      114,
+      1,
+      0.019199099973775446
+    ],
+    [
+      115,
+      1,
+      0.013898500008508563
+    ],
+    [
+      116,
+      1,
+      0.02058120002038777
+    ],
+    [
+      117,
+      1,
+      0.016683600028045475
+    ],
+    [
+      118,
+      1,
+      0.015878599951975048
+    ],
+    [
+      119,
+      1,
+      0.016603900003246963
+    ],
+    [
+      120,
+      1,
+      0.011327799991704524
+    ],
+    [
+      121,
+      1,
+      0.016189999994821846
+    ],
+    [
+      122,
+      1,
+      0.019413999980315566
+    ],
+    [
+      123,
+      1,
+      0.013497500098310411
+    ],
+    [
+      124,
+      1,
+      0.019076700089499354
+    ],
+    [
+      125,
+      1,
+      0.013461199938319623
+    ],
+    [
+      126,
+      1,
+      0.01528409996535629
+    ],
+    [
+      127,
+      1,
+      0.015860899933613837
+    ],
+    [
+      0,
+      1,
+      0.01602059998549521
+    ],
+    [
+      1,
+      1,
+      0.01658380008302629
+    ],
+    [
+      2,
+      1,
+      0.015814099926501513
+    ],
+    [
+      3,
+      1,
+      0.015119099989533424
+    ],
+    [
+      4,
+      1,
+      0.017051200033165514
+    ],
+    [
+      5,
+      1,
+      0.014551799977198243
+    ],
+    [
+      6,
+      1,
+      0.0162012999644503
+    ],
+    [
+      7,
+      1,
+      0.014778099954128265
+    ],
+    [
+      8,
+      1,
+      0.016875799978151917
+    ],
+    [
+      9,
+      1,
+      0.016275100060738623
+    ],
+    [
+      10,
+      1,
+      0.01548709999769926
+    ],
+    [
+      11,
+      1,
+      0.01459090004209429
+    ],
+    [
+      12,
+      1,
+      0.012303899973630905
+    ],
+    [
+      13,
+      1,
+      0.01717190002091229
+    ],
+    [
+      14,
+      1,
+      0.016481600003317
+    ],
+    [
+      15,
+      1,
+      0.01729630003683269
+    ],
+    [
+      16,
+      1,
+      0.014609099947847426
+    ],
+    [
+      17,
+      1,
+      0.014837099937722087
+    ],
+    [
+      18,
+      1,
+      0.015752599923871458
+    ],
+    [
+      19,
+      1,
+      0.016321800067089498
+    ],
+    [
+      20,
+      1,
+      0.015085999970324337
+    ],
+    [
+      21,
+      1,
+      0.015554699930362403
+    ],
+    [
+      22,
+      1,
+      0.015924799954518676
+    ],
+    [
+      23,
+      1,
+      0.016152799944393337
+    ],
+    [
+      24,
+      1,
+      0.016363800037652254
+    ],
+    [
+      25,
+      1,
+      0.01579870004206896
+    ],
+    [
+      26,
+      1,
+      0.01644719997420907
+    ],
+    [
+      27,
+      1,
+      0.016639200039207935
+    ],
+    [
+      28,
+      1,
+      0.013066600076854229
+    ],
+    [
+      29,
+      1,
+      0.016802500002086163
+    ],
+    [
+      30,
+      1,
+      0.012483700062148273
+    ],
+    [
+      31,
+      1,
+      0.017707099905237556
+    ],
+    [
+      32,
+      1,
+      0.015337800025008619
+    ],
+    [
+      33,
+      1,
+      0.016525499988347292
+    ],
+    [
+      34,
+      1,
+      0.018401000066660345
+    ],
+    [
+      35,
+      1,
+      0.01487539999652654
+    ],
+    [
+      36,
+      1,
+      0.01651379989925772
+    ],
+    [
+      37,
+      1,
+      0.01472420000936836
+    ],
+    [
+      38,
+      1,
+      0.018703600042499602
+    ],
+    [
+      39,
+      1,
+      0.015778200002387166
+    ],
+    [
+      40,
+      1,
+      0.01707860000897199
+    ],
+    [
+      41,
+      1,
+      0.018015900044701993
+    ],
+    [
+      42,
+      1,
+      0.014892600011080503
+    ],
+    [
+      43,
+      1,
+      0.016635200008749962
+    ],
+    [
+      44,
+      1,
+      0.016100899898447096
+    ],
+    [
+      45,
+      1,
+      0.014870500075630844
+    ],
+    [
+      46,
+      1,
+      0.017409899970516562
+    ],
+    [
+      47,
+      1,
+      0.014606900047510862
+    ],
+    [
+      48,
+      1,
+      0.016112899989821017
+    ],
+    [
+      49,
+      1,
+      0.015391299966722727
+    ],
+    [
+      50,
+      1,
+      0.015322100021876395
+    ],
+    [
+      51,
+      1,
+      0.016104000038467348
+    ],
+    [
+      52,
+      1,
+      0.01602779992390424
+    ],
+    [
+      53,
+      1,
+      0.014713500044308603
+    ],
+    [
+      54,
+      1,
+      0.0158624000614509
+    ],
+    [
+      55,
+      1,
+      0.016718699946068227
+    ],
+    [
+      56,
+      1,
+      0.01606669998727739
+    ],
+    [
+      57,
+      1,
+      0.0155510000186041
+    ],
+    [
+      58,
+      1,
+      0.013099999981932342
+    ],
+    [
+      59,
+      1,
+      0.017158699920400977
+    ],
+    [
+      60,
+      1,
+      0.012599800014868379
+    ],
+    [
+      61,
+      1,
+      0.017822900088503957
+    ],
+    [
+      62,
+      1,
+      0.01432140008546412
+    ],
+    [
+      63,
+      1,
+      0.015619799960404634
+    ],
+    [
+      64,
+      1,
+      0.01513159996829927
+    ],
+    [
+      65,
+      1,
+      0.016519000055268407
+    ],
+    [
+      66,
+      1,
+      0.016227199928835034
+    ],
+    [
+      67,
+      1,
+      0.01666229998227209
+    ],
+    [
+      68,
+      1,
+      0.015188500052317977
+    ],
+    [
+      69,
+      1,
+      0.017492600018158555
+    ],
+    [
+      70,
+      1,
+      0.01487820001784712
+    ],
+    [
+      71,
+      1,
+      0.015633499948307872
+    ],
+    [
+      72,
+      1,
+      0.01368259999435395
+    ],
+    [
+      73,
+      1,
+      0.013390399981290102
+    ],
+    [
+      74,
+      1,
+      0.017125600017607212
+    ],
+    [
+      75,
+      1,
+      0.012081900029443204
+    ],
+    [
+      76,
+      1,
+      0.018973700003698468
+    ],
+    [
+      77,
+      1,
+      0.014845199999399483
+    ],
+    [
+      78,
+      1,
+      0.016632899991236627
+    ],
+    [
+      79,
+      1,
+      0.01550360000692308
+    ],
+    [
+      80,
+      1,
+      0.016205399995669723
+    ],
+    [
+      81,
+      1,
+      0.017836599959991872
+    ],
+    [
+      82,
+      1,
+      0.01515700004529208
+    ],
+    [
+      83,
+      1,
+      0.01614629989489913
+    ],
+    [
+      84,
+      1,
+      0.01655400008894503
+    ],
+    [
+      85,
+      1,
+      0.015226899995468557
+    ],
+    [
+      86,
+      1,
+      0.016306699952110648
+    ],
+    [
+      87,
+      1,
+      0.01654810004401952
+    ],
+    [
+      88,
+      1,
+      0.015915700001642108
+    ],
+    [
+      89,
+      1,
+      0.015851600095629692
+    ],
+    [
+      90,
+      1,
+      0.014454100048169494
+    ],
+    [
+      91,
+      1,
+      0.01659669994842261
+    ],
+    [
+      92,
+      1,
+      0.016224000020883977
+    ],
+    [
+      93,
+      1,
+      0.01401139993686229
+    ],
+    [
+      94,
+      1,
+      0.014068800024688244
+    ],
+    [
+      95,
+      1,
+      0.016929900040850043
+    ],
+    [
+      96,
+      1,
+      0.014478900004178286
+    ],
+    [
+      97,
+      1,
+      0.017265600035898387
+    ],
+    [
+      98,
+      1,
+      0.014792300062254071
+    ],
+    [
+      99,
+      1,
+      0.01619400002527982
+    ],
+    [
+      100,
+      1,
+      0.015078700031153858
+    ],
+    [
+      101,
+      1,
+      0.016101300017908216
+    ],
+    [
+      102,
+      1,
+      0.01617600000463426
+    ],
+    [
+      103,
+      1,
+      0.015951199922710657
+    ],
+    [
+      104,
+      1,
+      0.01660430000629276
+    ],
+    [
+      105,
+      1,
+      0.015888899913989007
+    ],
+    [
+      106,
+      1,
+      0.015788899967446923
+    ],
+    [
+      107,
+      1,
+      0.01647430006414652
+    ],
+    [
+      108,
+      1,
+      0.015721499919891357
+    ],
+    [
+      109,
+      1,
+      0.014879400026984513
+    ],
+    [
+      110,
+      1,
+      0.014967900002375245
+    ],
+    [
+      111,
+      1,
+      0.0151111000450328
+    ],
+    [
+      112,
+      1,
+      0.014990300056524575
+    ],
+    [
+      113,
+      1,
+      0.01152840000577271
+    ],
+    [
+      114,
+      1,
+      0.017582800006493926
+    ],
+    [
+      115,
+      1,
+      0.01564719993621111
+    ],
+    [
+      116,
+      1,
+      0.016508699976839125
+    ],
+    [
+      117,
+      1,
+      0.016665500006638467
+    ],
+    [
+      118,
+      1,
+      0.015396500006318092
+    ],
+    [
+      119,
+      1,
+      0.015416400041431189
+    ],
+    [
+      120,
+      1,
+      0.015655399998649955
+    ],
+    [
+      121,
+      1,
+      0.017222599941305816
+    ],
+    [
+      122,
+      1,
+      0.01579710002988577
+    ],
+    [
+      123,
+      1,
+      0.015566000016406178
+    ],
+    [
+      124,
+      1,
+      0.01586050004698336
+    ],
+    [
+      125,
+      1,
+      0.014612099970690906
+    ],
+    [
+      126,
+      1,
+      0.016589000006206334
+    ],
+    [
+      127,
+      1,
+      0.015329899964854121
+    ],
+    [
+      0,
+      1,
+      0.012242999975569546
+    ],
+    [
+      1,
+      1,
+      0.01823529996909201
+    ],
+    [
+      2,
+      1,
+      0.013909800094552338
+    ],
+    [
+      3,
+      1,
+      0.01509630004875362
+    ],
+    [
+      4,
+      1,
+      0.016089500044472516
+    ],
+    [
+      5,
+      1,
+      0.016460100072436035
+    ],
+    [
+      6,
+      1,
+      0.01633330003824085
+    ],
+    [
+      7,
+      1,
+      0.01412109995726496
+    ],
+    [
+      8,
+      1,
+      0.01628119999077171
+    ],
+    [
+      9,
+      1,
+      0.015843199915252626
+    ],
+    [
+      10,
+      1,
+      0.015599400037899613
+    ],
+    [
+      11,
+      1,
+      0.014984500012360513
+    ],
+    [
+      12,
+      1,
+      0.014885199954733253
+    ],
+    [
+      13,
+      1,
+      0.014137000078335404
+    ],
+    [
+      14,
+      1,
+      0.014224700047634542
+    ],
+    [
+      15,
+      1,
+      0.016458800062537193
+    ],
+    [
+      16,
+      1,
+      0.014202799997292459
+    ],
+    [
+      17,
+      1,
+      0.016131400014273822
+    ],
+    [
+      18,
+      1,
+      0.013875299948267639
+    ],
+    [
+      19,
+      1,
+      0.015500799985602498
+    ],
+    [
+      20,
+      1,
+      0.016189799993298948
+    ],
+    [
+      21,
+      1,
+      0.01541610003914684
+    ],
+    [
+      22,
+      1,
+      0.014143100008368492
+    ],
+    [
+      23,
+      1,
+      0.01607690006494522
+    ],
+    [
+      24,
+      1,
+      0.014175000018440187
+    ],
+    [
+      25,
+      1,
+      0.01531539997085929
+    ],
+    [
+      26,
+      1,
+      0.013958700001239777
+    ],
+    [
+      27,
+      1,
+      0.015131899970583618
+    ],
+    [
+      28,
+      1,
+      0.015191300073638558
+    ],
+    [
+      29,
+      1,
+      0.015348199987784028
+    ],
+    [
+      30,
+      1,
+      0.016014200053177774
+    ],
+    [
+      31,
+      1,
+      0.01657169999089092
+    ],
+    [
+      32,
+      1,
+      0.015206499956548214
+    ],
+    [
+      33,
+      1,
+      0.01635090005584061
+    ],
+    [
+      34,
+      1,
+      0.014981499989517033
+    ],
+    [
+      35,
+      1,
+      0.016085999901406467
+    ],
+    [
+      36,
+      1,
+      0.015314899967052042
+    ],
+    [
+      37,
+      1,
+      0.010315699968487024
+    ],
+    [
+      38,
+      1,
+      0.017856899998150766
+    ],
+    [
+      39,
+      1,
+      0.016108299954794347
+    ],
+    [
+      40,
+      1,
+      0.01600000006146729
+    ],
+    [
+      41,
+      1,
+      0.014942700043320656
+    ],
+    [
+      42,
+      1,
+      0.014550200081430376
+    ],
+    [
+      43,
+      1,
+      0.015275800018571317
+    ],
+    [
+      44,
+      1,
+      0.016967899980954826
+    ],
+    [
+      45,
+      1,
+      0.014950099983252585
+    ],
+    [
+      46,
+      1,
+      0.01617159997113049
+    ],
+    [
+      47,
+      1,
+      0.016297099995426834
+    ],
+    [
+      48,
+      1,
+      0.015306999906897545
+    ],
+    [
+      49,
+      1,
+      0.015634600073099136
+    ],
+    [
+      50,
+      1,
+      0.01425160001963377
+    ],
+    [
+      51,
+      1,
+      0.01574319996871054
+    ],
+    [
+      52,
+      1,
+      0.012171600013971329
+    ],
+    [
+      53,
+      1,
+      0.017122299992479384
+    ],
+    [
+      54,
+      1,
+      0.015453999978490174
+    ],
+    [
+      55,
+      1,
+      0.015731199993751943
+    ],
+    [
+      56,
+      1,
+      0.015665299957618117
+    ],
+    [
+      57,
+      1,
+      0.015015400014817715
+    ],
+    [
+      58,
+      1,
+      0.016131899901665747
+    ],
+    [
+      59,
+      1,
+      0.016068800003267825
+    ],
+    [
+      60,
+      1,
+      0.016236600000411272
+    ],
+    [
+      61,
+      1,
+      0.015910800080746412
+    ],
+    [
+      62,
+      1,
+      0.015265899943187833
+    ],
+    [
+      63,
+      1,
+      0.01616440003272146
+    ],
+    [
+      64,
+      1,
+      0.015605299966409802
+    ],
+    [
+      65,
+      1,
+      0.01555069989990443
+    ],
+    [
+      66,
+      1,
+      0.015965300030075014
+    ],
+    [
+      67,
+      1,
+      0.012355100014247
+    ],
+    [
+      68,
+      1,
+      0.0155778001062572
+    ],
+    [
+      69,
+      1,
+      0.016802500002086163
+    ],
+    [
+      70,
+      1,
+      0.015905799926258624
+    ],
+    [
+      71,
+      1,
+      0.017731399973854423
+    ],
+    [
+      72,
+      1,
+      0.014478500001132488
+    ],
+    [
+      73,
+      1,
+      0.013777599902823567
+    ],
+    [
+      74,
+      1,
+      0.015184400021098554
+    ],
+    [
+      75,
+      1,
+      0.014620499918237329
+    ],
+    [
+      76,
+      1,
+      0.01654209999833256
+    ],
+    [
+      77,
+      1,
+      0.015920599922537804
+    ],
+    [
+      78,
+      1,
+      0.015326800057664514
+    ],
+    [
+      79,
+      1,
+      0.015303099993616343
+    ],
+    [
+      80,
+      1,
+      0.015942799975164235
+    ],
+    [
+      81,
+      1,
+      0.013186799944378436
+    ],
+    [
+      82,
+      1,
+      0.01620720000937581
+    ],
+    [
+      83,
+      1,
+      0.01480699994135648
+    ],
+    [
+      84,
+      1,
+      0.01696450007148087
+    ],
+    [
+      85,
+      1,
+      0.013789899996481836
+    ],
+    [
+      86,
+      1,
+      0.015359199955128133
+    ],
+    [
+      87,
+      1,
+      0.015656600007787347
+    ],
+    [
+      88,
+      1,
+      0.015737000037916005
+    ],
+    [
+      89,
+      1,
+      0.014704099972732365
+    ],
+    [
+      90,
+      1,
+      0.017151599982753396
+    ],
+    [
+      91,
+      1,
+      0.014691099990159273
+    ],
+    [
+      92,
+      1,
+      0.015258900006301701
+    ],
+    [
+      93,
+      1,
+      0.01716020004823804
+    ],
+    [
+      94,
+      1,
+      0.016484799911268055
+    ],
+    [
+      95,
+      1,
+      0.017113400041125715
+    ],
+    [
+      96,
+      1,
+      0.013305399916134775
+    ],
+    [
+      97,
+      1,
+      0.015044700005091727
+    ],
+    [
+      98,
+      1,
+      0.01572440005838871
+    ],
+    [
+      99,
+      1,
+      0.015604599961079657
+    ],
+    [
+      100,
+      1,
+      0.016360500012524426
+    ],
+    [
+      101,
+      1,
+      0.016166900051757693
+    ],
+    [
+      102,
+      1,
+      0.018397699925117195
+    ],
+    [
+      103,
+      1,
+      0.01589629997033626
+    ],
+    [
+      104,
+      1,
+      0.016291299951262772
+    ],
+    [
+      105,
+      1,
+      0.016935699968598783
+    ],
+    [
+      106,
+      1,
+      0.016359400004148483
+    ],
+    [
+      107,
+      1,
+      0.016204999992623925
+    ],
+    [
+      108,
+      1,
+      0.015438400092534721
+    ],
+    [
+      109,
+      1,
+      0.01599989994429052
+    ],
+    [
+      110,
+      1,
+      0.01578660006634891
+    ],
+    [
+      111,
+      1,
+      0.016429300070740283
+    ],
+    [
+      112,
+      1,
+      0.016129600000567734
+    ],
+    [
+      113,
+      1,
+      0.01623369997832924
+    ],
+    [
+      114,
+      1,
+      0.016528100008144975
+    ],
+    [
+      115,
+      1,
+      0.015383499907329679
+    ],
+    [
+      116,
+      1,
+      0.01704320008866489
+    ],
+    [
+      117,
+      1,
+      0.015007200068794191
+    ],
+    [
+      118,
+      1,
+      0.01656869996804744
+    ],
+    [
+      119,
+      1,
+      0.015897500095888972
+    ],
+    [
+      120,
+      1,
+      0.016075100051239133
+    ],
+    [
+      121,
+      1,
+      0.016370899975299835
+    ],
+    [
+      122,
+      1,
+      0.014398499974049628
+    ],
+    [
+      123,
+      1,
+      0.015188799938187003
+    ],
+    [
+      124,
+      1,
+      0.01302019995637238
+    ],
+    [
+      125,
+      1,
+      0.014370299992151558
+    ],
+    [
+      126,
+      1,
+      0.016301199910230935
+    ],
+    [
+      127,
+      1,
+      0.018649999983608723
+    ],
+    [
+      0,
+      1,
+      0.01477910007815808
+    ],
+    [
+      1,
+      1,
+      0.014051700010895729
+    ],
+    [
+      2,
+      1,
+      0.014627900090999901
+    ],
+    [
+      3,
+      1,
+      0.015341199934482574
+    ],
+    [
+      4,
+      1,
+      0.01677780004683882
+    ],
+    [
+      5,
+      1,
+      0.0157967999111861
+    ],
+    [
+      6,
+      1,
+      0.015893900068476796
+    ],
+    [
+      7,
+      1,
+      0.017403700039722025
+    ],
+    [
+      8,
+      1,
+      0.015487700002267957
+    ],
+    [
+      9,
+      1,
+      0.01522349996957928
+    ],
+    [
+      10,
+      1,
+      0.015822999994270504
+    ],
+    [
+      11,
+      1,
+      0.013625500025227666
+    ],
+    [
+      12,
+      1,
+      0.015504999901168048
+    ],
+    [
+      13,
+      1,
+      0.015005100052803755
+    ],
+    [
+      14,
+      1,
+      0.015546799986623228
+    ],
+    [
+      15,
+      1,
+      0.016012700041756034
+    ],
+    [
+      16,
+      1,
+      0.012884099967777729
+    ],
+    [
+      17,
+      1,
+      0.01686520001385361
+    ],
+    [
+      18,
+      1,
+      0.01642380002886057
+    ],
+    [
+      19,
+      1,
+      0.014655699953436852
+    ],
+    [
+      20,
+      1,
+      0.01582199998665601
+    ],
+    [
+      21,
+      1,
+      0.014245699974708259
+    ],
+    [
+      22,
+      1,
+      0.016592300031334162
+    ],
+    [
+      23,
+      1,
+      0.01606339996214956
+    ],
+    [
+      24,
+      1,
+      0.013776800013147295
+    ],
+    [
+      25,
+      1,
+      0.015114900073967874
+    ],
+    [
+      26,
+      1,
+      0.01427209994290024
+    ],
+    [
+      27,
+      1,
+      0.016839399933815002
+    ],
+    [
+      28,
+      1,
+      0.019095499999821186
+    ],
+    [
+      29,
+      1,
+      0.013585599954240024
+    ],
+    [
+      30,
+      1,
+      0.017864900059066713
+    ],
+    [
+      31,
+      1,
+      0.015794900013133883
+    ],
+    [
+      32,
+      1,
+      0.015476000029593706
+    ],
+    [
+      33,
+      1,
+      0.01610810006968677
+    ],
+    [
+      34,
+      1,
+      0.01683720003347844
+    ],
+    [
+      35,
+      1,
+      0.017064099898561835
+    ],
+    [
+      36,
+      1,
+      0.01600439997855574
+    ],
+    [
+      37,
+      1,
+      0.01652740000281483
+    ],
+    [
+      38,
+      1,
+      0.015257699997164309
+    ],
+    [
+      39,
+      1,
+      0.017027600086294115
+    ],
+    [
+      40,
+      1,
+      0.01526350004132837
+    ],
+    [
+      41,
+      1,
+      0.017038899939507246
+    ],
+    [
+      42,
+      1,
+      0.01466200000140816
+    ],
+    [
+      43,
+      1,
+      0.016315800021402538
+    ],
+    [
+      44,
+      1,
+      0.016228699940256774
+    ],
+    [
+      45,
+      1,
+      0.01631539990194142
+    ],
+    [
+      46,
+      1,
+      0.015761699993163347
+    ],
+    [
+      47,
+      1,
+      0.017255699960514903
+    ],
+    [
+      48,
+      1,
+      0.01574050006456673
+    ],
+    [
+      49,
+      1,
+      0.015878599951975048
+    ],
+    [
+      50,
+      1,
+      0.014816400012932718
+    ],
+    [
+      51,
+      1,
+      0.015069899964146316
+    ],
+    [
+      52,
+      1,
+      0.012159900041297078
+    ],
+    [
+      53,
+      1,
+      0.01665030000731349
+    ],
+    [
+      54,
+      1,
+      0.016686199931427836
+    ],
+    [
+      55,
+      1,
+      0.015525100054219365
+    ],
+    [
+      56,
+      1,
+      0.01629019994288683
+    ],
+    [
+      57,
+      1,
+      0.015208300086669624
+    ],
+    [
+      58,
+      1,
+      0.014423900051042438
+    ],
+    [
+      59,
+      1,
+      0.014941100031137466
+    ],
+    [
+      60,
+      1,
+      0.016477599972859025
+    ],
+    [
+      61,
+      1,
+      0.018131100106984377
+    ],
+    [
+      62,
+      1,
+      0.014353599981404841
+    ],
+    [
+      63,
+      1,
+      0.016843700082972646
+    ],
+    [
+      64,
+      1,
+      0.015492400038056076
+    ],
+    [
+      65,
+      1,
+      0.014698399929329753
+    ],
+    [
+      66,
+      1,
+      0.015527900075539947
+    ],
+    [
+      67,
+      1,
+      0.01809449994470924
+    ],
+    [
+      68,
+      1,
+      0.016045100055634975
+    ],
+    [
+      69,
+      1,
+      0.011809800053015351
+    ],
+    [
+      70,
+      1,
+      0.014870299957692623
+    ],
+    [
+      71,
+      1,
+      0.01828020007815212
+    ],
+    [
+      72,
+      1,
+      0.017200600006617606
+    ],
+    [
+      73,
+      1,
+      0.013958399998955429
+    ],
+    [
+      74,
+      1,
+      0.0176725999917835
+    ],
+    [
+      75,
+      1,
+      0.01573039998766035
+    ],
+    [
+      76,
+      1,
+      0.016780099947936833
+    ],
+    [
+      77,
+      1,
+      0.017406600061804056
+    ],
+    [
+      78,
+      1,
+      0.015624699997715652
+    ],
+    [
+      79,
+      1,
+      0.015377899981103837
+    ],
+    [
+      80,
+      1,
+      0.016900000046007335
+    ],
+    [
+      81,
+      1,
+      0.01518660003785044
+    ],
+    [
+      82,
+      1,
+      0.014647000003606081
+    ],
+    [
+      83,
+      1,
+      0.015984000056050718
+    ],
+    [
+      84,
+      1,
+      0.015957899973727763
+    ],
+    [
+      85,
+      1,
+      0.015647899941541255
+    ],
+    [
+      86,
+      1,
+      0.014519100077450275
+    ],
+    [
+      87,
+      1,
+      0.01568849990144372
+    ],
+    [
+      88,
+      1,
+      0.016178200021386147
+    ],
+    [
+      89,
+      1,
+      0.010817299946211278
+    ],
+    [
+      90,
+      1,
+      0.011780499946326017
+    ],
+    [
+      91,
+      1,
+      0.01591110008303076
+    ],
+    [
+      92,
+      1,
+      0.016162100015208125
+    ],
+    [
+      93,
+      1,
+      0.015345000079832971
+    ],
+    [
+      94,
+      1,
+      0.017491500009782612
+    ],
+    [
+      95,
+      1,
+      0.016218499979004264
+    ],
+    [
+      96,
+      1,
+      0.016012500040233135
+    ],
+    [
+      97,
+      1,
+      0.015895299962721765
+    ],
+    [
+      98,
+      1,
+      0.016133499913848937
+    ],
+    [
+      99,
+      1,
+      0.016470500035211444
+    ],
+    [
+      100,
+      1,
+      0.016522700083442032
+    ],
+    [
+      101,
+      1,
+      0.015827400027774274
+    ],
+    [
+      102,
+      1,
+      0.014749099966138601
+    ],
+    [
+      103,
+      1,
+      0.016541299992240965
+    ],
+    [
+      104,
+      1,
+      0.015877700061537325
+    ],
+    [
+      105,
+      1,
+      0.016096000093966722
+    ],
+    [
+      106,
+      1,
+      0.014835999929346144
+    ],
+    [
+      107,
+      1,
+      0.01678940001875162
+    ],
+    [
+      108,
+      1,
+      0.01671420002821833
+    ],
+    [
+      109,
+      1,
+      0.01331779989413917
+    ],
+    [
+      110,
+      1,
+      0.014104000059887767
+    ],
+    [
+      111,
+      1,
+      0.0163878999883309
+    ],
+    [
+      112,
+      1,
+      0.01618789997883141
+    ],
+    [
+      113,
+      1,
+      0.01668150001205504
+    ],
+    [
+      114,
+      1,
+      0.01463840005453676
+    ],
+    [
+      115,
+      1,
+      0.017385700019076467
+    ],
+    [
+      116,
+      1,
+      0.017219000030308962
+    ],
+    [
+      117,
+      1,
+      0.013774699997156858
+    ],
+    [
+      118,
+      1,
+      0.01490049995481968
+    ],
+    [
+      119,
+      1,
+      0.015410799998790026
+    ],
+    [
+      120,
+      1,
+      0.017180100083351135
+    ],
+    [
+      121,
+      1,
+      0.015895700082182884
+    ],
+    [
+      122,
+      1,
+      0.015381300006993115
+    ],
+    [
+      123,
+      1,
+      0.013465899974107742
+    ],
+    [
+      124,
+      1,
+      0.014955900027416646
+    ],
+    [
+      125,
+      1,
+      0.014814099995419383
+    ],
+    [
+      126,
+      1,
+      0.013716400018893182
+    ],
+    [
+      127,
+      1,
+      0.01777449995279312
+    ]
+  ],
+  "joules_per_query": 1.246624494905987,
+  "queries_per_second": 63.3563349058963,
+  "median_latency_ms": 15.84419998107478,
+  "p95_latency_ms": 17.68463507760316,
+  "refined_vectors_per_query": 121.3125,
+  "selected_tiles_per_query": 114.2890625,
+  "residual_payload_bytes_per_query": 6550.875,
+  "refinement_fraction": 0.00010250195603938779,
+  "method": "energy-original",
+  "batch": 1,
+  "round": 0,
+  "settings": {
+    "mode": "energy",
+    "budget": 0.025,
+    "cost_intercept": 1e-06,
+    "cost_slope": 1.0,
+    "scorer": "legacy"
+  },
+  "query_ids": [
+    4202,
+    7325,
+    2482,
+    6483,
+    6169,
+    3695,
+    290,
+    16,
+    9929,
+    8223,
+    3402,
+    1136,
+    1401,
+    6296,
+    348,
+    896,
+    8108,
+    2481,
+    6891,
+    7842,
+    4497,
+    4191,
+    7670,
+    7394,
+    1218,
+    9529,
+    7155,
+    6270,
+    8710,
+    6991,
+    5480,
+    2905,
+    8231,
+    7889,
+    9365,
+    9116,
+    3160,
+    3846,
+    7355,
+    5856,
+    6335,
+    2324,
+    8342,
+    6515,
+    585,
+    2954,
+    4453,
+    2547,
+    3667,
+    9649,
+    8046,
+    6660,
+    3646,
+    7397,
+    2633,
+    5121,
+    4828,
+    4567,
+    6041,
+    5766,
+    8825,
+    6208,
+    5755,
+    143,
+    146,
+    108,
+    7576,
+    2857,
+    7012,
+    2654,
+    1441,
+    9593,
+    2167,
+    3358,
+    424,
+    2218,
+    8719,
+    3586,
+    5746,
+    5924,
+    5011,
+    3471,
+    9519,
+    9508,
+    3579,
+    7767,
+    9896,
+    6359,
+    5405,
+    8065,
+    2409,
+    2319,
+    7469,
+    8105,
+    3297,
+    9078,
+    9139,
+    6873,
+    1083,
+    9657,
+    7738,
+    286,
+    2425,
+    7219,
+    2008,
+    5961,
+    6450,
+    715,
+    3004,
+    8992,
+    6204,
+    3548,
+    1662,
+    832,
+    9292,
+    3877,
+    591,
+    2974,
+    5197,
+    6175,
+    2837,
+    9746,
+    5824,
+    4170,
+    4858,
+    6601,
+    4692,
+    3982
+  ],
+  "frozen_sha256": "e61ec79613bf6824e1274f9c2b497c12e3b69607dcd1ddd60f8943b66d1d6b5e",
+  "fingerprint": {
+    "computation": "d4b35fa07e5c0a0ec54b2616190ec676ab7d4c93de78a1ed65155a35b2a2a8f6",
+    "runner": "a4c122afc6f54dd82870aa7bf73086d23672e7aae98e74f5ce6528b40daaddd9"
+  }
+}

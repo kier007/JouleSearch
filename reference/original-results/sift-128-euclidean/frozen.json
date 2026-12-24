@@ -1,0 +1,81 @@
+{
+  "source_sha256": "7d4b2586203cf6497bab494340fdc0ef375050115c617b0edfa266ae16e388cd",
+  "dataset_sha256": "dd6f0a6ed6b7ebb8934680f861a33ed01ff33991eaee4fd60914d854a0ca5984",
+  "selection_split": "development",
+  "cost_split": "calibration",
+  "configurations": {
+    "1": {
+      "cost_model": {
+        "cost_intercept": 1.0,
+        "cost_slope": 0.10426087498135614,
+        "coefficients_joules": [
+          0.8128301973105752,
+          6.034534965601012e-05,
+          6.291658956191494e-06
+        ],
+        "residual_sum_squares": 1.4851334955801493e-07,
+        "status": "Nonnegative empirical cost model; coefficients are estimates, not per-tile power measurements.",
+        "calibration_window_seconds": 30.0
+      },
+      "uncertainty": {
+        "settings": {
+          "mode": "uncertainty",
+          "budget": 1.0,
+          "cost_intercept": 1.0,
+          "cost_slope": 0.10426087498135614
+        },
+        "selection_reason": "minimum development energy among candidates with recall >= 0.95",
+        "development_recall": 0.9547,
+        "development_joules_per_query": 1.1145750177119416
+      },
+      "energy": {
+        "settings": {
+          "mode": "energy",
+          "budget": 1.0,
+          "cost_intercept": 1.0,
+          "cost_slope": 0.10426087498135614
+        },
+        "selection_reason": "minimum development energy among candidates with recall >= 0.95",
+        "development_recall": 0.9547,
+        "development_joules_per_query": 1.0971194482651325
+      }
+    },
+    "32": {
+      "cost_model": {
+        "cost_intercept": 1.0,
+        "cost_slope": 0.0,
+        "coefficients_joules": [
+          0.782503856522662,
+          9.863472017245363e-05,
+          0.0
+        ],
+        "residual_sum_squares": 0.00021647814659912695,
+        "status": "Nonnegative empirical cost model; coefficients are estimates, not per-tile power measurements.",
+        "calibration_window_seconds": 30.0
+      },
+      "uncertainty": {
+        "settings": {
+          "mode": "uncertainty",
+          "budget": 1.0,
+          "cost_intercept": 1.0,
+          "cost_slope": 0.0
+        },
+        "selection_reason": "minimum development energy among candidates with recall >= 0.95",
+        "development_recall": 0.9547,
+        "development_joules_per_query": 1.0723375416364058
+      },
+      "energy": {
+        "settings": {
+          "mode": "energy",
+          "budget": 1.0,
+          "cost_intercept": 1.0,
+          "cost_slope": 0.0
+        },
+        "selection_reason": "minimum development energy among candidates with recall >= 0.95",
+        "development_recall": 0.9547,
+        "development_joules_per_query": 1.0778701142687155
+      }
+    }
+  },
+  "frozen_at_unix_seconds": 1793882739.3282278
+}

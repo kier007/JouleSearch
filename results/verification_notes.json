@@ -1,0 +1,8 @@
+{
+  "distinct_tests_passed": 68,
+  "test_artifacts": [
+    "tests.xml",
+    "tests-protocol.xml"
+  ],
+  "fresh_sift_exact_ties": "5 differing boundary IDs in each batch size; all independently checked as exactly equal float64 distances on original vectors."
+}

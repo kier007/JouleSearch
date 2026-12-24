@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "quality_files": 28,
+  "energy_windows": 120,
+  "telemetry_errors": [],
+  "new_confirmation_queries_per_dataset": 872,
+  "freshness": "Disjoint from all original development/test queries and the 128 used original calibration queries.",
+  "frozen_sha256": "e61ec79613bf6824e1274f9c2b497c12e3b69607dcd1ddd60f8943b66d1d6b5e",
+  "fingerprint": {
+    "computation": "d4b35fa07e5c0a0ec54b2616190ec676ab7d4c93de78a1ed65155a35b2a2a8f6",
+    "runner": "a4c122afc6f54dd82870aa7bf73086d23672e7aae98e74f5ce6528b40daaddd9"
+  }
+}
